@@ -4530,7 +4530,7 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 - Ridgway, Keith: [Dooneen](#book-dooneen)
 - Riley, Gwendoline: [The Palm House](#book-the-palm-house)
 - Robinson, Christian: [Dad](#book-dad)
-- Robinson, Rioghnach: [Bad Words](#book-bad-words)
+- Robinson, Ríoghnach: [Bad Words](#book-bad-words)
 - Roca, Paco: [The Abyss of Oblivion](#book-the-abyss-of-oblivion)
 - Ronson, Jon: [The Castle](#book-the-castle)
 - Roose, Kevin: [The AGI Chronicles](#book-the-agi-chronicles)
