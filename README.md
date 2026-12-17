@@ -1,6 +1,6 @@
 # The Best Books of 2026
 
-A Directory of 191 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method
+A Directory of 203 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method
 
 Read the full guide as a web page at https://jamalmazrui.github.io/BestBooks2026/
 

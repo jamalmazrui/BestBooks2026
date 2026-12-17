@@ -1,10 +1,10 @@
 ---
 title: "The Best Books of 2026"
-subtitle: "A Directory of 191 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method"
+subtitle: "A Directory of 203 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method"
 description: "The books chosen by qualifying year-end best-books lists of 2026, ranked by points under written criteria, grouped by kind of book, with indexes by title and by writer."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.4.0"
+version: "v1.5.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,7 +15,7 @@ keywords:
   - accessible reading guide
 ---
 
-Version 1.4.0, December 2026
+Version 1.5.0, December 2026
 
 ## Introduction {#introduction}
 
@@ -23,9 +23,11 @@ The Best Books of 2026 is an accessible guide to the books chosen by year-end be
 
 The guide is intended to help you discover books and decide what to read next. Its rankings summarize the included sources, not every book's literary merit or popularity. Coverage is incomplete; the source notes show which selections are fully or partly recorded.
 
-This guide covers **191 books**, grouped by kind of book, with the kinds in alphabetical order. Within each kind, the books come in ranked order, highest first. Under each title come its details: **Author**, **Chosen by**, **Points**, and then, when known, **Earlier English edition**, **Publisher**, **Subtitle**, **Topic**, **Translation** and **Contributors**. Each entry ends with a link that searches Amazon for the book; the search shows whatever editions Amazon has, which may or may not include an e-book or audiobook. Illustrated books and comics may rely heavily on visual content; check the particular edition for accessibility. Appendixes list every book by title and every writer by surname. Titles ignore a leading "A", "An" or "The"; all sorting ignores case.
+Coverage: 203 books from 6 publications across 19 lists. Dated format evidence is included for 15 books; other books have not been checked for formats in this guide.
 
-BestBooks2026.db is the companion database for DbDo, distributed through the [DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/), for searching, sorting and keeping a reading list.
+Books are grouped by kind, with the kinds in alphabetical order. Within each kind, the books come in ranked order, highest first. Under each title come its details: **Author**, **Chosen by**, **Points**, and then, when known, **Earlier English edition**, **Publisher**, **Subtitle**, **Topic**, **Translation** and **Contributors**. Each entry ends with a link that searches Amazon for the book; the search shows whatever editions Amazon has, which may or may not include an e-book or audiobook. Illustrated books and comics may rely heavily on visual content; check the particular edition for accessibility. For some books, **Listed formats** and a dated source link identify formats recorded by a publisher or library. Formats can vary by country. A listing does not establish availability to you, compatibility with a screen reader, or the accessibility of illustrations. No listing here means unknown. Appendixes list every book by title and every writer by surname. Titles ignore a leading "A", "An" or "The"; all sorting ignores case.
+
+BestBooks2026.db is the companion database for DbDo, distributed through the [BestBooks2026 in the DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/#db-bestbooks2026), for searching, sorting and keeping a reading list.
 
 Which books the lists chose, and their ranks, are facts about the lists, linked below. This guide's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -33,14 +35,15 @@ Which books the lists chose, and their ranks, are facts about the lists, linked 
 
 - [Introduction](#introduction)
 - [How Books Were Chosen and Ranked](#method)
+- [The sources](#sources)
 - [The Top Ten](#top-ten)
 - [Chosen by More Than One Source](#more-than-one)
 - [Comics (5)](#kind-comics)
-- [Fiction (47)](#kind-fiction)
+- [Fiction (57)](#kind-fiction)
 - [Lifestyle (5)](#kind-lifestyle)
 - [Middle Grade (15)](#kind-middle-grade)
 - [Mystery (12)](#kind-mystery)
-- [Nonfiction (48)](#kind-nonfiction)
+- [Nonfiction (50)](#kind-nonfiction)
 - [Picture Books (19)](#kind-picture-books)
 - [Poetry (7)](#kind-poetry)
 - [Religion (4)](#kind-religion)
@@ -58,7 +61,7 @@ A source is one publication's year-end selection of the best books, however many
 
 1. **Serious.** It is a news or book-trade publication whose editors or critics review books as their work, or a documented year-end sales tally from an established measurer of book sales.
 2. **Year-end.** It is the publication's own selection of the best books of 2026, published at the end of that year.
-3. **Its own judgment.** Its staff or critics chose the books, or its count of sales did. Reader votes, paid placements, publishers' promotions, award shortlists and starred reviews do not count.
+3. **Its own judgment.** Its staff or critics chose the books, or its count of sales did. Reader votes, paid placements, publishers' promotions, award shortlists and starred reviews do not count. An article framed for holiday reading or gifts qualifies only if it explicitly presents the publication's own independent year-end editorial selections.
 4. **Open to check.** Its lists are public on the web, at addresses given below, so anyone can check them.
 5. **Complete.** Every eligible book in each list used here is recorded, with its rank when the list numbers its books. Explicitly ineligible selections are identified and excluded. A publication with other lists not yet recorded is identified as partial coverage.
 
@@ -79,23 +82,37 @@ A book's points are the sum over the sources that chose it, so a book chosen by 
 
 A book is eligible when a qualifying source selected it in its 2026 year-end list and a text-bearing English-language edition exists, including a translation. Books for young readers and graphic works can qualify, but explicitly wordless books do not. This is not a list limited to first publications in 2026. The source lists concern English-language editions; edition dates and language have not yet been checked title by title. A book known to have appeared in English before 2026 says so under **Earlier English edition**. Poetry and other genres can qualify.
 
-### The sources
+### The sources {#sources}
 
-This is a growing directory, not a survey of every 2026 list. Each list linked below is recorded in full; some publications have more lists not yet recorded, as each says. Points use each publication's full selection, so the results may change as more lists are added.
+This is a growing directory, not a survey of every 2026 list. Each list linked below is recorded in full for eligible works; some publications have more lists not yet recorded, as each says. Points use each publication's full selection, so the results may change as more lists are added.
 
-**ABC Arts (Australia).** Australia’s national public broadcaster; the annual Arts roundup presents its book critics’ own selections. All eleven selections in the ABC Arts year-end article are included. The article has no numerical ranking. Recorded here: 11 of its 11 books. Checked 16 December 2026.
+#### ABC Arts (Australia) {#source-abc-arts-australia}
+
+Australia’s national public broadcaster; the annual Arts roundup presents its book critics’ own selections. All eleven selections in the ABC Arts year-end article are included. The article has no numerical ranking. Recorded here: 11 of its 11 books. Checked 16 December 2026.
 
 - [ABC Arts (Australia), Best Books of 2026](https://www.abc.net.au/news/2026-12-16/best-books-2026-half-his-age-jennette-mccurdy-kin-tayari-jones/107442950) (11 books)
 
-**The Atlantic.** A national magazine with professional book criticism; its editors chose ten new books for the annual list on December 3. All ten titles are included; the list is not ranked. Recorded here: 10 of its 10 books. Checked 16 December 2026.
+#### The Atlantic {#source-the-atlantic}
+
+A national magazine with professional book criticism; its editors chose ten new books for the annual list on December 3. All ten titles are included; the list is not ranked. Recorded here: 10 of its 10 books. Checked 16 December 2026.
 
 - [The Atlantic, The Atlantic 10](https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/) (10 books)
 
-**The New Yorker.** The magazine’s editors and critics selected 24 essential reads for its December 2 year-end list. All 24 essentials (12 nonfiction and 12 fiction or poetry) are included; they are alphabetized by author, not ranked. The ongoing All Books collection is not the year-end selection. Recorded here: 24 of its 24 books. Checked 16 December 2026.
+#### The Independent {#source-the-independent}
+
+A UK newspaper; three named culture journalists chose and reviewed their own year-end picks in its Culture/Books/Features section. All 18 individually headed choices in the December 12 year-end editorial article were checked. The headline and introduction explicitly describe the year's best books; the URL's gift-guide label does not change the editorial nature of the selections. No numerical ranks are stated. Incidental mentions and honorable mentions do not count. Recorded here: 18 of its 18 books. Checked 16 December 2026.
+
+- [The Independent, 18 Best Books of 2026](https://www.independent.co.uk/arts-entertainment/books/features/best-books-2026-gift-guide-b3100378.html) (18 books)
+
+#### The New Yorker {#source-the-new-yorker}
+
+The magazine’s editors and critics selected 24 essential reads for its December 2 year-end list. All 24 essentials (12 nonfiction and 12 fiction or poetry) are included; they are alphabetized by author, not ranked. The ongoing All Books collection is not the year-end selection. Recorded here: 24 of its 24 books. Checked 16 December 2026.
 
 - [The New Yorker, The Essential Reads](https://www.newyorker.com/best-books-2026) (24 books)
 
-**Publishers Weekly.** The book trade's weekly magazine since 1872; its reviews editors choose the list each year. All 150 announced titles on thirteen lists were reviewed, including 100 adult and 50 children’s or young-adult selections. Of these, 149 eligible works are ranked; one explicitly wordless picture book (Night Ride) is excluded. The Top 10 precede the other 140 published placements; the declared size remains 150. Recorded here: 149 of its 150 books, with 1 book left out as not eligible. Checked 16 December 2026.
+#### Publishers Weekly {#source-publishers-weekly}
+
+The book trade's weekly magazine since 1872; its reviews editors choose the list each year. All 150 announced titles on thirteen lists were reviewed, including 100 adult and 50 children’s or young-adult selections. Of these, 149 eligible works are ranked; one explicitly wordless picture book (Night Ride) is excluded. The Top 10 precede the other 140 published placements; the declared size remains 150. Recorded here: 149 of its 150 books, with 1 book left out as not eligible. Checked 16 December 2026.
 
 - [Publishers Weekly: how the selection was made](https://best-books.publishersweekly.com/pw/best-books/2026)
 - [Publishers Weekly, Top 10](https://best-books.publishersweekly.com/pw/best-books/2026/top-10) (10 books)
@@ -112,7 +129,9 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Publishers Weekly, Science Fiction, Fantasy and Horror](https://best-books.publishersweekly.com/pw/best-books/2026/sf-fantasy-horror) (8 books)
 - [Publishers Weekly, Young Adult](https://best-books.publishersweekly.com/pw/best-books/2026/young-adult) (15 books)
 
-**TIME.** A national news magazine since 1923; its books editor and staff journalists choose the list through year-round reading and debate. The two complete top-ten lists are included (20 distinct books); all 20 also appear in the 100 must-read collection according to a separate published index. This guide treats the top tens as a joint first tier of the 100; TIME does not publish a combined ranking. The other 80 titles have not yet been imported. Recorded here: 20 of its 100 books. Checked 16 December 2026.
+#### TIME {#source-time}
+
+A national news magazine since 1923; its books editor and staff journalists choose the list through year-round reading and debate. The two complete top-ten lists are included (20 distinct books); all 20 also appear in the 100 must-read collection according to a separate published index. This guide treats the top tens as a joint first tier of the 100; TIME does not publish a combined ranking. The other 80 titles have not yet been imported. Recorded here: 20 of its 100 books. Checked 16 December 2026.
 
 - [TIME: how the selection was made](https://time.com/article/2026/11/17/how-we-chose-100-must-read-books-of-2026/)
 - [TIME, Top 10 Fiction](https://time.com/article/2026/12/11/the-10-best-fiction-books-of-2026/) (10 books)
@@ -122,30 +141,32 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 1. [The Disappearers](#book-the-disappearers), by Marlon James (345.2 points)
 2. [Transcription](#book-transcription), by Ben Lerner (341.2 points)
-3. [Cool Machine](#book-cool-machine), by Colson Whitehead (248.5 points)
-4. [Days of Love and Rage](#book-days-of-love-and-rage), by Anand Gopal (246.7 points)
-5. [On Morrison](#book-on-morrison), by Namwali Serpell (246.0 points)
-6. [London Falling](#book-london-falling), by Patrick Radden Keefe (173.7 points)
-7. [The Palm House](#book-the-palm-house), by Gwendoline Riley (173.5 points)
-8. [American Hagwon](#book-american-hagwon), by Min Jin Lee (169.7 points)
-9. [Catch the Devil](#book-catch-the-devil), by Pamela Colloff (169.7 points)
-10. [Kin](#book-kin), by Tayari Jones (166.7 points)
+3. [London Falling](#book-london-falling), by Patrick Radden Keefe (248.7 points)
+4. [Cool Machine](#book-cool-machine), by Colson Whitehead (248.5 points)
+5. [Days of Love and Rage](#book-days-of-love-and-rage), by Anand Gopal (246.7 points)
+6. [On Morrison](#book-on-morrison), by Namwali Serpell (246.0 points)
+7. [American Hagwon](#book-american-hagwon), by Min Jin Lee (244.7 points)
+8. [Kin](#book-kin), by Tayari Jones (241.7 points)
+9. [Switzy](#book-switzy), by Emma Cline (225.0 points)
+10. [The Castle](#book-the-castle), by Jon Ronson (173.5 points)
 
 ## Chosen by More Than One Source {#more-than-one}
 
 - [The Disappearers](#book-the-disappearers), by Marlon James (345.2 points)
 - [Transcription](#book-transcription), by Ben Lerner (341.2 points)
+- [London Falling](#book-london-falling), by Patrick Radden Keefe (248.7 points)
 - [Cool Machine](#book-cool-machine), by Colson Whitehead (248.5 points)
 - [Days of Love and Rage](#book-days-of-love-and-rage), by Anand Gopal (246.7 points)
 - [On Morrison](#book-on-morrison), by Namwali Serpell (246.0 points)
-- [London Falling](#book-london-falling), by Patrick Radden Keefe (173.7 points)
+- [American Hagwon](#book-american-hagwon), by Min Jin Lee (244.7 points)
+- [Kin](#book-kin), by Tayari Jones (241.7 points)
+- [Switzy](#book-switzy), by Emma Cline (225.0 points)
+- [The Castle](#book-the-castle), by Jon Ronson (173.5 points)
 - [The Palm House](#book-the-palm-house), by Gwendoline Riley (173.5 points)
-- [American Hagwon](#book-american-hagwon), by Min Jin Lee (169.7 points)
 - [Catch the Devil](#book-catch-the-devil), by Pamela Colloff (169.7 points)
-- [Kin](#book-kin), by Tayari Jones (166.7 points)
 - [The Yahoo Boys](#book-the-yahoo-boys), by Carlos Barragán (164.0 points)
+- [Famesick](#book-famesick), by Lena Dunham (150.0 points)
 - [The Hill](#book-the-hill), by Harriet Clark (150.0 points)
-- [Switzy](#book-switzy), by Emma Cline (150.0 points)
 - [The Frenchmen](#book-the-frenchmen), by Emily Eakin (148.3 points)
 - [In Trees](#book-in-trees), by Robert Moor (148.3 points)
 - [A Tender Age](#book-a-tender-age), by Chang-rae Lee (148.3 points)
@@ -158,7 +179,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Comics
 
-**Points:** 73.3, from 1 source; place 61 of 191
+**Points:** 73.3, from 1 source; place 73 of 203
 
 **Publisher:** Fantagraphics
 
@@ -174,7 +195,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Comics
 
-**Points:** 73.3, from 1 source; place 73 of 191
+**Points:** 73.3, from 1 source; place 85 of 203
 
 **Publisher:** Black Dog & Leventhal
 
@@ -190,7 +211,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Comics
 
-**Points:** 73.3, from 1 source; place 75 of 191
+**Points:** 73.3, from 1 source; place 87 of 203
 
 **Publisher:** Arsenal Pulp
 
@@ -206,7 +227,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Comics
 
-**Points:** 73.3, from 1 source; place 78 of 191
+**Points:** 73.3, from 1 source; place 90 of 203
 
 **Publisher:** Drawn & Quarterly
 
@@ -220,7 +241,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Comics
 
-**Points:** 73.3, from 1 source; place 135 of 191
+**Points:** 73.3, from 1 source; place 147 of 203
 
 **Publisher:** Avid Reader
 
@@ -228,7 +249,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for The Nightingales by Emil Wilson](https://www.amazon.com/s?i=stripbooks&k=The+Nightingales+Emil+Wilson)
 
-## Fiction (47) {#kind-fiction}
+## Fiction (57) {#kind-fiction}
 
 ### The Disappearers {#book-the-disappearers}
 
@@ -236,11 +257,15 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Top 10; TIME, Top 10 Fiction, number 4; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
 
-**Points:** 345.2, from 4 sources; place 1 of 191
+**Points:** 345.2, from 4 sources; place 1 of 203
 
 **Publisher:** Riverhead
 
 **Topic:** Queer life and violence in Jamaica
+
+**Listed formats:** E-book; audiobook download
+
+[Format evidence for The Disappearers by Marlon James](https://www.penguinrandomhouse.com/books/742603/the-disappearers-by-marlon-james/) (checked 16 December 2026)
 
 [Search Amazon for The Disappearers by Marlon James](https://www.amazon.com/s?i=stripbooks&k=The+Disappearers+Marlon+James)
 
@@ -250,11 +275,15 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026; Publishers Weekly, Top 10; TIME, Top 10 Fiction, number 8; The New Yorker, The Essential Reads
 
-**Points:** 341.2, from 4 sources; place 2 of 191
+**Points:** 341.2, from 4 sources; place 2 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Topic:** A writer and a lost recording
+**Topic:** An interview without a recorder becomes a meditation on friendship, memory and technology
+
+**Listed formats:** E-book; audiobook download
+
+[Format evidence for Transcription by Ben Lerner](https://catalog.freelibrary.org/Record/2823123/Versions) (checked 16 December 2026)
 
 [Search Amazon for Transcription by Ben Lerner](https://www.amazon.com/s?i=stripbooks&k=Transcription+Ben+Lerner)
 
@@ -264,39 +293,33 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Top 10; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
 
-**Points:** 248.5, from 3 sources; place 3 of 191
+**Points:** 248.5, from 3 sources; place 4 of 203
 
 **Publisher:** Doubleday
 
-**Topic:** New York City
+**Topic:** The final Harlem Trilogy novel, set in 1980s New York
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for Cool Machine by Colson Whitehead](https://www.penguinrandomhouse.com/books/742026/cool-machine-by-colson-whitehead/) (checked 16 December 2026)
 
 [Search Amazon for Cool Machine by Colson Whitehead](https://www.amazon.com/s?i=stripbooks&k=Cool+Machine+Colson+Whitehead)
-
-### The Palm House {#book-the-palm-house}
-
-**Author:** Gwendoline Riley
-
-**Chosen by:** Publishers Weekly, Top 10; The New Yorker, The Essential Reads
-
-**Points:** 173.5, from 2 sources; place 7 of 191
-
-**Publisher:** New York Review Books
-
-**Topic:** Cultural workers
-
-[Search Amazon for The Palm House by Gwendoline Riley](https://www.amazon.com/s?i=stripbooks&k=The+Palm+House+Gwendoline+Riley)
 
 ### American Hagwon {#book-american-hagwon}
 
 **Author:** Min Jin Lee
 
-**Chosen by:** TIME, Top 10 Fiction, number 6; The New Yorker, The Essential Reads
+**Chosen by:** TIME, Top 10 Fiction, number 6; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
 
-**Points:** 169.7, from 2 sources; place 8 of 191
+**Points:** 244.7, from 3 sources; place 7 of 203
 
 **Publisher:** Cardinal
 
 **Topic:** Korean diaspora and education
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for American Hagwon by Min Jin Lee](https://www.hachettebookgroup.com/titles/min-jin-lee/american-hagwon/9781538752036/) (checked 16 December 2026)
 
 [Search Amazon for American Hagwon by Min Jin Lee](https://www.amazon.com/s?i=stripbooks&k=American+Hagwon+Min+Jin+Lee)
 
@@ -304,13 +327,53 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Author:** Tayari Jones
 
-**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, Top 10 Fiction, number 9
+**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, Top 10 Fiction, number 9; The Independent, 18 Best Books of 2026
 
-**Points:** 166.7, from 2 sources; place 10 of 191
+**Points:** 241.7, from 3 sources; place 8 of 203
 
 **Topic:** Family ties and childhood needs
 
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for Kin by Tayari Jones](https://www.penguinrandomhouse.com/books/635411/kin-oprahs-book-club-by-tayari-jones/9780593913130/) (checked 16 December 2026)
+
 [Search Amazon for Kin by Tayari Jones](https://www.amazon.com/s?i=stripbooks&k=Kin+Tayari+Jones)
+
+### Switzy {#book-switzy}
+
+**Author:** Emma Cline
+
+**Chosen by:** The Atlantic, The Atlantic 10; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
+
+**Points:** 225.0, from 3 sources; place 9 of 203
+
+**Publisher:** Random House
+
+**Topic:** Aging, memory and strained family ties
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for Switzy by Emma Cline](https://www.penguinrandomhouse.com/books/717336/switzy-by-emma-cline/) (checked 16 December 2026)
+
+[Search Amazon for Switzy by Emma Cline](https://www.amazon.com/s?i=stripbooks&k=Switzy+Emma+Cline)
+
+### The Palm House {#book-the-palm-house}
+
+**Author:** Gwendoline Riley
+
+**Chosen by:** Publishers Weekly, Top 10; The New Yorker, The Essential Reads
+
+**Points:** 173.5, from 2 sources; place 11 of 203
+
+**Publisher:** New York Review Books
+
+**Topic:** Longtime friendship, grief and work in London’s literary world
+
+**Listed formats:** E-book
+
+[Format evidence for The Palm House by Gwendoline Riley](https://www.nyrb.com/products/the-palm-house) (checked 16 December 2026)
+
+[Search Amazon for The Palm House by Gwendoline Riley](https://www.amazon.com/s?i=stripbooks&k=The+Palm+House+Gwendoline+Riley)
 
 ### The Hill {#book-the-hill}
 
@@ -318,7 +381,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
 
-**Points:** 150.0, from 2 sources; place 12 of 191
+**Points:** 150.0, from 2 sources; place 15 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -326,27 +389,13 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for The Hill by Harriet Clark](https://www.amazon.com/s?i=stripbooks&k=The+Hill+Harriet+Clark)
 
-### Switzy {#book-switzy}
-
-**Author:** Emma Cline
-
-**Chosen by:** The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
-
-**Points:** 150.0, from 2 sources; place 13 of 191
-
-**Publisher:** Random House
-
-**Topic:** Aging, memory and strained family ties
-
-[Search Amazon for Switzy by Emma Cline](https://www.amazon.com/s?i=stripbooks&k=Switzy+Emma+Cline)
-
 ### A Tender Age {#book-a-tender-age}
 
 **Author:** Chang-rae Lee
 
 **Chosen by:** Publishers Weekly, Fiction; The New Yorker, The Essential Reads
 
-**Points:** 148.3, from 2 sources; place 16 of 191
+**Points:** 148.3, from 2 sources; place 18 of 203
 
 **Publisher:** Riverhead
 
@@ -360,9 +409,15 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Fiction, number 1
 
-**Points:** 99.7, from 1 source; place 17 of 191
+**Points:** 99.7, from 1 source; place 19 of 203
 
-**Topic:** Marriage under strain
+**Publisher:** Knopf
+
+**Topic:** Marriage, literary appropriation, memory and betrayal
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for Luna, Phoenix, Queen by Julie Orringer](https://www.penguinrandomhouse.com/books/805796/luna-phoenix-queen-by-julie-orringer/9798217207886/) (checked 16 December 2026)
 
 [Search Amazon for Luna, Phoenix, Queen by Julie Orringer](https://www.amazon.com/s?i=stripbooks&k=Luna%2C+Phoenix%2C+Queen+Julie+Orringer)
 
@@ -372,7 +427,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Fiction, number 2
 
-**Points:** 98.7, from 1 source; place 19 of 191
+**Points:** 98.7, from 1 source; place 21 of 203
 
 **Topic:** Homecoming on a Scottish island
 
@@ -384,7 +439,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Top 10
 
-**Points:** 98.5, from 1 source; place 23 of 191
+**Points:** 98.5, from 1 source; place 24 of 203
 
 **Publisher:** Hogarth
 
@@ -398,7 +453,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Fiction, number 3
 
-**Points:** 97.7, from 1 source; place 26 of 191
+**Points:** 97.7, from 1 source; place 27 of 203
 
 **Topic:** Two artists whose lives intersect in Moscow
 
@@ -410,7 +465,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Fiction, number 5
 
-**Points:** 95.7, from 1 source; place 28 of 191
+**Points:** 95.7, from 1 source; place 29 of 203
 
 **Topic:** Domestic life and social satire
 
@@ -422,9 +477,15 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Fiction, number 7
 
-**Points:** 93.7, from 1 source; place 30 of 191
+**Points:** 93.7, from 1 source; place 31 of 203
 
-**Topic:** Solitude on a Washington island
+**Publisher:** Mariner Books
+
+**Topic:** Three women connected by a man’s murder confront abuse, revenge and justice
+
+**Listed formats:** E-book; audiobook download
+
+[Format evidence for Whidbey by T Kira Madden](https://kcls.bibliocommons.com/v2/record/S82C2604230) (checked 16 December 2026)
 
 [Search Amazon for Whidbey by T Kira Madden](https://www.amazon.com/s?i=stripbooks&k=Whidbey+T+Kira+Madden)
 
@@ -434,7 +495,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Fiction, number 10
 
-**Points:** 90.7, from 1 source; place 33 of 191
+**Points:** 90.7, from 1 source; place 34 of 203
 
 **Topic:** A college student recovering from trauma
 
@@ -446,7 +507,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 34 of 191
+**Points:** 75.0, from 1 source; place 36 of 203
 
 **Publisher:** Semiotext(e)
 
@@ -460,7 +521,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 35 of 191
+**Points:** 75.0, from 1 source; place 37 of 203
 
 **Publisher:** Knopf
 
@@ -468,13 +529,25 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for Beginning Middle End by Valeria Luiselli](https://www.amazon.com/s?i=stripbooks&k=Beginning+Middle+End+Valeria+Luiselli)
 
+### Brawler {#book-brawler}
+
+**Author:** Lauren Groff
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 39 of 203
+
+**Topic:** Short stories about conflict and resilience
+
+[Search Amazon for Brawler by Lauren Groff](https://www.amazon.com/s?i=stripbooks&k=Brawler+Lauren+Groff)
+
 ### The Copywriter {#book-the-copywriter}
 
 **Author:** Daniel Poppick
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 37 of 191
+**Points:** 75.0, from 1 source; place 41 of 203
 
 **Publisher:** Scribner
 
@@ -482,19 +555,59 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for The Copywriter by Daniel Poppick](https://www.amazon.com/s?i=stripbooks&k=The+Copywriter+Daniel+Poppick)
 
+### Dad Had a Bad Day {#book-dad-had-a-bad-day}
+
+**Author:** Ashton Politanoff
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 42 of 203
+
+**Topic:** Dark comedy about work, family and tennis
+
+[Search Amazon for Dad Had a Bad Day by Ashton Politanoff](https://www.amazon.com/s?i=stripbooks&k=Dad+Had+a+Bad+Day+Ashton+Politanoff)
+
+### The End of Everything {#book-the-end-of-everything}
+
+**Author:** M John Harrison
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 43 of 203
+
+**Topic:** Speculative novel about life amid catastrophe
+
+[Search Amazon for The End of Everything by M John Harrison](https://www.amazon.com/s?i=stripbooks&k=The+End+of+Everything+M+John+Harrison)
+
 ### Good People {#book-good-people}
 
 **Author:** Patmeena Sabit
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 41 of 191
+**Points:** 75.0, from 1 source; place 46 of 203
 
 **Publisher:** Virago
 
-**Topic:** Mystery involving an Afghan American family
+**Topic:** A tragedy exposes tensions around belonging and prejudice in an Afghan American family
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for Good People by Patmeena Sabit](https://www.penguinrandomhouse.com/books/777077/good-people-by-patmeena-sabit/) (checked 16 December 2026)
 
 [Search Amazon for Good People by Patmeena Sabit](https://www.amazon.com/s?i=stripbooks&k=Good+People+Patmeena+Sabit)
+
+### The Good Time {#book-the-good-time}
+
+**Author:** Nell Stevens
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 47 of 203
+
+**Topic:** Short stories exploring everyday and uncanny experiences
+
+[Search Amazon for The Good Time by Nell Stevens](https://www.amazon.com/s?i=stripbooks&k=The+Good+Time+Nell+Stevens)
 
 ### Half His Age {#book-half-his-age}
 
@@ -502,7 +615,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 42 of 191
+**Points:** 75.0, from 1 source; place 48 of 203
 
 **Publisher:** Fourth Estate
 
@@ -510,13 +623,39 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for Half His Age by Jennette McCurdy](https://www.amazon.com/s?i=stripbooks&k=Half+His+Age+Jennette+McCurdy)
 
+### Hooked {#book-hooked}
+
+**Author:** Asako Yuzuki
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 49 of 203
+
+**Topic:** Friendship, obsession and social isolation
+
+**Translation:** from the Japanese by Polly Barton
+
+[Search Amazon for Hooked by Asako Yuzuki](https://www.amazon.com/s?i=stripbooks&k=Hooked+Asako+Yuzuki)
+
+### I Want You To Be Happy {#book-i-want-you-to-be-happy}
+
+**Author:** Jem Calder
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 50 of 203
+
+**Topic:** Contemporary relationships and alienation
+
+[Search Amazon for I Want You To Be Happy by Jem Calder](https://www.amazon.com/s?i=stripbooks&k=I+Want+You+To+Be+Happy+Jem+Calder)
+
 ### In a Common Hour {#book-in-a-common-hour}
 
 **Author:** Sita Walker
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 43 of 191
+**Points:** 75.0, from 1 source; place 51 of 203
 
 **Publisher:** Ultimo Press
 
@@ -524,13 +663,61 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for In a Common Hour by Sita Walker](https://www.amazon.com/s?i=stripbooks&k=In+a+Common+Hour+Sita+Walker)
 
+### Little Vanities {#book-little-vanities}
+
+**Author:** Sarah Gilmartin
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 54 of 203
+
+**Topic:** Two couples and the strains of long relationships
+
+[Search Amazon for Little Vanities by Sarah Gilmartin](https://www.amazon.com/s?i=stripbooks&k=Little+Vanities+Sarah+Gilmartin)
+
+### Lost Lambs {#book-lost-lambs}
+
+**Author:** Madeline Cash
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 55 of 203
+
+**Topic:** Satirical novel about a family in crisis
+
+[Search Amazon for Lost Lambs by Madeline Cash](https://www.amazon.com/s?i=stripbooks&k=Lost+Lambs+Madeline+Cash)
+
+### May We Feed the King {#book-may-we-feed-the-king}
+
+**Author:** Rebecca Perry
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 56 of 203
+
+**Topic:** Literary novel linking a curator's work and historical lives
+
+[Search Amazon for May We Feed the King by Rebecca Perry](https://www.amazon.com/s?i=stripbooks&k=May+We+Feed+the+King+Rebecca+Perry)
+
+### Natural Disaster {#book-natural-disaster}
+
+**Author:** Lisa Owens
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 57 of 203
+
+**Topic:** Motherhood, work and a chaotic final day of leave
+
+[Search Amazon for Natural Disaster by Lisa Owens](https://www.amazon.com/s?i=stripbooks&k=Natural+Disaster+Lisa+Owens)
+
 ### Now I Surrender {#book-now-i-surrender}
 
 **Author:** Álvaro Enrigue
 
 **Chosen by:** The Atlantic, The Atlantic 10
 
-**Points:** 75.0, from 1 source; place 46 of 191
+**Points:** 75.0, from 1 source; place 58 of 203
 
 **Publisher:** Riverhead
 
@@ -546,7 +733,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 47 of 191
+**Points:** 75.0, from 1 source; place 59 of 203
 
 **Publisher:** Faber
 
@@ -560,7 +747,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 49 of 191
+**Points:** 75.0, from 1 source; place 61 of 203
 
 **Earlier English edition:** 2024-11-12
 
@@ -578,7 +765,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 51 of 191
+**Points:** 75.0, from 1 source; place 63 of 203
 
 **Earlier English edition:** 2025-10-21
 
@@ -594,7 +781,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 54 of 191
+**Points:** 75.0, from 1 source; place 66 of 203
 
 **Publisher:** Knopf
 
@@ -608,7 +795,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 55 of 191
+**Points:** 75.0, from 1 source; place 67 of 203
 
 **Publisher:** UQP
 
@@ -622,7 +809,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 60 of 191
+**Points:** 73.3, from 1 source; place 72 of 203
 
 **Earlier English edition:** 2023
 
@@ -640,7 +827,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 62 of 191
+**Points:** 73.3, from 1 source; place 74 of 203
 
 **Publisher:** Two Dollar Radio
 
@@ -654,7 +841,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 67 of 191
+**Points:** 73.3, from 1 source; place 79 of 203
 
 **Publisher:** Archipelago
 
@@ -670,7 +857,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 82 of 191
+**Points:** 73.3, from 1 source; place 94 of 203
 
 **Publisher:** Random House
 
@@ -684,7 +871,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 85 of 191
+**Points:** 73.3, from 1 source; place 97 of 203
 
 **Publisher:** Grove/Gay
 
@@ -698,7 +885,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 87 of 191
+**Points:** 73.3, from 1 source; place 99 of 203
 
 **Publisher:** New Directions
 
@@ -712,7 +899,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 88 of 191
+**Points:** 73.3, from 1 source; place 100 of 203
 
 **Publisher:** Knopf
 
@@ -726,7 +913,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 97 of 191
+**Points:** 73.3, from 1 source; place 109 of 203
 
 **Publisher:** Hogarth
 
@@ -740,7 +927,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 112 of 191
+**Points:** 73.3, from 1 source; place 124 of 203
 
 **Publisher:** Riverhead
 
@@ -754,7 +941,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 117 of 191
+**Points:** 73.3, from 1 source; place 129 of 203
 
 **Publisher:** Harper
 
@@ -768,7 +955,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 119 of 191
+**Points:** 73.3, from 1 source; place 131 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -782,7 +969,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 123 of 191
+**Points:** 73.3, from 1 source; place 135 of 203
 
 **Publisher:** Soho
 
@@ -796,7 +983,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 134 of 191
+**Points:** 73.3, from 1 source; place 146 of 203
 
 **Publisher:** Astra House
 
@@ -810,7 +997,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 137 of 191
+**Points:** 73.3, from 1 source; place 149 of 203
 
 **Publisher:** Morrow
 
@@ -824,7 +1011,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 138 of 191
+**Points:** 73.3, from 1 source; place 150 of 203
 
 **Publisher:** Norton
 
@@ -838,7 +1025,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 145 of 191
+**Points:** 73.3, from 1 source; place 157 of 203
 
 **Publisher:** Knopf
 
@@ -852,7 +1039,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 159 of 191
+**Points:** 73.3, from 1 source; place 171 of 203
 
 **Publisher:** Penguin Press
 
@@ -868,7 +1055,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 164 of 191
+**Points:** 73.3, from 1 source; place 176 of 203
 
 **Publisher:** Europa
 
@@ -884,7 +1071,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Fiction
 
-**Points:** 73.3, from 1 source; place 166 of 191
+**Points:** 73.3, from 1 source; place 178 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -902,7 +1089,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Lifestyle
 
-**Points:** 73.3, from 1 source; place 59 of 191
+**Points:** 73.3, from 1 source; place 71 of 203
 
 **Publisher:** St. Martin’s
 
@@ -918,7 +1105,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Lifestyle
 
-**Points:** 73.3, from 1 source; place 89 of 191
+**Points:** 73.3, from 1 source; place 101 of 203
 
 **Publisher:** Ten Speed
 
@@ -934,7 +1121,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Lifestyle
 
-**Points:** 73.3, from 1 source; place 131 of 191
+**Points:** 73.3, from 1 source; place 143 of 203
 
 **Publisher:** Artisan
 
@@ -950,7 +1137,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Lifestyle
 
-**Points:** 73.3, from 1 source; place 142 of 191
+**Points:** 73.3, from 1 source; place 154 of 203
 
 **Earlier English edition:** 2025-11-04
 
@@ -968,7 +1155,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Lifestyle
 
-**Points:** 73.3, from 1 source; place 147 of 191
+**Points:** 73.3, from 1 source; place 159 of 203
 
 **Publisher:** Bloomsbury Academic
 
@@ -986,7 +1173,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 76 of 191
+**Points:** 73.3, from 1 source; place 88 of 203
 
 **Publisher:** Amulet
 
@@ -1002,7 +1189,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 79 of 191
+**Points:** 73.3, from 1 source; place 91 of 203
 
 **Publisher:** Holiday House/Porter
 
@@ -1016,7 +1203,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 103 of 191
+**Points:** 73.3, from 1 source; place 115 of 203
 
 **Publisher:** Levine Querido
 
@@ -1030,7 +1217,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 115 of 191
+**Points:** 73.3, from 1 source; place 127 of 203
 
 **Publisher:** HarperCollins
 
@@ -1048,7 +1235,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 118 of 191
+**Points:** 73.3, from 1 source; place 130 of 203
 
 **Publisher:** Scholastic Press
 
@@ -1064,7 +1251,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 120 of 191
+**Points:** 73.3, from 1 source; place 132 of 203
 
 **Publisher:** Random House
 
@@ -1078,7 +1265,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 122 of 191
+**Points:** 73.3, from 1 source; place 134 of 203
 
 **Publisher:** Elsewhere
 
@@ -1094,7 +1281,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 129 of 191
+**Points:** 73.3, from 1 source; place 141 of 203
 
 **Publisher:** Philomel
 
@@ -1108,7 +1295,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 154 of 191
+**Points:** 73.3, from 1 source; place 166 of 203
 
 **Publisher:** Roaring Brook
 
@@ -1122,7 +1309,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 155 of 191
+**Points:** 73.3, from 1 source; place 167 of 203
 
 **Publisher:** Dial
 
@@ -1136,7 +1323,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 162 of 191
+**Points:** 73.3, from 1 source; place 174 of 203
 
 **Publisher:** Greenwillow
 
@@ -1150,7 +1337,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 163 of 191
+**Points:** 73.3, from 1 source; place 175 of 203
 
 **Publisher:** Putnam
 
@@ -1164,7 +1351,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 172 of 191
+**Points:** 73.3, from 1 source; place 184 of 203
 
 **Publisher:** Stonefruit
 
@@ -1178,7 +1365,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 183 of 191
+**Points:** 73.3, from 1 source; place 195 of 203
 
 **Publisher:** Holiday House/Porter
 
@@ -1192,7 +1379,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Middle Grade
 
-**Points:** 73.3, from 1 source; place 191 of 191
+**Points:** 73.3, from 1 source; place 203 of 203
 
 **Publisher:** Penguin Workshop
 
@@ -1210,7 +1397,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 63 of 191
+**Points:** 73.3, from 1 source; place 75 of 203
 
 **Publisher:** Doubleday
 
@@ -1224,7 +1411,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 68 of 191
+**Points:** 73.3, from 1 source; place 80 of 203
 
 **Publisher:** Soho Crime
 
@@ -1238,7 +1425,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 86 of 191
+**Points:** 73.3, from 1 source; place 98 of 203
 
 **Publisher:** Little, Brown
 
@@ -1252,7 +1439,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 93 of 191
+**Points:** 73.3, from 1 source; place 105 of 203
 
 **Publisher:** One World
 
@@ -1266,7 +1453,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 98 of 191
+**Points:** 73.3, from 1 source; place 110 of 203
 
 **Publisher:** Crooked Lane
 
@@ -1280,7 +1467,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 99 of 191
+**Points:** 73.3, from 1 source; place 111 of 203
 
 **Publisher:** Harper
 
@@ -1294,7 +1481,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 128 of 191
+**Points:** 73.3, from 1 source; place 140 of 203
 
 **Publisher:** Berkley
 
@@ -1308,7 +1495,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 132 of 191
+**Points:** 73.3, from 1 source; place 144 of 203
 
 **Publisher:** Atlantic Crime
 
@@ -1322,7 +1509,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 144 of 191
+**Points:** 73.3, from 1 source; place 156 of 203
 
 **Publisher:** Morrow
 
@@ -1336,7 +1523,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 146 of 191
+**Points:** 73.3, from 1 source; place 158 of 203
 
 **Publisher:** Mysterious Press
 
@@ -1350,7 +1537,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 178 of 191
+**Points:** 73.3, from 1 source; place 190 of 203
 
 **Publisher:** Mulholland
 
@@ -1364,7 +1551,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Mystery
 
-**Points:** 73.3, from 1 source; place 186 of 191
+**Points:** 73.3, from 1 source; place 198 of 203
 
 **Publisher:** Crooked Lane
 
@@ -1372,7 +1559,25 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for The Windowman by Christopher Goffard](https://www.amazon.com/s?i=stripbooks&k=The+Windowman+Christopher+Goffard)
 
-## Nonfiction (48) {#kind-nonfiction}
+## Nonfiction (50) {#kind-nonfiction}
+
+### London Falling {#book-london-falling}
+
+**Author:** Patrick Radden Keefe
+
+**Chosen by:** TIME, Top 10 Nonfiction, number 2; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
+
+**Points:** 248.7, from 3 sources; place 3 of 203
+
+**Publisher:** Doubleday
+
+**Topic:** True crime and a death in the Thames
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for London Falling by Patrick Radden Keefe](https://www.penguinrandomhouse.com/books/704979/london-falling-by-patrick-radden-keefe/) (checked 16 December 2026)
+
+[Search Amazon for London Falling by Patrick Radden Keefe](https://www.amazon.com/s?i=stripbooks&k=London+Falling+Patrick+Radden+Keefe)
 
 ### Days of Love and Rage {#book-days-of-love-and-rage}
 
@@ -1380,13 +1585,17 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 4; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
 
-**Points:** 246.7, from 3 sources; place 4 of 191
+**Points:** 246.7, from 3 sources; place 5 of 203
 
 **Publisher:** Simon & Schuster
 
 **Subtitle:** A Story of Ordinary People Forging a Revolution
 
-**Topic:** Civil war and democracy in Syria
+**Topic:** Lives of six Syrians involved in the revolution and experiment in local democracy
+
+**Listed formats:** E-book; audiobook download
+
+[Format evidence for Days of Love and Rage by Anand Gopal](https://www.simonandschuster.net/books/Days-of-Love-and-Rage/Anand-Gopal/9781668062197) (checked 16 December 2026)
 
 [Search Amazon for Days of Love and Rage by Anand Gopal](https://www.amazon.com/s?i=stripbooks&k=Days+of+Love+and+Rage+Anand+Gopal)
 
@@ -1396,27 +1605,37 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction; TIME, Top 10 Nonfiction, number 3; The New Yorker, The Essential Reads
 
-**Points:** 246.0, from 3 sources; place 5 of 191
+**Points:** 246.0, from 3 sources; place 6 of 203
 
 **Publisher:** Hogarth
 
 **Topic:** Literary criticism of Toni Morrison
 
+**Listed formats:** E-book; audiobook download
+
+[Format evidence for On Morrison by Namwali Serpell](https://www.penguinrandomhouse.com/books/752344/on-morrison-by-namwali-serpell/) (checked 16 December 2026)
+
 [Search Amazon for On Morrison by Namwali Serpell](https://www.amazon.com/s?i=stripbooks&k=On+Morrison+Namwali+Serpell)
 
-### London Falling {#book-london-falling}
+### The Castle {#book-the-castle}
 
-**Author:** Patrick Radden Keefe
+**Author:** Jon Ronson
 
-**Chosen by:** TIME, Top 10 Nonfiction, number 2; The New Yorker, The Essential Reads
+**Chosen by:** Publishers Weekly, Top 10; The Independent, 18 Best Books of 2026
 
-**Points:** 173.7, from 2 sources; place 6 of 191
+**Points:** 173.5, from 2 sources; place 10 of 203
 
-**Publisher:** Doubleday
+**Publisher:** Riverhead
 
-**Topic:** True crime and a death in the Thames
+**Subtitle:** Adventures in a World of Unraveling Men
 
-[Search Amazon for London Falling by Patrick Radden Keefe](https://www.amazon.com/s?i=stripbooks&k=London+Falling+Patrick+Radden+Keefe)
+**Topic:** A personal investigation of online radicalization and the modern crisis of masculinity
+
+**Listed formats:** E-book; audiobook download
+
+[Format evidence for The Castle by Jon Ronson](https://www.penguin.co.uk/books/455289/the-castle-by-ronson-jon/9781405982085) (checked 16 December 2026)
+
+[Search Amazon for The Castle by Jon Ronson](https://www.amazon.com/s?i=stripbooks&k=The+Castle+Jon+Ronson)
 
 ### Catch the Devil {#book-catch-the-devil}
 
@@ -1424,11 +1643,15 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 6; The New Yorker, The Essential Reads
 
-**Points:** 169.7, from 2 sources; place 9 of 191
+**Points:** 169.7, from 2 sources; place 12 of 203
 
 **Publisher:** Knopf
 
 **Topic:** Jailhouse informants and wrongful convictions
+
+**Listed formats:** E-book; audiobook download; large print
+
+[Format evidence for Catch the Devil by Pamela Colloff](https://www.penguinrandomhouse.com/books/665293/catch-the-devil-by-pamela-colloff/) (checked 16 December 2026)
 
 [Search Amazon for Catch the Devil by Pamela Colloff](https://www.amazon.com/s?i=stripbooks&k=Catch+the+Devil+Pamela+Colloff)
 
@@ -1438,7 +1661,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction; TIME, Top 10 Nonfiction, number 10
 
-**Points:** 164.0, from 2 sources; place 11 of 191
+**Points:** 164.0, from 2 sources; place 13 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -1448,13 +1671,27 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for The Yahoo Boys by Carlos Barragán](https://www.amazon.com/s?i=stripbooks&k=The+Yahoo+Boys+Carlos+Barrag%C3%A1n)
 
+### Famesick {#book-famesick}
+
+**Author:** Lena Dunham
+
+**Chosen by:** The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
+
+**Points:** 150.0, from 2 sources; place 14 of 203
+
+**Publisher:** Random House
+
+**Topic:** Memoir of celebrity, illness and creative life
+
+[Search Amazon for Famesick by Lena Dunham](https://www.amazon.com/s?i=stripbooks&k=Famesick+Lena+Dunham)
+
 ### The Frenchmen {#book-the-frenchmen}
 
 **Author:** Emily Eakin
 
 **Chosen by:** Publishers Weekly, Nonfiction; The New Yorker, The Essential Reads
 
-**Points:** 148.3, from 2 sources; place 14 of 191
+**Points:** 148.3, from 2 sources; place 16 of 203
 
 **Publisher:** Penguin Press
 
@@ -1470,7 +1707,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction; The New Yorker, The Essential Reads
 
-**Points:** 148.3, from 2 sources; place 15 of 191
+**Points:** 148.3, from 2 sources; place 17 of 203
 
 **Publisher:** Simon & Schuster
 
@@ -1486,7 +1723,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 1
 
-**Points:** 99.7, from 1 source; place 18 of 191
+**Points:** 99.7, from 1 source; place 20 of 203
 
 **Topic:** Inherited disease and family history
 
@@ -1498,7 +1735,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Top 10
 
-**Points:** 98.5, from 1 source; place 20 of 191
+**Points:** 98.5, from 1 source; place 22 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -1508,29 +1745,13 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 [Search Amazon for The AGI Chronicles by Kevin Roose](https://www.amazon.com/s?i=stripbooks&k=The+AGI+Chronicles+Kevin+Roose)
 
-### The Castle {#book-the-castle}
-
-**Author:** Jon Ronson
-
-**Chosen by:** Publishers Weekly, Top 10
-
-**Points:** 98.5, from 1 source; place 21 of 191
-
-**Publisher:** Riverhead
-
-**Subtitle:** Adventures in a World of Unraveling Men
-
-**Topic:** Wealth and masculinity
-
-[Search Amazon for The Castle by Jon Ronson](https://www.amazon.com/s?i=stripbooks&k=The+Castle+Jon+Ronson)
-
 ### The Danger to Be Sane {#book-the-danger-to-be-sane}
 
 **Author:** Rosa Montero
 
 **Chosen by:** Publishers Weekly, Top 10
 
-**Points:** 98.5, from 1 source; place 22 of 191
+**Points:** 98.5, from 1 source; place 23 of 203
 
 **Publisher:** Europa
 
@@ -1548,7 +1769,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Top 10
 
-**Points:** 98.5, from 1 source; place 24 of 191
+**Points:** 98.5, from 1 source; place 25 of 203
 
 **Publisher:** Liveright
 
@@ -1562,7 +1783,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Top 10
 
-**Points:** 98.5, from 1 source; place 25 of 191
+**Points:** 98.5, from 1 source; place 26 of 203
 
 **Publisher:** Avid Reader
 
@@ -1578,7 +1799,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 5
 
-**Points:** 95.7, from 1 source; place 27 of 191
+**Points:** 95.7, from 1 source; place 28 of 203
 
 **Topic:** Cuban migration and family separation
 
@@ -1590,7 +1811,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 7
 
-**Points:** 93.7, from 1 source; place 29 of 191
+**Points:** 93.7, from 1 source; place 30 of 203
 
 **Topic:** Deafness and language
 
@@ -1602,7 +1823,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 8
 
-**Points:** 92.7, from 1 source; place 31 of 191
+**Points:** 92.7, from 1 source; place 32 of 203
 
 **Topic:** Roy Cohn biography
 
@@ -1614,25 +1835,39 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** TIME, Top 10 Nonfiction, number 9
 
-**Points:** 91.7, from 1 source; place 32 of 191
+**Points:** 91.7, from 1 source; place 33 of 203
 
 **Topic:** A father writes to his children
 
 [Search Amazon for The Savage Mind by David Treuer](https://www.amazon.com/s?i=stripbooks&k=The+Savage+Mind+David+Treuer)
 
-### Famesick {#book-famesick}
+### Alone with a Book {#book-alone-with-a-book}
 
-**Author:** Lena Dunham
+**Author:** Tessa Hadley
 
-**Chosen by:** The New Yorker, The Essential Reads
+**Chosen by:** The Independent, 18 Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 38 of 191
+**Points:** 75.0, from 1 source; place 35 of 203
 
-**Publisher:** Random House
+**Publisher:** Jonathan Cape
 
-**Topic:** Memoir of celebrity, illness and creative life
+**Subtitle:** On Reading, Writing and Looking
 
-[Search Amazon for Famesick by Lena Dunham](https://www.amazon.com/s?i=stripbooks&k=Famesick+Lena+Dunham)
+**Topic:** Essays on literature, art and reading
+
+[Search Amazon for Alone with a Book by Tessa Hadley](https://www.amazon.com/s?i=stripbooks&k=Alone+with+a+Book+Tessa+Hadley)
+
+### A Bigger Life {#book-a-bigger-life}
+
+**Author:** Louise O’Neill
+
+**Chosen by:** The Independent, 18 Best Books of 2026
+
+**Points:** 75.0, from 1 source; place 38 of 203
+
+**Topic:** Memoir of starting over after a breakup
+
+[Search Amazon for A Bigger Life by Louise O’Neill](https://www.amazon.com/s?i=stripbooks&k=A+Bigger+Life+Louise+O%E2%80%99Neill)
 
 ### Freedom Round the Globe {#book-freedom-round-the-globe}
 
@@ -1640,7 +1875,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 39 of 191
+**Points:** 75.0, from 1 source; place 44 of 203
 
 **Publisher:** Doubleday
 
@@ -1654,7 +1889,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The Atlantic, The Atlantic 10
 
-**Points:** 75.0, from 1 source; place 40 of 191
+**Points:** 75.0, from 1 source; place 45 of 203
 
 **Subtitle:** The Rise and Fall of Atomic Bombs
 
@@ -1668,7 +1903,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 44 of 191
+**Points:** 75.0, from 1 source; place 52 of 203
 
 **Publisher:** Penguin
 
@@ -1682,7 +1917,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026
 
-**Points:** 75.0, from 1 source; place 48 of 191
+**Points:** 75.0, from 1 source; place 60 of 203
 
 **Publisher:** White Rabbit
 
@@ -1698,7 +1933,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 50 of 191
+**Points:** 75.0, from 1 source; place 62 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -1712,7 +1947,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 52 of 191
+**Points:** 75.0, from 1 source; place 64 of 203
 
 **Publisher:** Penguin Press
 
@@ -1726,7 +1961,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The Atlantic, The Atlantic 10
 
-**Points:** 75.0, from 1 source; place 53 of 191
+**Points:** 75.0, from 1 source; place 65 of 203
 
 **Subtitle:** A Russian-American Story
 
@@ -1740,7 +1975,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The Atlantic, The Atlantic 10
 
-**Points:** 75.0, from 1 source; place 56 of 191
+**Points:** 75.0, from 1 source; place 68 of 203
 
 **Subtitle:** A Memoir
 
@@ -1754,7 +1989,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 57 of 191
+**Points:** 75.0, from 1 source; place 69 of 203
 
 **Publisher:** Knopf
 
@@ -1768,7 +2003,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 58 of 191
+**Points:** 73.3, from 1 source; place 70 of 203
 
 **Publisher:** Penguin Press
 
@@ -1784,7 +2019,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 81 of 191
+**Points:** 73.3, from 1 source; place 93 of 203
 
 **Publisher:** Norton
 
@@ -1800,7 +2035,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 90 of 191
+**Points:** 73.3, from 1 source; place 102 of 203
 
 **Publisher:** Norton
 
@@ -1816,7 +2051,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 101 of 191
+**Points:** 73.3, from 1 source; place 113 of 203
 
 **Publisher:** One World
 
@@ -1832,7 +2067,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 102 of 191
+**Points:** 73.3, from 1 source; place 114 of 203
 
 **Publisher:** Mariner
 
@@ -1848,7 +2083,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 109 of 191
+**Points:** 73.3, from 1 source; place 121 of 203
 
 **Publisher:** Penguin Life
 
@@ -1864,7 +2099,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 114 of 191
+**Points:** 73.3, from 1 source; place 126 of 203
 
 **Publisher:** Mariner
 
@@ -1880,7 +2115,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 116 of 191
+**Points:** 73.3, from 1 source; place 128 of 203
 
 **Publisher:** Doubleday
 
@@ -1896,7 +2131,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 124 of 191
+**Points:** 73.3, from 1 source; place 136 of 203
 
 **Publisher:** Knopf
 
@@ -1912,7 +2147,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 125 of 191
+**Points:** 73.3, from 1 source; place 137 of 203
 
 **Publisher:** Liveright
 
@@ -1928,7 +2163,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 127 of 191
+**Points:** 73.3, from 1 source; place 139 of 203
 
 **Publisher:** Astra House
 
@@ -1944,7 +2179,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 136 of 191
+**Points:** 73.3, from 1 source; place 148 of 203
 
 **Publisher:** Random House
 
@@ -1960,7 +2195,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 141 of 191
+**Points:** 73.3, from 1 source; place 153 of 203
 
 **Publisher:** Little, Brown
 
@@ -1976,7 +2211,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 151 of 191
+**Points:** 73.3, from 1 source; place 163 of 203
 
 **Publisher:** Quanta
 
@@ -1992,7 +2227,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 152 of 191
+**Points:** 73.3, from 1 source; place 164 of 203
 
 **Publisher:** Viking
 
@@ -2008,7 +2243,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 157 of 191
+**Points:** 73.3, from 1 source; place 169 of 203
 
 **Publisher:** Viking
 
@@ -2024,7 +2259,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 161 of 191
+**Points:** 73.3, from 1 source; place 173 of 203
 
 **Publisher:** Penguin Press
 
@@ -2040,7 +2275,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 165 of 191
+**Points:** 73.3, from 1 source; place 177 of 203
 
 **Publisher:** Knopf
 
@@ -2056,7 +2291,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 167 of 191
+**Points:** 73.3, from 1 source; place 179 of 203
 
 **Publisher:** Bloomsbury
 
@@ -2072,7 +2307,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 182 of 191
+**Points:** 73.3, from 1 source; place 194 of 203
 
 **Publisher:** Other Press
 
@@ -2090,7 +2325,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Nonfiction
 
-**Points:** 73.3, from 1 source; place 189 of 191
+**Points:** 73.3, from 1 source; place 201 of 203
 
 **Publisher:** Farrar, Straus and Giroux
 
@@ -2108,7 +2343,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 64 of 191
+**Points:** 73.3, from 1 source; place 76 of 203
 
 **Publisher:** Arctis
 
@@ -2126,7 +2361,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 83 of 191
+**Points:** 73.3, from 1 source; place 95 of 203
 
 **Publisher:** Balzer + Bray
 
@@ -2140,7 +2375,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 100 of 191
+**Points:** 73.3, from 1 source; place 112 of 203
 
 **Publisher:** Orchard
 
@@ -2154,7 +2389,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 105 of 191
+**Points:** 73.3, from 1 source; place 117 of 203
 
 **Publisher:** Candlewick
 
@@ -2168,7 +2403,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 107 of 191
+**Points:** 73.3, from 1 source; place 119 of 203
 
 **Publisher:** Scribble US
 
@@ -2184,7 +2419,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 108 of 191
+**Points:** 73.3, from 1 source; place 120 of 203
 
 **Publisher:** Holiday House/Porter
 
@@ -2198,7 +2433,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 110 of 191
+**Points:** 73.3, from 1 source; place 122 of 203
 
 **Publisher:** Holiday House/Porter
 
@@ -2214,7 +2449,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 121 of 191
+**Points:** 73.3, from 1 source; place 133 of 203
 
 **Publisher:** Simon & Schuster
 
@@ -2228,7 +2463,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 130 of 191
+**Points:** 73.3, from 1 source; place 142 of 203
 
 **Publisher:** Transit
 
@@ -2242,7 +2477,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 133 of 191
+**Points:** 73.3, from 1 source; place 145 of 203
 
 **Publisher:** Random House/Schwartz
 
@@ -2258,7 +2493,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 139 of 191
+**Points:** 73.3, from 1 source; place 151 of 203
 
 **Publisher:** Roaring Brook
 
@@ -2274,7 +2509,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 140 of 191
+**Points:** 73.3, from 1 source; place 152 of 203
 
 **Publisher:** Candlewick
 
@@ -2292,7 +2527,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 156 of 191
+**Points:** 73.3, from 1 source; place 168 of 203
 
 **Publisher:** Random House Studio
 
@@ -2308,7 +2543,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 169 of 191
+**Points:** 73.3, from 1 source; place 181 of 203
 
 **Publisher:** Little, Brown
 
@@ -2324,7 +2559,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 170 of 191
+**Points:** 73.3, from 1 source; place 182 of 203
 
 **Publisher:** Levine Querido
 
@@ -2340,7 +2575,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 176 of 191
+**Points:** 73.3, from 1 source; place 188 of 203
 
 **Publisher:** Bloomsbury
 
@@ -2358,7 +2593,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 177 of 191
+**Points:** 73.3, from 1 source; place 189 of 203
 
 **Publisher:** Abrams
 
@@ -2372,7 +2607,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 185 of 191
+**Points:** 73.3, from 1 source; place 197 of 203
 
 **Publisher:** Clarion
 
@@ -2388,7 +2623,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Picture Books
 
-**Points:** 73.3, from 1 source; place 187 of 191
+**Points:** 73.3, from 1 source; place 199 of 203
 
 **Publisher:** Tundra
 
@@ -2406,7 +2641,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The New Yorker, The Essential Reads
 
-**Points:** 75.0, from 1 source; place 36 of 191
+**Points:** 75.0, from 1 source; place 40 of 203
 
 **Publisher:** Norton
 
@@ -2420,7 +2655,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** The Atlantic, The Atlantic 10
 
-**Points:** 75.0, from 1 source; place 45 of 191
+**Points:** 75.0, from 1 source; place 53 of 203
 
 **Topic:** Poems about environmental and social crises
 
@@ -2432,7 +2667,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Poetry
 
-**Points:** 73.3, from 1 source; place 70 of 191
+**Points:** 73.3, from 1 source; place 82 of 203
 
 **Publisher:** Liveright
 
@@ -2448,7 +2683,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Poetry
 
-**Points:** 73.3, from 1 source; place 111 of 191
+**Points:** 73.3, from 1 source; place 123 of 203
 
 **Publisher:** Sarabande
 
@@ -2462,7 +2697,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Poetry
 
-**Points:** 73.3, from 1 source; place 168 of 191
+**Points:** 73.3, from 1 source; place 180 of 203
 
 **Publisher:** Wesleyan University Press
 
@@ -2478,7 +2713,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Poetry
 
-**Points:** 73.3, from 1 source; place 171 of 191
+**Points:** 73.3, from 1 source; place 183 of 203
 
 **Publisher:** Graywolf
 
@@ -2494,7 +2729,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Poetry
 
-**Points:** 73.3, from 1 source; place 180 of 191
+**Points:** 73.3, from 1 source; place 192 of 203
 
 **Publisher:** Graywolf
 
@@ -2510,7 +2745,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Religion
 
-**Points:** 73.3, from 1 source; place 72 of 191
+**Points:** 73.3, from 1 source; place 84 of 203
 
 **Publisher:** HarperOne
 
@@ -2526,7 +2761,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Religion
 
-**Points:** 73.3, from 1 source; place 96 of 191
+**Points:** 73.3, from 1 source; place 108 of 203
 
 **Publisher:** Avid Reader
 
@@ -2542,7 +2777,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Religion
 
-**Points:** 73.3, from 1 source; place 150 of 191
+**Points:** 73.3, from 1 source; place 162 of 203
 
 **Publisher:** Schocken
 
@@ -2558,7 +2793,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Religion
 
-**Points:** 73.3, from 1 source; place 181 of 191
+**Points:** 73.3, from 1 source; place 193 of 203
 
 **Publisher:** Broadleaf
 
@@ -2576,7 +2811,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Romance
 
-**Points:** 73.3, from 1 source; place 69 of 191
+**Points:** 73.3, from 1 source; place 81 of 203
 
 **Publisher:** St. Martin’s
 
@@ -2590,7 +2825,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Romance
 
-**Points:** 73.3, from 1 source; place 91 of 191
+**Points:** 73.3, from 1 source; place 103 of 203
 
 **Publisher:** Avon
 
@@ -2604,7 +2839,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Romance
 
-**Points:** 73.3, from 1 source; place 106 of 191
+**Points:** 73.3, from 1 source; place 118 of 203
 
 **Publisher:** Gallery
 
@@ -2618,7 +2853,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Romance
 
-**Points:** 73.3, from 1 source; place 113 of 191
+**Points:** 73.3, from 1 source; place 125 of 203
 
 **Publisher:** Alcove
 
@@ -2632,7 +2867,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Romance
 
-**Points:** 73.3, from 1 source; place 160 of 191
+**Points:** 73.3, from 1 source; place 172 of 203
 
 **Publisher:** Forever
 
@@ -2646,7 +2881,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Romance
 
-**Points:** 73.3, from 1 source; place 190 of 191
+**Points:** 73.3, from 1 source; place 202 of 203
 
 **Publisher:** Putnam
 
@@ -2662,7 +2897,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 66 of 191
+**Points:** 73.3, from 1 source; place 78 of 203
 
 **Publisher:** Harper Voyager
 
@@ -2676,7 +2911,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 84 of 191
+**Points:** 73.3, from 1 source; place 96 of 203
 
 **Publisher:** Del Rey
 
@@ -2690,7 +2925,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 104 of 191
+**Points:** 73.3, from 1 source; place 116 of 203
 
 **Publisher:** Bloomsbury
 
@@ -2704,7 +2939,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 126 of 191
+**Points:** 73.3, from 1 source; place 138 of 203
 
 **Publisher:** Saga
 
@@ -2718,7 +2953,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 143 of 191
+**Points:** 73.3, from 1 source; place 155 of 203
 
 **Publisher:** MCD
 
@@ -2732,7 +2967,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 148 of 191
+**Points:** 73.3, from 1 source; place 160 of 203
 
 **Publisher:** Littlepuss
 
@@ -2746,7 +2981,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 149 of 191
+**Points:** 73.3, from 1 source; place 161 of 203
 
 **Publisher:** Bramble
 
@@ -2760,7 +2995,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
 
-**Points:** 73.3, from 1 source; place 174 of 191
+**Points:** 73.3, from 1 source; place 186 of 203
 
 **Publisher:** HarperVia
 
@@ -2778,7 +3013,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 65 of 191
+**Points:** 73.3, from 1 source; place 77 of 203
 
 **Publisher:** First Second
 
@@ -2794,7 +3029,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 71 of 191
+**Points:** 73.3, from 1 source; place 83 of 203
 
 **Publisher:** S&S/Barley
 
@@ -2808,7 +3043,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 74 of 191
+**Points:** 73.3, from 1 source; place 86 of 203
 
 **Publisher:** Random House
 
@@ -2822,7 +3057,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 77 of 191
+**Points:** 73.3, from 1 source; place 89 of 203
 
 **Publisher:** Viking
 
@@ -2836,7 +3071,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 80 of 191
+**Points:** 73.3, from 1 source; place 92 of 203
 
 **Publisher:** Levine Querido
 
@@ -2852,7 +3087,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 92 of 191
+**Points:** 73.3, from 1 source; place 104 of 203
 
 **Publisher:** Heartdrum
 
@@ -2866,7 +3101,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 94 of 191
+**Points:** 73.3, from 1 source; place 106 of 203
 
 **Publisher:** Quill Tree
 
@@ -2880,7 +3115,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 95 of 191
+**Points:** 73.3, from 1 source; place 107 of 203
 
 **Publisher:** Knopf
 
@@ -2896,7 +3131,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 153 of 191
+**Points:** 73.3, from 1 source; place 165 of 203
 
 **Publisher:** Holt
 
@@ -2910,7 +3145,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 158 of 191
+**Points:** 73.3, from 1 source; place 170 of 203
 
 **Publisher:** Little, Brown/Ottaviano
 
@@ -2924,7 +3159,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 173 of 191
+**Points:** 73.3, from 1 source; place 185 of 203
 
 **Publisher:** Delacorte
 
@@ -2938,7 +3173,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 175 of 191
+**Points:** 73.3, from 1 source; place 187 of 203
 
 **Publisher:** Amulet
 
@@ -2952,7 +3187,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 179 of 191
+**Points:** 73.3, from 1 source; place 191 of 203
 
 **Publisher:** Ten Speed Graphic
 
@@ -2968,7 +3203,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 184 of 191
+**Points:** 73.3, from 1 source; place 196 of 203
 
 **Publisher:** Bloomsbury
 
@@ -2982,7 +3217,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 
 **Chosen by:** Publishers Weekly, Young Adult
 
-**Points:** 73.3, from 1 source; place 188 of 191
+**Points:** 73.3, from 1 source; place 200 of 203
 
 **Publisher:** Scholastic Press
 
@@ -2998,6 +3233,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [The Abyss of Oblivion](#book-the-abyss-of-oblivion), by Paco Roca and Rodrigo Terrasa
 - [Acid Green Velvet](#book-acid-green-velvet), by Grace Krilanovich
 - [The AGI Chronicles](#book-the-agi-chronicles), by Kevin Roose
+- [Alone with a Book](#book-alone-with-a-book), by Tessa Hadley
 - [The Amateur](#book-the-amateur), by Chris Bohjalian
 - [American Hagwon](#book-american-hagwon), by Min Jin Lee
 - [American Scoundrel](#book-american-scoundrel), by Kai Bird with Susan Goldmark
@@ -3011,7 +3247,9 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Be Easy](#book-be-easy), by Adrian Matejka
 - [Beginning Middle End](#book-beginning-middle-end), by Valeria Luiselli
 - [Beth Is Dead](#book-beth-is-dead), by Katie Bernet
+- [A Bigger Life](#book-a-bigger-life), by Louise O’Neill
 - [Braving the Truth](#book-braving-the-truth), by Rachel Held Evans
+- [Brawler](#book-brawler), by Lauren Groff
 - [Bury Me Already (It’s Nice Down Here)](#book-bury-me-already-it-s-nice-down-here), by Julia Wertz
 - [Call of the Dragon](#book-call-of-the-dragon), by Natasha Bowen
 - [The Case of David Zimmerman](#book-the-case-of-david-zimmerman), by Lucas Harari and Arthur Harari
@@ -3028,6 +3266,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Country of Lords](#book-country-of-lords), by Kim Phillips-Fein
 - [Country People](#book-country-people), by Daniel Mason
 - [Dad](#book-dad), by Christian Robinson
+- [Dad Had a Bad Day](#book-dad-had-a-bad-day), by Ashton Politanoff
 - [The Danger to Be Sane](#book-the-danger-to-be-sane), by Rosa Montero
 - [Days of Love and Rage](#book-days-of-love-and-rage), by Anand Gopal
 - [Defy the Dusk](#book-defy-the-dusk), by Danielle L. Jensen
@@ -3037,6 +3276,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Dooneen](#book-dooneen), by Keith Ridgway
 - [Dèy](#book-dèy), by Edwidge Danticat
 - [Eat (Like) the Rich](#book-eat-like-the-rich), by Olivia Tiedemann
+- [The End of Everything](#book-the-end-of-everything), by M John Harrison
 - [End Times Fascism](#book-end-times-fascism), by Naomi Klein and Astra Taylor
 - [Enemies to Lovers](#book-enemies-to-lovers), by Alisha Rai
 - [An Expanse of Blue](#book-an-expanse-of-blue), by Kauakanilehua Māhoe Adams
@@ -3052,6 +3292,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Fruit Fly](#book-fruit-fly), by Josh Silver
 - [Furious Violet](#book-furious-violet), by Sarai Walker
 - [Good People](#book-good-people), by Patmeena Sabit
+- [The Good Time](#book-the-good-time), by Nell Stevens
 - [Goodbye, Koi](#book-goodbye-koi), by Jack Wong
 - [Half His Age](#book-half-his-age), by Jennette McCurdy
 - [Here Where We Live Is Our Country](#book-here-where-we-live-is-our-country), by Molly Crabapple
@@ -3059,11 +3300,13 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Holding Lightning](#book-holding-lightning), by Emily Lordi
 - [Hometown](#book-hometown), by Shaun Tan
 - [Honeysuckle](#book-honeysuckle), by Bar Fridman-Tell
+- [Hooked](#book-hooked), by Asako Yuzuki
 - [The House with Nobody in It](#book-the-house-with-nobody-in-it), by Jon Klassen
 - [How to Kill a Guy in 10 Dates](#book-how-to-kill-a-guy-in-10-dates), by Shailee Thompson
 - [I Am Here](#book-i-am-here), by Kim Hyo-eun
 - [I Am the Mountain](#book-i-am-the-mountain), by Steven Weinberg
 - [I Eat the Stars](#book-i-eat-the-stars), by Sarah Wilson
+- [I Want You To Be Happy](#book-i-want-you-to-be-happy), by Jem Calder
 - [I Will Eat You in the End](#book-i-will-eat-you-in-the-end), by David Duff
 - [In a Common Hour](#book-in-a-common-hour), by Sita Walker
 - [In Trees](#book-in-trees), by Robert Moor
@@ -3082,13 +3325,16 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [Licorice](#book-licorice), by Kara LaReau
 - [Life of M](#book-life-of-m), by Rachel Cusk
 - [Listen to the Girls](#book-listen-to-the-girls), by Chrystal D. Giles
+- [Little Vanities](#book-little-vanities), by Sarah Gilmartin
 - [London Falling](#book-london-falling), by Patrick Radden Keefe
 - [Loops](#book-loops), by Jashar Awan
 - [Lost in Peach Blossom Paradise](#book-lost-in-peach-blossom-paradise), by Xiong Liang
+- [Lost Lambs](#book-lost-lambs), by Madeline Cash
 - [Lovers XXX](#book-lovers-xxx), by Allie Rowbottom
 - [Luna, Phoenix, Queen](#book-luna-phoenix-queen), by Julie Orringer
 - [Man in the Mirror](#book-man-in-the-mirror), by Anand Giridharadas
 - [The Mattering Instinct](#book-the-mattering-instinct), by Rebecca Newberger Goldstein
+- [May We Feed the King](#book-may-we-feed-the-king), by Rebecca Perry
 - [Mazywood](#book-mazywood), by Tananarive Due
 - [Metropolitans](#book-metropolitans), by A.M. Gittlitz
 - [The Midnight Taxi](#book-the-midnight-taxi), by Yosha Gunasekera
@@ -3098,6 +3344,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - [The Muéganos](#book-the-muéganos), by Jaque Jours
 - [My Jamaican Table](#book-my-jamaican-table), by Andre Fowles
 - [My Name Was Gerry Sass](#book-my-name-was-gerry-sass), by Tiffany Hanssen
+- [Natural Disaster](#book-natural-disaster), by Lisa Owens
 - [Navigating Night](#book-navigating-night), by Julie Leung
 - [Nebraska](#book-nebraska), by Monica Datta
 - [The Nightingales](#book-the-nightingales), by Emil Wilson
@@ -3212,6 +3459,8 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - Broyles, Anne: [Words Spoken True](#book-words-spoken-true)
 - Bryant, Howard: [Kings and Pawns](#book-kings-and-pawns)
 - Burke, Caro Claire: [Yesteryear](#book-yesteryear)
+- Calder, Jem: [I Want You To Be Happy](#book-i-want-you-to-be-happy)
+- Cash, Madeline: [Lost Lambs](#book-lost-lambs)
 - Chambers, Becky: [As You Wake, Break the Shell](#book-as-you-wake-break-the-shell)
 - Chan, T.A.: [The Celestial Seas](#book-the-celestial-seas)
 - Clark, Harriet: [The Hill](#book-the-hill)
@@ -3245,6 +3494,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - Gershkovich, Evan: [This Cursed Beautiful Land](#book-this-cursed-beautiful-land)
 - Ghríofa, Doireann Ní: [Said the Dead](#book-said-the-dead)
 - Giles, Chrystal D.: [Listen to the Girls](#book-listen-to-the-girls)
+- Gilmartin, Sarah: [Little Vanities](#book-little-vanities)
 - Giridharadas, Anand: [Man in the Mirror](#book-man-in-the-mirror)
 - Gittlitz, A.M.: [Metropolitans](#book-metropolitans)
 - Gleick, James: [The Telephone](#book-the-telephone)
@@ -3254,14 +3504,17 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - Gopal, Anand: [Days of Love and Rage](#book-days-of-love-and-rage)
 - Graff, Lisa: [A Scar Like a River](#book-a-scar-like-a-river)
 - Graham, Jorie: [Killing Spree](#book-killing-spree)
+- Groff, Lauren: [Brawler](#book-brawler)
 - Gunasekera, Yosha: [The Midnight Taxi](#book-the-midnight-taxi)
 - H., Fernanda Frick: [Raise the Bar](#book-raise-the-bar)
 - Haddon, Mark: [Leaving Home](#book-leaving-home)
+- Hadley, Tessa: [Alone with a Book](#book-alone-with-a-book)
 - Hanssen, Tiffany: [My Name Was Gerry Sass](#book-my-name-was-gerry-sass)
 - Harari, Arthur: [The Case of David Zimmerman](#book-the-case-of-david-zimmerman)
 - Harari, Lucas: [The Case of David Zimmerman](#book-the-case-of-david-zimmerman)
 - Hardinge, Frances: [Traitors’ Nest](#book-traitors-nest)
 - Harper, Jordan: [A Violent Masterpiece](#book-a-violent-masterpiece)
+- Harrison, M John: [The End of Everything](#book-the-end-of-everything)
 - Hartnett, Kevin: [The Proof in the Code](#book-the-proof-in-the-code)
 - Hillman, Brenda: [Still House in the Desert](#book-still-house-in-the-desert)
 - Horn, Dara: [The Final Solution to the Jewish Question](#book-the-final-solution-to-the-jewish-question)
@@ -3326,12 +3579,16 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - Oates, Joyce Carol: [The Frenzy](#book-the-frenzy)
 - Orringer, Julie: [Luna, Phoenix, Queen](#book-luna-phoenix-queen)
 - Osmundson, Joseph: [Spawning Season](#book-spawning-season)
+- Owens, Lisa: [Natural Disaster](#book-natural-disaster)
 - O’Gieblyn, Meghan: [Will and Attention](#book-will-and-attention)
+- O’Neill, Louise: [A Bigger Life](#book-a-bigger-life)
 - Paumgarten, Nick: [The Intangibles](#book-the-intangibles)
 - Pearsall, Sarah M. S.: [Freedom Round the Globe](#book-freedom-round-the-globe)
+- Perry, Rebecca: [May We Feed the King](#book-may-we-feed-the-king)
 - Philbrick, Nathaniel: [The Rush](#book-the-rush)
 - Phillips, Jayne Anne: [Small Town Girls](#book-small-town-girls)
 - Phillips-Fein, Kim: [Country of Lords](#book-country-of-lords)
+- Politanoff, Ashton: [Dad Had a Bad Day](#book-dad-had-a-bad-day)
 - Poppick, Daniel: [The Copywriter](#book-the-copywriter)
 - Preus, Margi: [The Case of the Pilfered Pearls](#book-the-case-of-the-pilfered-pearls)
 - Prikryl, Jana: [The Channel](#book-the-channel)
@@ -3358,6 +3615,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - Soldier, Layli Long: [We](#book-we)
 - Somers, Erin: [The Ten Year Affair](#book-the-ten-year-affair)
 - Starmer, Aaron: [You Are Now Old Enough to Hear This](#book-you-are-now-old-enough-to-hear-this)
+- Stevens, Nell: [The Good Time](#book-the-good-time)
 - Stuart, Douglas: [John of John](#book-john-of-john)
 - Taff, Rachel: [Paper Cut](#book-paper-cut)
 - Tan, Shaun: [Hometown](#book-hometown)
@@ -3383,6 +3641,7 @@ This is a growing directory, not a survey of every 2026 list. Each list linked b
 - Winslow, De’Shawn Charles: [The Fervent Whites](#book-the-fervent-whites)
 - Wong, Jack: [Goodbye, Koi](#book-goodbye-koi)
 - Wynter, Anne: [While We’re Here](#book-while-we-re-here)
+- Yuzuki, Asako: [Hooked](#book-hooked)
 - Zahler, Diane: [The Queen’s Granddaughter](#book-the-queen-s-granddaughter)
 
 [Back to the table of contents](#contents)
