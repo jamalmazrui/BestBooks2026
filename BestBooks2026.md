@@ -4,7 +4,7 @@ subtitle: "A Directory of 262 Books Chosen by Year-End Lists of 2026, Ranked by 
 description: "The books chosen by qualifying year-end best-books lists of 2026, ranked by points under written criteria, grouped by kind of book, with indexes by title and by writer."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.6.0"
+version: "v1.6.1"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,7 +15,7 @@ keywords:
   - accessible reading guide
 ---
 
-Version 1.6.0, December 2026
+Version 1.6.1, December 2026
 
 ## Introduction {#introduction}
 
@@ -2150,7 +2150,7 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Listed formats:** E-book; audiobook download
 
-[Format evidence for In Trees by Robert Moor](https://www.simonandschuster.com/books/In-Trees/Robert-Moor/9781476739267/) (checked 16 December 2026)
+[Format evidence for In Trees by Robert Moor](https://www.simonandschuster.com/books/In-Trees/Robert-Moor/9781476739250/) (checked 16 December 2026)
 
 [Search Amazon for In Trees by Robert Moor](https://www.amazon.com/s?k=In+Trees+Robert+Moor)
 
