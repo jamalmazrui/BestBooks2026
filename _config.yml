@@ -1,0 +1,8 @@
+title: "The Best Books of 2026"
+description: "A Directory of 106 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method"
+author: "Jamal Mazrui"
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  toc_levels: 2..3
