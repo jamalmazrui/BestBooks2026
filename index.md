@@ -4,7 +4,7 @@ subtitle: "A Directory of 262 Books Chosen by Year-End Lists of 2026, Ranked by 
 description: "The books chosen by qualifying year-end best-books lists of 2026, ranked by points under written criteria, grouped by kind of book, with indexes by title and by writer."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.7.0"
+version: "v1.8.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,7 +15,7 @@ keywords:
   - accessible reading guide
 ---
 
-Version 1.7.0, December 2026
+Version 1.8.0, December 2026
 
 ## Introduction {#introduction}
 
@@ -23,9 +23,9 @@ The Best Books of 2026 is an accessible guide to the books chosen by year-end be
 
 The guide is intended to help you discover books and decide what to read next. Its rankings summarize the included sources, not every book's literary merit or popularity. Coverage is incomplete across all possible publications; the source notes give the coverage of each included publication.
 
-Coverage: 262 books from 6 publications across 20 lists. Dated format evidence is included for 20 books; other books have not been checked for formats in this guide.
+Coverage: 262 books from 6 publications across 20 lists. Formats are listed for 20 books; for the rest, formats are not known.
 
-Books are grouped by kind, with the kinds in alphabetical order. Within each kind, the books come in ranked order, highest first. Each heading gives the title and, after a colon, any subtitle. The first paragraph says what the book is about: the opening of its English Wikipedia article when it has one, with a link to the article, or else a short description written for this guide. Then come its details: **Author**, **Chosen by**, **Points**, and then, when known, **Earlier English edition**, **Publisher**, **Translation** and **Contributors**. Each entry ends with a link that searches Amazon for the book; the search shows whatever editions Amazon has, which may or may not include an e-book or audiobook. Illustrated books and comics may rely heavily on visual content; check the particular edition for accessibility. For some books, **Listed formats** and a dated source link identify formats recorded by a publisher or library. Formats can vary by country. A listing does not establish availability to you, compatibility with a screen reader, or the accessibility of illustrations. No listing here means unknown. Appendixes list every book by title and every writer by surname. Titles ignore a leading "A", "An" or "The"; all sorting ignores case.
+This directory was published in December 2026. Books are grouped by kind, the kinds in alphabetical order, and ranked within each kind, highest first. Each book's heading is its title and any subtitle, and it links to the book's editions on Amazon. The paragraph under it says what the book is about: the opening of its English Wikipedia article, shared under CC BY-SA 4.0, when it has one, or else a short description written for this guide. Its details follow in alphabetical order. **Formats** names any e-book, audiobook or large-print edition a publisher or library lists; formats vary by country, and a listing says nothing about how well an edition works with a screen reader. Illustrated books and comics may rely on pictures. Appendixes list every book by title and every writer by surname; titles ignore a leading "A", "An" or "The", and all sorting ignores case.
 
 BestBooks2026.db is the companion database for DbDo, distributed through the [BestBooks2026 in the DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/#db-bestbooks2026), for searching, sorting and keeping a reading list.
 
@@ -191,7 +191,7 @@ A national news magazine since 1923; its books editor and staff journalists choo
 
 ## Books with Listed Formats {#listed-formats}
 
-These are the books with dated evidence of an e-book, audiobook or large-print edition. Books not in this index may also be available in those formats.
+These books have a listed e-book, audiobook or large-print edition. Others may have one too.
 
 - [The Disappearers](#book-the-disappearers), by Marlon James: E-book; audiobook download
 - [Transcription](#book-transcription), by Ben Lerner: E-book; audiobook download
@@ -216,3691 +216,2363 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ## Comics (5) {#kind-comics}
 
-### The Abyss of Oblivion {#book-the-abyss-of-oblivion}
+### [The Abyss of Oblivion](https://www.amazon.com/s?k=The+Abyss+of+Oblivion+Paco+Roca+and+Rodrigo+Terrasa) {#book-the-abyss-of-oblivion}
 
 Historical memory and recovery of victims of Franco's regime.
 
-**Author:** Paco Roca and Rodrigo Terrasa
-
-**Chosen by:** Publishers Weekly, Comics
-
-**Points:** 73.3, from 1 source; place 82 of 262
-
-**Publisher:** Fantagraphics
-
+**Author:** Paco Roca and Rodrigo Terrasa\
+**Chosen by:** Publishers Weekly, Comics\
+**Points:** 73.3 (rank 82 of 262, 1 source)\
+**Publisher:** Fantagraphics\
 **Translation:** from the Spanish by Andrea Rosenberg
 
-[Search Amazon for The Abyss of Oblivion by Paco Roca and Rodrigo Terrasa](https://www.amazon.com/s?k=The+Abyss+of+Oblivion+Paco+Roca+and+Rodrigo+Terrasa)
-
-### Bury Me Already (It’s Nice Down Here): Comics on Pregnancy and Parenting {#book-bury-me-already-it-s-nice-down-here}
+### [Bury Me Already (It’s Nice Down Here): Comics on Pregnancy and Parenting](https://www.amazon.com/s?k=Bury+Me+Already+%28It%E2%80%99s+Nice+Down+Here%29+Julia+Wertz) {#book-bury-me-already-it-s-nice-down-here}
 
 Graphic memoir of pregnancy and parenthood.
 
-**Author:** Julia Wertz
-
-**Chosen by:** Publishers Weekly, Comics
-
-**Points:** 73.3, from 1 source; place 94 of 262
-
+**Author:** Julia Wertz\
+**Chosen by:** Publishers Weekly, Comics\
+**Points:** 73.3 (rank 94 of 262, 1 source)\
 **Publisher:** Black Dog & Leventhal
 
-[Search Amazon for Bury Me Already (It’s Nice Down Here) by Julia Wertz](https://www.amazon.com/s?k=Bury+Me+Already+%28It%E2%80%99s+Nice+Down+Here%29+Julia+Wertz)
-
-### The Case of David Zimmerman {#book-the-case-of-david-zimmerman}
+### [The Case of David Zimmerman](https://www.amazon.com/s?k=The+Case+of+David+Zimmerman+Lucas+Harari+and+Arthur+Harari) {#book-the-case-of-david-zimmerman}
 
 Graphic novel about identity and body swapping.
 
-**Author:** Lucas Harari and Arthur Harari
-
-**Chosen by:** Publishers Weekly, Comics
-
-**Points:** 73.3, from 1 source; place 96 of 262
-
-**Publisher:** Arsenal Pulp
-
+**Author:** Lucas Harari and Arthur Harari\
+**Chosen by:** Publishers Weekly, Comics\
+**Points:** 73.3 (rank 96 of 262, 1 source)\
+**Publisher:** Arsenal Pulp\
 **Translation:** from the French by David Homel
 
-[Search Amazon for The Case of David Zimmerman by Lucas Harari and Arthur Harari](https://www.amazon.com/s?k=The+Case+of+David+Zimmerman+Lucas+Harari+and+Arthur+Harari)
-
-### Charity and Sylvia {#book-charity-and-sylvia}
+### [Charity and Sylvia](https://www.amazon.com/s?k=Charity+and+Sylvia+Tillie+Walden) {#book-charity-and-sylvia}
 
 Graphic history of a lesbian couple in early Vermont.
 
-**Author:** Tillie Walden
-
-**Chosen by:** Publishers Weekly, Comics
-
-**Points:** 73.3, from 1 source; place 99 of 262
-
+**Author:** Tillie Walden\
+**Chosen by:** Publishers Weekly, Comics\
+**Points:** 73.3 (rank 99 of 262, 1 source)\
 **Publisher:** Drawn & Quarterly
 
-[Search Amazon for Charity and Sylvia by Tillie Walden](https://www.amazon.com/s?k=Charity+and+Sylvia+Tillie+Walden)
-
-### The Nightingales {#book-the-nightingales}
+### [The Nightingales](https://www.amazon.com/s?k=The+Nightingales+Emil+Wilson) {#book-the-nightingales}
 
 Graphic novel about friendship during the AIDS crisis.
 
-**Author:** Emil Wilson
-
-**Chosen by:** Publishers Weekly, Comics
-
-**Points:** 73.3, from 1 source; place 151 of 262
-
+**Author:** Emil Wilson\
+**Chosen by:** Publishers Weekly, Comics\
+**Points:** 73.3 (rank 151 of 262, 1 source)\
 **Publisher:** Avid Reader
-
-[Search Amazon for The Nightingales by Emil Wilson](https://www.amazon.com/s?k=The+Nightingales+Emil+Wilson)
 
 ## Fiction (87) {#kind-fiction}
 
-### The Disappearers {#book-the-disappearers}
+### [The Disappearers](https://www.amazon.com/s?k=The+Disappearers+Marlon+James) {#book-the-disappearers}
 
-The Disappearers is a 2026 novel by Jamaican writer Marlon James, published in the UK by Hamish Hamilton and in the United States by Riverhead Books. It is his sixth novel overall and the first since 2015's A Brief History of Seven Killings to be set in Jamaica. The Disappearers focuses on a group of gay men in Jamaica in the 1980s. (From [Wikipedia: The Disappearers](https://en.wikipedia.org/wiki/The_Disappearers), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
+The Disappearers is a 2026 novel by Jamaican writer Marlon James, published in the UK by Hamish Hamilton and in the United States by Riverhead Books. It is his sixth novel overall and the first since 2015's A Brief History of Seven Killings to be set in Jamaica. The Disappearers focuses on a group of gay men in Jamaica in the 1980s. ([Wikipedia](https://en.wikipedia.org/wiki/The_Disappearers))
 
-**Author:** Marlon James
-
-**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 4; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
-
-**Points:** 345.2, from 4 sources; place 1 of 262
-
+**Author:** Marlon James\
+**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 4; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 345.2 (rank 1 of 262, 4 sources)\
 **Publisher:** Riverhead
 
-**Listed formats:** E-book; audiobook download
+### [Transcription](https://www.amazon.com/s?k=Transcription+Ben+Lerner) {#book-transcription}
 
-[Format evidence for The Disappearers by Marlon James](https://www.penguinrandomhouse.com/books/742603/the-disappearers-by-marlon-james/) (checked 16 December 2026)
+Transcription is a 2026 novel by Ben Lerner, published by Farrar, Straus and Giroux. It follows a 45-year-old man as he interviews his mentor shortly before the mentor’s death, and events that follow. ([Wikipedia](https://en.wikipedia.org/wiki/Transcription_(Lerner_novel)))
 
-[Search Amazon for The Disappearers by Marlon James](https://www.amazon.com/s?k=The+Disappearers+Marlon+James)
-
-### Transcription {#book-transcription}
-
-Transcription is a 2026 novel by Ben Lerner, published by Farrar, Straus and Giroux. It follows a 45-year-old man as he interviews his mentor shortly before the mentor’s death, and events that follow. (From [Wikipedia: Transcription](https://en.wikipedia.org/wiki/Transcription_(Lerner_novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Ben Lerner
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026; Publishers Weekly, Top 10; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 8; The New Yorker, The Essential Reads
-
-**Points:** 341.2, from 4 sources; place 2 of 262
-
+**Author:** Ben Lerner\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026; Publishers Weekly, Top 10; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 8; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 341.2 (rank 2 of 262, 4 sources)\
 **Publisher:** Farrar, Straus and Giroux
 
-**Listed formats:** E-book; audiobook download
+### [Cool Machine](https://www.amazon.com/s?k=Cool+Machine+Colson+Whitehead) {#book-cool-machine}
 
-[Format evidence for Transcription by Ben Lerner](https://catalog.freelibrary.org/Record/2823123/Versions) (checked 16 December 2026)
+Cool Machine is the third novel in Colson Whitehead's Harlem Trilogy series. It was released by Doubleday on July 21, 2026. ([Wikipedia](https://en.wikipedia.org/wiki/Cool_Machine))
 
-[Search Amazon for Transcription by Ben Lerner](https://www.amazon.com/s?k=Transcription+Ben+Lerner)
-
-### Cool Machine {#book-cool-machine}
-
-Cool Machine is the third novel in Colson Whitehead's Harlem Trilogy series. It was released by Doubleday on July 21, 2026. (From [Wikipedia: Cool Machine](https://en.wikipedia.org/wiki/Cool_Machine), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Colson Whitehead
-
-**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
-
-**Points:** 318.4, from 4 sources; place 3 of 262
-
+**Author:** Colson Whitehead\
+**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 318.4 (rank 3 of 262, 4 sources)\
 **Publisher:** Doubleday
 
-**Listed formats:** E-book; audiobook download; large print
+### [Switzy](https://www.amazon.com/s?k=Switzy+Emma+Cline) {#book-switzy}
 
-[Format evidence for Cool Machine by Colson Whitehead](https://www.penguinrandomhouse.com/books/742026/cool-machine-by-colson-whitehead/) (checked 16 December 2026)
+Switzy is a 2026 novel by American writer Emma Cline, published in the UK by Chatto & Windus. Well received by critics, it was on the longlist for the 2026 Booker Prize. ([Wikipedia](https://en.wikipedia.org/wiki/Switzy))
 
-[Search Amazon for Cool Machine by Colson Whitehead](https://www.amazon.com/s?k=Cool+Machine+Colson+Whitehead)
-
-### Switzy {#book-switzy}
-
-Switzy is a 2026 novel by American writer Emma Cline, published in the UK by Chatto & Windus. Well received by critics, it was on the longlist for the 2026 Booker Prize. (From [Wikipedia: Switzy](https://en.wikipedia.org/wiki/Switzy), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Emma Cline
-
-**Chosen by:** TIME, 100 Must-Read Books; The Atlantic, The Atlantic 10; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
-
-**Points:** 294.9, from 4 sources; place 4 of 262
-
+**Author:** Emma Cline\
+**Chosen by:** TIME, 100 Must-Read Books; The Atlantic, The Atlantic 10; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 294.9 (rank 4 of 262, 4 sources)\
 **Publisher:** Random House
 
-**Listed formats:** E-book; audiobook download; large print
-
-[Format evidence for Switzy by Emma Cline](https://www.penguinrandomhouse.com/books/717336/switzy-by-emma-cline/) (checked 16 December 2026)
-
-[Search Amazon for Switzy by Emma Cline](https://www.amazon.com/s?k=Switzy+Emma+Cline)
-
-### American Hagwon {#book-american-hagwon}
+### [American Hagwon](https://www.amazon.com/s?k=American+Hagwon+Min+Jin+Lee) {#book-american-hagwon}
 
 Korean diaspora and education.
 
-**Author:** Min Jin Lee
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 6; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
-
-**Points:** 244.7, from 3 sources; place 8 of 262
-
+**Author:** Min Jin Lee\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 6; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 244.7 (rank 8 of 262, 3 sources)\
 **Publisher:** Cardinal
 
-**Listed formats:** E-book; audiobook download; large print
-
-[Format evidence for American Hagwon by Min Jin Lee](https://www.hachettebookgroup.com/titles/min-jin-lee/american-hagwon/9781538752036/) (checked 16 December 2026)
-
-[Search Amazon for American Hagwon by Min Jin Lee](https://www.amazon.com/s?k=American+Hagwon+Min+Jin+Lee)
-
-### Kin {#book-kin}
+### [Kin](https://www.amazon.com/s?k=Kin+Tayari+Jones) {#book-kin}
 
 Family ties and childhood needs.
 
-**Author:** Tayari Jones
+**Author:** Tayari Jones\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 9; The Independent, 18 Best Books of 2026\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 241.7 (rank 10 of 262, 3 sources)
 
-**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 9; The Independent, 18 Best Books of 2026
-
-**Points:** 241.7, from 3 sources; place 10 of 262
-
-**Listed formats:** E-book; audiobook download; large print
-
-[Format evidence for Kin by Tayari Jones](https://www.penguinrandomhouse.com/books/635411/kin-oprahs-book-club-by-tayari-jones/9780593913130/) (checked 16 December 2026)
-
-[Search Amazon for Kin by Tayari Jones](https://www.amazon.com/s?k=Kin+Tayari+Jones)
-
-### A Tender Age {#book-a-tender-age}
+### [A Tender Age](https://www.amazon.com/s?k=A+Tender+Age+Chang-rae+Lee) {#book-a-tender-age}
 
 An eleven-year-old son of Korean immigrants confronts guilt and belonging in the summer of 1976.
 
-**Author:** Chang-rae Lee
-
-**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books; The New Yorker, The Essential Reads
-
-**Points:** 218.3, from 3 sources; place 12 of 262
-
+**Author:** Chang-rae Lee\
+**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 218.3 (rank 12 of 262, 3 sources)\
 **Publisher:** Riverhead
 
-**Listed formats:** E-book; audiobook download; large print
-
-[Format evidence for A Tender Age by Chang-rae Lee](https://www.penguinrandomhouse.com/books/797017/a-tender-age-by-chang-rae-lee/9798217048441/) (checked 16 December 2026)
-
-[Search Amazon for A Tender Age by Chang-rae Lee](https://www.amazon.com/s?k=A+Tender+Age+Chang-rae+Lee)
-
-### The Palm House {#book-the-palm-house}
+### [The Palm House](https://www.amazon.com/s?k=The+Palm+House+Gwendoline+Riley) {#book-the-palm-house}
 
 Longtime friendship, grief and work in London’s literary world.
 
-**Author:** Gwendoline Riley
-
-**Chosen by:** Publishers Weekly, Top 10; The New Yorker, The Essential Reads
-
-**Points:** 173.5, from 2 sources; place 13 of 262
-
+**Author:** Gwendoline Riley\
+**Chosen by:** Publishers Weekly, Top 10; The New Yorker, The Essential Reads\
+**Formats:** E-book\
+**Points:** 173.5 (rank 13 of 262, 2 sources)\
 **Publisher:** New York Review Books
 
-**Listed formats:** E-book
-
-[Format evidence for The Palm House by Gwendoline Riley](https://www.nyrb.com/products/the-palm-house) (checked 16 December 2026)
-
-[Search Amazon for The Palm House by Gwendoline Riley](https://www.amazon.com/s?k=The+Palm+House+Gwendoline+Riley)
-
-### Public Access Afterworld {#book-public-access-afterworld}
+### [Public Access Afterworld](https://www.amazon.com/s?k=Public+Access+Afterworld+Jane+Schoenbrun) {#book-public-access-afterworld}
 
 The mystery of David Sawyer.
 
-**Author:** Jane Schoenbrun
-
-**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books
-
-**Points:** 168.4, from 2 sources; place 15 of 262
-
+**Author:** Jane Schoenbrun\
+**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books\
+**Points:** 168.4 (rank 15 of 262, 2 sources)\
 **Publisher:** Hogarth
 
-[Search Amazon for Public Access Afterworld by Jane Schoenbrun](https://www.amazon.com/s?k=Public+Access+Afterworld+Jane+Schoenbrun)
-
-### The Hill {#book-the-hill}
+### [The Hill](https://www.amazon.com/s?k=The+Hill+Harriet+Clark) {#book-the-hill}
 
 Childhood, political activism and an imprisoned parent.
 
-**Author:** Harriet Clark
-
-**Chosen by:** The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
-
-**Points:** 150.0, from 2 sources; place 18 of 262
-
+**Author:** Harriet Clark\
+**Chosen by:** The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 150.0 (rank 18 of 262, 2 sources)\
 **Publisher:** Farrar, Straus and Giroux
 
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for The Hill by Harriet Clark](https://www.hachette.co.uk/titles/harriet-clark/the-hill/9781399766388/) (checked 16 December 2026)
-
-[Search Amazon for The Hill by Harriet Clark](https://www.amazon.com/s?k=The+Hill+Harriet+Clark)
-
-### Brawler {#book-brawler}
+### [Brawler](https://www.amazon.com/s?k=Brawler+Lauren+Groff) {#book-brawler}
 
 Short stories about conflict and resilience.
 
-**Author:** Lauren Groff
+**Author:** Lauren Groff\
+**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026\
+**Points:** 144.9 (rank 21 of 262, 2 sources)
 
-**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026
+### [Good People](https://www.amazon.com/s?k=Good+People+Patmeena+Sabit) {#book-good-people}
 
-**Points:** 144.9, from 2 sources; place 21 of 262
+Good People is a 2026 debut novel by Afghan American author Patmeena Sabit. Published by Crown in the United States and Virago in the United Kingdom, the novel centers on the Sharaf family, Afghan refugees who have achieved the American dream in Northern Virginia, and the suspicious death of their eldest daughter, Zorah. The narrative is told through voices of neighbors, friends, journalists, and investigators assembling a fractured portrait of the family and the tragedy that befalls them. ([Wikipedia](https://en.wikipedia.org/wiki/Good_People_(novel)))
 
-[Search Amazon for Brawler by Lauren Groff](https://www.amazon.com/s?k=Brawler+Lauren+Groff)
-
-### Good People {#book-good-people}
-
-Good People is a 2026 debut novel by Afghan American author Patmeena Sabit. Published by Crown in the United States and Virago in the United Kingdom, the novel centers on the Sharaf family, Afghan refugees who have achieved the American dream in Northern Virginia, and the suspicious death of their eldest daughter, Zorah. The narrative is told through voices of neighbors, friends, journalists, and investigators assembling a fractured portrait of the family and the tragedy that befalls them. (From [Wikipedia: Good People](https://en.wikipedia.org/wiki/Good_People_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Patmeena Sabit
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books
-
-**Points:** 144.9, from 2 sources; place 22 of 262
-
+**Author:** Patmeena Sabit\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 144.9 (rank 22 of 262, 2 sources)\
 **Publisher:** Virago
 
-**Listed formats:** E-book; audiobook download; large print
+### [Half His Age](https://www.amazon.com/s?k=Half+His+Age+Jennette+McCurdy) {#book-half-his-age}
 
-[Format evidence for Good People by Patmeena Sabit](https://www.penguinrandomhouse.com/books/777077/good-people-by-patmeena-sabit/) (checked 16 December 2026)
+Half His Age is the second book and first novel by Jennette McCurdy. It was published by Ballantine Books on January 20, 2026. The novel follows Waldo, a 17-year-old high school student, as she becomes involved in a relationship with her teacher, Mr. Korgy. McCurdy has described the novel as an exploration of female rage, power, and desire, drawing from her own experiences. ([Wikipedia](https://en.wikipedia.org/wiki/Half_His_Age))
 
-[Search Amazon for Good People by Patmeena Sabit](https://www.amazon.com/s?k=Good+People+Patmeena+Sabit)
-
-### Half His Age {#book-half-his-age}
-
-Half His Age is the second book and first novel by Jennette McCurdy. It was published by Ballantine Books on January 20, 2026. The novel follows Waldo, a 17-year-old high school student, as she becomes involved in a relationship with her teacher, Mr. Korgy. McCurdy has described the novel as an exploration of female rage, power, and desire, drawing from her own experiences. (From [Wikipedia: Half His Age](https://en.wikipedia.org/wiki/Half_His_Age), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Jennette McCurdy
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books
-
-**Points:** 144.9, from 2 sources; place 23 of 262
-
+**Author:** Jennette McCurdy\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books\
+**Points:** 144.9 (rank 23 of 262, 2 sources)\
 **Publisher:** Fourth Estate
 
-[Search Amazon for Half His Age by Jennette McCurdy](https://www.amazon.com/s?k=Half+His+Age+Jennette+McCurdy)
-
-### Lost Lambs {#book-lost-lambs}
+### [Lost Lambs](https://www.amazon.com/s?k=Lost+Lambs+Madeline+Cash) {#book-lost-lambs}
 
 Satirical novel about a family in crisis.
 
-**Author:** Madeline Cash
+**Author:** Madeline Cash\
+**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026\
+**Points:** 144.9 (rank 24 of 262, 2 sources)
 
-**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026
+### [May We Feed the King](https://www.amazon.com/s?k=May+We+Feed+the+King+Rebecca+Perry) {#book-may-we-feed-the-king}
 
-**Points:** 144.9, from 2 sources; place 24 of 262
+May We Feed the King is the first novel by English poet and novelist Rebecca Perry. Published by Granta in 2026, it won the Waterstones Debut Fiction Prize that year and was one of six novels chosen for the 2026 Booker Prize shortlist. ([Wikipedia](https://en.wikipedia.org/wiki/May_We_Feed_the_King))
 
-[Search Amazon for Lost Lambs by Madeline Cash](https://www.amazon.com/s?k=Lost+Lambs+Madeline+Cash)
+**Author:** Rebecca Perry\
+**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026\
+**Points:** 144.9 (rank 25 of 262, 2 sources)
 
-### May We Feed the King {#book-may-we-feed-the-king}
-
-May We Feed the King is the first novel by English poet and novelist Rebecca Perry. Published by Granta in 2026, it won the Waterstones Debut Fiction Prize that year and was one of six novels chosen for the 2026 Booker Prize shortlist. (From [Wikipedia: May We Feed the King](https://en.wikipedia.org/wiki/May_We_Feed_the_King), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Rebecca Perry
-
-**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026
-
-**Points:** 144.9, from 2 sources; place 25 of 262
-
-[Search Amazon for May We Feed the King by Rebecca Perry](https://www.amazon.com/s?k=May+We+Feed+the+King+Rebecca+Perry)
-
-### Dèy {#book-dèy}
+### [Dèy](https://www.amazon.com/s?k=D%C3%A8y+Edwidge+Danticat) {#book-dèy}
 
 Magnolia and her family.
 
-**Author:** Edwidge Danticat
-
-**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 26 of 262
-
+**Author:** Edwidge Danticat\
+**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 26 of 262, 2 sources)\
 **Publisher:** Knopf
 
-[Search Amazon for Dèy by Edwidge Danticat](https://www.amazon.com/s?k=D%C3%A8y+Edwidge+Danticat)
-
-### It Will Come Back to You {#book-it-will-come-back-to-you}
+### [It Will Come Back to You](https://www.amazon.com/s?k=It+Will+Come+Back+to+You+Sigrid+Nunez) {#book-it-will-come-back-to-you}
 
 Interwoven stories.
 
-**Author:** Sigrid Nunez
-
-**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 28 of 262
-
+**Author:** Sigrid Nunez\
+**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 28 of 262, 2 sources)\
 **Publisher:** Riverhead
 
-[Search Amazon for It Will Come Back to You by Sigrid Nunez](https://www.amazon.com/s?k=It+Will+Come+Back+to+You+Sigrid+Nunez)
+### [Life of M](https://www.amazon.com/s?k=Life+of+M+Rachel+Cusk) {#book-life-of-m}
 
-### Life of M {#book-life-of-m}
+Life of M is a novel written by Rachel Cusk. It was published by Farrar, Straus and Giroux in 2026. In this story, the narrator is chronicling the life of the actress known to readers only as M. ([Wikipedia](https://en.wikipedia.org/wiki/Life_of_M))
 
-Life of M is a novel written by Rachel Cusk. It was published by Farrar, Straus and Giroux in 2026. In this story, the narrator is chronicling the life of the actress known to readers only as M. (From [Wikipedia: Life of M](https://en.wikipedia.org/wiki/Life_of_M), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Rachel Cusk
-
-**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 29 of 262
-
+**Author:** Rachel Cusk\
+**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 29 of 262, 2 sources)\
 **Publisher:** Farrar, Straus and Giroux
 
-[Search Amazon for Life of M by Rachel Cusk](https://www.amazon.com/s?k=Life+of+M+Rachel+Cusk)
-
-### The Occidental Book of the Dead {#book-the-occidental-book-of-the-dead}
+### [The Occidental Book of the Dead](https://www.amazon.com/s?k=The+Occidental+Book+of+the+Dead+T.+Geronimo+Johnson) {#book-the-occidental-book-of-the-dead}
 
 Conflicting accounts of a police shooting.
 
-**Author:** T. Geronimo Johnson
-
-**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 31 of 262
-
+**Author:** T. Geronimo Johnson\
+**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 31 of 262, 2 sources)\
 **Publisher:** Morrow
 
-[Search Amazon for The Occidental Book of the Dead by T. Geronimo Johnson](https://www.amazon.com/s?k=The+Occidental+Book+of+the+Dead+T.+Geronimo+Johnson)
+### [One Leg on Earth](https://www.amazon.com/s?k=One+Leg+on+Earth+%E2%80%99Pemi+Aguda) {#book-one-leg-on-earth}
 
-### One Leg on Earth {#book-one-leg-on-earth}
+One Leg on Earth is the debut novel by Nigerian author 'Pemi Aguda. It was published on May 5, 2026, by W. W. Norton & Company in the United States and by Virago in the United Kingdom. The book blends literary fiction, horror, and speculative elements to tell the story of a young woman navigating an unexpected pregnancy during a mysterious wave of suicides among expectant mothers in Lagos. ([Wikipedia](https://en.wikipedia.org/wiki/One_Leg_on_Earth))
 
-One Leg on Earth is the debut novel by Nigerian author 'Pemi Aguda. It was published on May 5, 2026, by W. W. Norton & Company in the United States and by Virago in the United Kingdom. The book blends literary fiction, horror, and speculative elements to tell the story of a young woman navigating an unexpected pregnancy during a mysterious wave of suicides among expectant mothers in Lagos. (From [Wikipedia: One Leg on Earth](https://en.wikipedia.org/wiki/One_Leg_on_Earth), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** ’Pemi Aguda
-
-**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 32 of 262
-
+**Author:** ’Pemi Aguda\
+**Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 32 of 262, 2 sources)\
 **Publisher:** Norton
 
-[Search Amazon for One Leg on Earth by ’Pemi Aguda](https://www.amazon.com/s?k=One+Leg+on+Earth+%E2%80%99Pemi+Aguda)
-
-### Luna, Phoenix, Queen {#book-luna-phoenix-queen}
+### [Luna, Phoenix, Queen](https://www.amazon.com/s?k=Luna%2C+Phoenix%2C+Queen+Julie+Orringer) {#book-luna-phoenix-queen}
 
 Marriage, literary appropriation, memory and betrayal.
 
-**Author:** Julie Orringer
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 1
-
-**Points:** 99.7, from 1 source; place 35 of 262
-
+**Author:** Julie Orringer\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 1\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 99.7 (rank 35 of 262, 1 source)\
 **Publisher:** Knopf
 
-**Listed formats:** E-book; audiobook download; large print
+### [John of John](https://www.amazon.com/s?k=John+of+John+Douglas+Stuart) {#book-john-of-john}
 
-[Format evidence for Luna, Phoenix, Queen by Julie Orringer](https://www.penguinrandomhouse.com/books/805796/luna-phoenix-queen-by-julie-orringer/9798217207886/) (checked 16 December 2026)
+John of John is a 2026 novel by Scottish-American author Douglas Stuart. Well received by critics, it is a finalist for the 2026 Orwell Prize for Political Fiction and the 2026 Kirkus Prize for Fiction. It was shortlisted for the 2026 Booker Prize. ([Wikipedia](https://en.wikipedia.org/wiki/John_of_John))
 
-[Search Amazon for Luna, Phoenix, Queen by Julie Orringer](https://www.amazon.com/s?k=Luna%2C+Phoenix%2C+Queen+Julie+Orringer)
+**Author:** Douglas Stuart\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 2\
+**Points:** 98.7 (rank 37 of 262, 1 source)
 
-### John of John {#book-john-of-john}
-
-John of John is a 2026 novel by Scottish-American author Douglas Stuart. Well received by critics, it is a finalist for the 2026 Orwell Prize for Political Fiction and the 2026 Kirkus Prize for Fiction. It was shortlisted for the 2026 Booker Prize. (From [Wikipedia: John of John](https://en.wikipedia.org/wiki/John_of_John), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Douglas Stuart
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 2
-
-**Points:** 98.7, from 1 source; place 37 of 262
-
-[Search Amazon for John of John by Douglas Stuart](https://www.amazon.com/s?k=John+of+John+Douglas+Stuart)
-
-### Music Against the Night {#book-music-against-the-night}
+### [Music Against the Night](https://www.amazon.com/s?k=Music+Against+the+Night+Yiyun+Li) {#book-music-against-the-night}
 
 Two artists whose lives intersect in Moscow.
 
-**Author:** Yiyun Li
+**Author:** Yiyun Li\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 3\
+**Points:** 97.7 (rank 41 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 3
+### [Yesteryear](https://www.amazon.com/s?k=Yesteryear+Caro+Claire+Burke) {#book-yesteryear}
 
-**Points:** 97.7, from 1 source; place 41 of 262
+Yesteryear is a 2026 debut novel by Caro Claire Burke. The story follows Natalie Heller Mills, a "tradwife" social media influencer, who wakes up one day in the 19th century, where she must learn how to live without the convenience of modern society. The novel is both satire and suspense. ([Wikipedia](https://en.wikipedia.org/wiki/Yesteryear_(novel)))
 
-[Search Amazon for Music Against the Night by Yiyun Li](https://www.amazon.com/s?k=Music+Against+the+Night+Yiyun+Li)
+**Author:** Caro Claire Burke\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 5\
+**Points:** 95.7 (rank 43 of 262, 1 source)
 
-### Yesteryear {#book-yesteryear}
-
-Yesteryear is a 2026 debut novel by Caro Claire Burke. The story follows Natalie Heller Mills, a "tradwife" social media influencer, who wakes up one day in the 19th century, where she must learn how to live without the convenience of modern society. The novel is both satire and suspense. (From [Wikipedia: Yesteryear](https://en.wikipedia.org/wiki/Yesteryear_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Caro Claire Burke
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 5
-
-**Points:** 95.7, from 1 source; place 43 of 262
-
-[Search Amazon for Yesteryear by Caro Claire Burke](https://www.amazon.com/s?k=Yesteryear+Caro+Claire+Burke)
-
-### Whidbey {#book-whidbey}
+### [Whidbey](https://www.amazon.com/s?k=Whidbey+T+Kira+Madden) {#book-whidbey}
 
 Three women connected by a man’s murder confront abuse, revenge and justice.
 
-**Author:** T Kira Madden
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 7
-
-**Points:** 93.7, from 1 source; place 45 of 262
-
+**Author:** T Kira Madden\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 7\
+**Formats:** E-book; audiobook download\
+**Points:** 93.7 (rank 45 of 262, 1 source)\
 **Publisher:** Mariner Books
 
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for Whidbey by T Kira Madden](https://kcls.bibliocommons.com/v2/record/S82C2604230) (checked 16 December 2026)
-
-[Search Amazon for Whidbey by T Kira Madden](https://www.amazon.com/s?k=Whidbey+T+Kira+Madden)
-
-### A Real Animal {#book-a-real-animal}
+### [A Real Animal](https://www.amazon.com/s?k=A+Real+Animal+Emeline+Atwood) {#book-a-real-animal}
 
 A college student recovering from trauma.
 
-**Author:** Emeline Atwood
+**Author:** Emeline Atwood\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 10\
+**Points:** 90.7 (rank 48 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 10
-
-**Points:** 90.7, from 1 source; place 48 of 262
-
-[Search Amazon for A Real Animal by Emeline Atwood](https://www.amazon.com/s?k=A+Real+Animal+Emeline+Atwood)
-
-### Bastards {#book-bastards}
+### [Bastards](https://www.amazon.com/s?k=Bastards+Nate+Lippens) {#book-bastards}
 
 Loss, class and survival in the US Midwest.
 
-**Author:** Nate Lippens
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 50 of 262
-
+**Author:** Nate Lippens\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Points:** 75.0 (rank 50 of 262, 1 source)\
 **Publisher:** Semiotext(e)
 
-[Search Amazon for Bastards by Nate Lippens](https://www.amazon.com/s?k=Bastards+Nate+Lippens)
-
-### Beginning Middle End {#book-beginning-middle-end}
+### [Beginning Middle End](https://www.amazon.com/s?k=Beginning+Middle+End+Valeria+Luiselli) {#book-beginning-middle-end}
 
 A mother and daughter seek a new start in Sicily.
 
-**Author:** Valeria Luiselli
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 51 of 262
-
+**Author:** Valeria Luiselli\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 51 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for Beginning Middle End by Valeria Luiselli](https://www.amazon.com/s?k=Beginning+Middle+End+Valeria+Luiselli)
-
-### The Copywriter {#book-the-copywriter}
+### [The Copywriter](https://www.amazon.com/s?k=The+Copywriter+Daniel+Poppick) {#book-the-copywriter}
 
 A poet navigates commercial work and creative ambition.
 
-**Author:** Daniel Poppick
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 54 of 262
-
+**Author:** Daniel Poppick\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 54 of 262, 1 source)\
 **Publisher:** Scribner
 
-[Search Amazon for The Copywriter by Daniel Poppick](https://www.amazon.com/s?k=The+Copywriter+Daniel+Poppick)
-
-### Dad Had a Bad Day {#book-dad-had-a-bad-day}
+### [Dad Had a Bad Day](https://www.amazon.com/s?k=Dad+Had+a+Bad+Day+Ashton+Politanoff) {#book-dad-had-a-bad-day}
 
 Dark comedy about work, family and tennis.
 
-**Author:** Ashton Politanoff
+**Author:** Ashton Politanoff\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 55 of 262, 1 source)
 
-**Chosen by:** The Independent, 18 Best Books of 2026
+### [The End of Everything](https://www.amazon.com/s?k=The+End+of+Everything+M+John+Harrison) {#book-the-end-of-everything}
 
-**Points:** 75.0, from 1 source; place 55 of 262
+The End of Everything is a post-apocalyptic novel by English author M. John Harrison, first published in the UK in 2026 by Serpent's Tail. Harrison's 13th novel, it won the 2026 Booker Prize. ([Wikipedia](https://en.wikipedia.org/wiki/The_End_of_Everything_(Harrison_novel)))
 
-[Search Amazon for Dad Had a Bad Day by Ashton Politanoff](https://www.amazon.com/s?k=Dad+Had+a+Bad+Day+Ashton+Politanoff)
+**Author:** M John Harrison\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 56 of 262, 1 source)
 
-### The End of Everything {#book-the-end-of-everything}
-
-The End of Everything is a post-apocalyptic novel by English author M. John Harrison, first published in the UK in 2026 by Serpent's Tail. Harrison's 13th novel, it won the 2026 Booker Prize. (From [Wikipedia: The End of Everything](https://en.wikipedia.org/wiki/The_End_of_Everything_(Harrison_novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** M John Harrison
-
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 56 of 262
-
-[Search Amazon for The End of Everything by M John Harrison](https://www.amazon.com/s?k=The+End+of+Everything+M+John+Harrison)
-
-### The Good Time {#book-the-good-time}
+### [The Good Time](https://www.amazon.com/s?k=The+Good+Time+Nell+Stevens) {#book-the-good-time}
 
 Short stories exploring everyday and uncanny experiences.
 
-**Author:** Nell Stevens
+**Author:** Nell Stevens\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 59 of 262, 1 source)
 
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 59 of 262
-
-[Search Amazon for The Good Time by Nell Stevens](https://www.amazon.com/s?k=The+Good+Time+Nell+Stevens)
-
-### Hooked {#book-hooked}
+### [Hooked](https://www.amazon.com/s?k=Hooked+Asako+Yuzuki) {#book-hooked}
 
 Friendship, obsession and social isolation.
 
-**Author:** Asako Yuzuki
-
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 60 of 262
-
+**Author:** Asako Yuzuki\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 60 of 262, 1 source)\
 **Translation:** from the Japanese by Polly Barton
 
-[Search Amazon for Hooked by Asako Yuzuki](https://www.amazon.com/s?k=Hooked+Asako+Yuzuki)
-
-### I Want You To Be Happy {#book-i-want-you-to-be-happy}
+### [I Want You To Be Happy](https://www.amazon.com/s?k=I+Want+You+To+Be+Happy+Jem+Calder) {#book-i-want-you-to-be-happy}
 
 Contemporary relationships and alienation.
 
-**Author:** Jem Calder
+**Author:** Jem Calder\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 61 of 262, 1 source)
 
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 61 of 262
-
-[Search Amazon for I Want You To Be Happy by Jem Calder](https://www.amazon.com/s?k=I+Want+You+To+Be+Happy+Jem+Calder)
-
-### In a Common Hour {#book-in-a-common-hour}
+### [In a Common Hour](https://www.amazon.com/s?k=In+a+Common+Hour+Sita+Walker) {#book-in-a-common-hour}
 
 Australian literary novel.
 
-**Author:** Sita Walker
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 62 of 262
-
+**Author:** Sita Walker\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Points:** 75.0 (rank 62 of 262, 1 source)\
 **Publisher:** Ultimo Press
 
-[Search Amazon for In a Common Hour by Sita Walker](https://www.amazon.com/s?k=In+a+Common+Hour+Sita+Walker)
-
-### Little Vanities {#book-little-vanities}
+### [Little Vanities](https://www.amazon.com/s?k=Little+Vanities+Sarah+Gilmartin) {#book-little-vanities}
 
 Two couples and the strains of long relationships.
 
-**Author:** Sarah Gilmartin
+**Author:** Sarah Gilmartin\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 65 of 262, 1 source)
 
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 65 of 262
-
-[Search Amazon for Little Vanities by Sarah Gilmartin](https://www.amazon.com/s?k=Little+Vanities+Sarah+Gilmartin)
-
-### Natural Disaster {#book-natural-disaster}
+### [Natural Disaster](https://www.amazon.com/s?k=Natural+Disaster+Lisa+Owens) {#book-natural-disaster}
 
 Motherhood, work and a chaotic final day of leave.
 
-**Author:** Lisa Owens
+**Author:** Lisa Owens\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 66 of 262, 1 source)
 
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 66 of 262
-
-[Search Amazon for Natural Disaster by Lisa Owens](https://www.amazon.com/s?k=Natural+Disaster+Lisa+Owens)
-
-### Now I Surrender {#book-now-i-surrender}
+### [Now I Surrender](https://www.amazon.com/s?k=Now+I+Surrender+%C3%81lvaro+Enrigue) {#book-now-i-surrender}
 
 Historical novel about the US–Mexico borderlands.
 
-**Author:** Álvaro Enrigue
-
-**Chosen by:** The Atlantic, The Atlantic 10
-
-**Points:** 75.0, from 1 source; place 67 of 262
-
-**Publisher:** Riverhead
-
+**Author:** Álvaro Enrigue\
+**Chosen by:** The Atlantic, The Atlantic 10\
+**Points:** 75.0 (rank 67 of 262, 1 source)\
+**Publisher:** Riverhead\
 **Translation:** from the Spanish by Natasha Wimmer
 
-[Search Amazon for Now I Surrender by Álvaro Enrigue](https://www.amazon.com/s?k=Now+I+Surrender+%C3%81lvaro+Enrigue)
+### [Said the Dead](https://www.amazon.com/s?k=Said+the+Dead+Doireann+N%C3%AD+Ghr%C3%ADofa) {#book-said-the-dead}
 
-### Said the Dead {#book-said-the-dead}
+Said the Dead is a 2026 work of non-fiction by Doireann Ní Ghríofa. It received positive reception upon release. ([Wikipedia](https://en.wikipedia.org/wiki/Said_the_Dead))
 
-Said the Dead is a 2026 work of non-fiction by Doireann Ní Ghríofa. It received positive reception upon release. (From [Wikipedia: Said the Dead](https://en.wikipedia.org/wiki/Said_the_Dead), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Doireann Ní Ghríofa
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 68 of 262
-
+**Author:** Doireann Ní Ghríofa\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Points:** 75.0 (rank 68 of 262, 1 source)\
 **Publisher:** Faber
 
-[Search Amazon for Said the Dead by Doireann Ní Ghríofa](https://www.amazon.com/s?k=Said+the+Dead+Doireann+N%C3%AD+Ghr%C3%ADofa)
+### [Taiwan Travelogue](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90) {#book-taiwan-travelogue}
 
-### Taiwan Travelogue {#book-taiwan-travelogue}
+Taiwan Travelogue is a novel by Taiwanese writer Yang Shuang-zi. Written in Mandarin Chinese, it was first published in 2020 in Taiwan. The book follows fictional Japanese writer Aoyama Chizuko's 1938 visit to Taiwan, then a Japanese colony, and her developing relationship with her Taiwanese translator, whom she knows as Ō Chizuru. The book is framed as Chizuko's autofiction originally published in 1954 and derived from a travelogue she serialized in 1938 during the trip, rediscovered and translated from Japanese into Chinese by Yang in the 21st century. ([Wikipedia](https://en.wikipedia.org/wiki/Taiwan_Travelogue))
 
-Taiwan Travelogue is a novel by Taiwanese writer Yang Shuang-zi. Written in Mandarin Chinese, it was first published in 2020 in Taiwan. The book follows fictional Japanese writer Aoyama Chizuko's 1938 visit to Taiwan, then a Japanese colony, and her developing relationship with her Taiwanese translator, whom she knows as Ō Chizuru. The book is framed as Chizuko's autofiction originally published in 1954 and derived from a travelogue she serialized in 1938 during the trip, rediscovered and translated from Japanese into Chinese by Yang in the 21st century. (From [Wikipedia: Taiwan Travelogue](https://en.wikipedia.org/wiki/Taiwan_Travelogue), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Yáng Shuāng-zǐ
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 70 of 262
-
-**Earlier English edition:** 2024-11-12
-
-**Publisher:** Scribe
-
+**Author:** Yáng Shuāng-zǐ\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Earlier English edition:** 2024-11-12\
+**Points:** 75.0 (rank 70 of 262, 1 source)\
+**Publisher:** Scribe\
 **Translation:** from the Mandarin Chinese by Lin King
 
-[Search Amazon for Taiwan Travelogue by Yáng Shuāng-zǐ](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90)
-
-### The Ten Year Affair {#book-the-ten-year-affair}
+### [The Ten Year Affair](https://www.amazon.com/s?k=The+Ten+Year+Affair+Erin+Somers) {#book-the-ten-year-affair}
 
 Marriage, desire and imagined alternatives.
 
-**Author:** Erin Somers
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 72 of 262
-
-**Earlier English edition:** 2025-10-21
-
+**Author:** Erin Somers\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Earlier English edition:** 2025-10-21\
+**Points:** 75.0 (rank 72 of 262, 1 source)\
 **Publisher:** Canongate
 
-[Search Amazon for The Ten Year Affair by Erin Somers](https://www.amazon.com/s?k=The+Ten+Year+Affair+Erin+Somers)
+### [This Is Where the Serpent Lives](https://www.amazon.com/s?k=This+Is+Where+the+Serpent+Lives+Daniyal+Mueenuddin) {#book-this-is-where-the-serpent-lives}
 
-### This Is Where the Serpent Lives {#book-this-is-where-the-serpent-lives}
+This Is Where the Serpent Lives is a Pakistani coming-of-age novel by Daniyal Mueenuddin. The narrative centres on Yazid, a chauffeur, who begins life as an illiterate orphan and gradually acquires literacy and social mobility. As he matures, his ambition, intelligence and sociability enable him to build relationships across social classes, including within elite circles. The novel explores themes of class hierarchy, social mobility, and the relationships between a wealthy family and those in their service. It was published by Alfred A. Knopf on 13 January 2026. ([Wikipedia](https://en.wikipedia.org/wiki/This_Is_Where_the_Serpent_Lives))
 
-This Is Where the Serpent Lives is a Pakistani coming-of-age novel by Daniyal Mueenuddin. The narrative centres on Yazid, a chauffeur, who begins life as an illiterate orphan and gradually acquires literacy and social mobility. As he matures, his ambition, intelligence and sociability enable him to build relationships across social classes, including within elite circles. The novel explores themes of class hierarchy, social mobility, and the relationships between a wealthy family and those in their service. It was published by Alfred A. Knopf on 13 January 2026. (From [Wikipedia: This Is Where the Serpent Lives](https://en.wikipedia.org/wiki/This_Is_Where_the_Serpent_Lives), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Daniyal Mueenuddin
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 75 of 262
-
+**Author:** Daniyal Mueenuddin\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 75 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for This Is Where the Serpent Lives by Daniyal Mueenuddin](https://www.amazon.com/s?k=This+Is+Where+the+Serpent+Lives+Daniyal+Mueenuddin)
-
-### When I Am Sixty-Four {#book-when-i-am-sixty-four}
+### [When I Am Sixty-Four](https://www.amazon.com/s?k=When+I+Am+Sixty-Four+Debra+Adelaide) {#book-when-i-am-sixty-four}
 
 Friendship, grief and writing.
 
-**Author:** Debra Adelaide
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 76 of 262
-
+**Author:** Debra Adelaide\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Points:** 75.0 (rank 76 of 262, 1 source)\
 **Publisher:** UQP
 
-[Search Amazon for When I Am Sixty-Four by Debra Adelaide](https://www.amazon.com/s?k=When+I+Am+Sixty-Four+Debra+Adelaide)
-
-### The Abyss {#book-the-abyss}
+### [The Abyss](https://www.amazon.com/s?k=The+Abyss+Jeyamohan) {#book-the-abyss}
 
 India and forced begging.
 
-**Author:** Jeyamohan
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 81 of 262
-
-**Earlier English edition:** 2023
-
-**Publisher:** Transit
-
+**Author:** Jeyamohan\
+**Chosen by:** Publishers Weekly, Fiction\
+**Earlier English edition:** 2023\
+**Points:** 73.3 (rank 81 of 262, 1 source)\
+**Publisher:** Transit\
 **Translation:** from the Tamil by Suchitra Ramachandran
 
-[Search Amazon for The Abyss by Jeyamohan](https://www.amazon.com/s?k=The+Abyss+Jeyamohan)
-
-### Acid Green Velvet {#book-acid-green-velvet}
+### [Acid Green Velvet](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich) {#book-acid-green-velvet}
 
 Gilded Age California.
 
-**Author:** Grace Krilanovich
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 83 of 262
-
+**Author:** Grace Krilanovich\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 83 of 262, 1 source)\
 **Publisher:** Two Dollar Radio
 
-[Search Amazon for Acid Green Velvet by Grace Krilanovich](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich)
-
-### Aside from My Heart, All Is Well {#book-aside-from-my-heart-all-is-well}
+### [Aside from My Heart, All Is Well](https://www.amazon.com/s?k=Aside+from+My+Heart%2C+All+Is+Well+H%C3%A9ctor+Abad) {#book-aside-from-my-heart-all-is-well}
 
 A priest in Medellín.
 
-**Author:** Héctor Abad
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 88 of 262
-
-**Publisher:** Archipelago
-
+**Author:** Héctor Abad\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 88 of 262, 1 source)\
+**Publisher:** Archipelago\
 **Translation:** from the Spanish by Anne McLean
 
-[Search Amazon for Aside from My Heart, All Is Well by Héctor Abad](https://www.amazon.com/s?k=Aside+from+My+Heart%2C+All+Is+Well+H%C3%A9ctor+Abad)
-
-### Country People {#book-country-people}
+### [Country People](https://www.amazon.com/s?k=Country+People+Daniel+Mason) {#book-country-people}
 
 City dwellers in the countryside.
 
-**Author:** Daniel Mason
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 103 of 262
-
+**Author:** Daniel Mason\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 103 of 262, 1 source)\
 **Publisher:** Random House
 
-[Search Amazon for Country People by Daniel Mason](https://www.amazon.com/s?k=Country+People+Daniel+Mason)
-
-### Desperate Bodies {#book-desperate-bodies}
+### [Desperate Bodies](https://www.amazon.com/s?k=Desperate+Bodies+Lydia+Mathis) {#book-desperate-bodies}
 
 Short stories about girlhood and more.
 
-**Author:** Lydia Mathis
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 106 of 262
-
+**Author:** Lydia Mathis\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 106 of 262, 1 source)\
 **Publisher:** Grove/Gay
 
-[Search Amazon for Desperate Bodies by Lydia Mathis](https://www.amazon.com/s?k=Desperate+Bodies+Lydia+Mathis)
-
-### Dooneen {#book-dooneen}
+### [Dooneen](https://www.amazon.com/s?k=Dooneen+Keith+Ridgway) {#book-dooneen}
 
 A writer returns to Dublin.
 
-**Author:** Keith Ridgway
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 108 of 262
-
+**Author:** Keith Ridgway\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 108 of 262, 1 source)\
 **Publisher:** New Directions
 
-[Search Amazon for Dooneen by Keith Ridgway](https://www.amazon.com/s?k=Dooneen+Keith+Ridgway)
+### [The Frenzy](https://www.amazon.com/s?k=The+Frenzy+Joyce+Carol+Oates) {#book-the-frenzy}
 
-### The Frenzy {#book-the-frenzy}
+The Frenzy is a collection of short stories by Joyce Carol Oates, published in 2026 by Hogarth Press. It is her fiftieth short story collection. ([Wikipedia](https://en.wikipedia.org/wiki/The_Frenzy_(short_story_collection)))
 
-The Frenzy is a collection of short stories by Joyce Carol Oates, published in 2026 by Hogarth Press. It is her fiftieth short story collection. (From [Wikipedia: The Frenzy](https://en.wikipedia.org/wiki/The_Frenzy_(short_story_collection)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Joyce Carol Oates
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 117 of 262
-
+**Author:** Joyce Carol Oates\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 117 of 262, 1 source)\
 **Publisher:** Hogarth
 
-[Search Amazon for The Frenzy by Joyce Carol Oates](https://www.amazon.com/s?k=The+Frenzy+Joyce+Carol+Oates)
-
-### The Left and the Lucky {#book-the-left-and-the-lucky}
+### [The Left and the Lucky](https://www.amazon.com/s?k=The+Left+and+the+Lucky+Willy+Vlautin) {#book-the-left-and-the-lucky}
 
 Working-class Portland, Oregon.
 
-**Author:** Willy Vlautin
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 135 of 262
-
+**Author:** Willy Vlautin\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 135 of 262, 1 source)\
 **Publisher:** Harper
 
-[Search Amazon for The Left and the Lucky by Willy Vlautin](https://www.amazon.com/s?k=The+Left+and+the+Lucky+Willy+Vlautin)
-
-### Lovers XXX {#book-lovers-xxx}
+### [Lovers XXX](https://www.amazon.com/s?k=Lovers+XXX+Allie+Rowbottom) {#book-lovers-xxx}
 
 Teen runaways in 1980s Los Angeles.
 
-**Author:** Allie Rowbottom
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 140 of 262
-
+**Author:** Allie Rowbottom\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 140 of 262, 1 source)\
 **Publisher:** Soho
 
-[Search Amazon for Lovers XXX by Allie Rowbottom](https://www.amazon.com/s?k=Lovers+XXX+Allie+Rowbottom)
-
-### Nebraska {#book-nebraska}
+### [Nebraska](https://www.amazon.com/s?k=Nebraska+Monica+Datta) {#book-nebraska}
 
 Crime and psychiatry.
 
-**Author:** Monica Datta
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 150 of 262
-
+**Author:** Monica Datta\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 150 of 262, 1 source)\
 **Publisher:** Astra House
 
-[Search Amazon for Nebraska by Monica Datta](https://www.amazon.com/s?k=Nebraska+Monica+Datta)
+### [Paradiso 17](https://www.amazon.com/s?k=Paradiso+17+Hannah+Lillith+Assadi) {#book-paradiso-17}
 
-### Paradiso 17 {#book-paradiso-17}
+Paradiso 17 is a 2026 novel by Hannah Lillith Assadi. Following the life of a Palestinian forced to leave Palestine during the Nakba and his subsequent struggle to establish a home in various parts of the world, it won the 2026 National Book Award for Fiction. ([Wikipedia](https://en.wikipedia.org/wiki/Paradiso_17))
 
-Paradiso 17 is a 2026 novel by Hannah Lillith Assadi. Following the life of a Palestinian forced to leave Palestine during the Nakba and his subsequent struggle to establish a home in various parts of the world, it won the 2026 National Book Award for Fiction. (From [Wikipedia: Paradiso 17](https://en.wikipedia.org/wiki/Paradiso_17), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Hannah Lillith Assadi
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 159 of 262
-
+**Author:** Hannah Lillith Assadi\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 159 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for Paradiso 17 by Hannah Lillith Assadi](https://www.amazon.com/s?k=Paradiso+17+Hannah+Lillith+Assadi)
+### [The School of Night](https://www.amazon.com/s?k=The+School+of+Night+Karl+Ove+Knausg%C3%A5rd) {#book-the-school-of-night}
 
-### The School of Night {#book-the-school-of-night}
+The School of Night is a 2023 novel by the Norwegian writer Karl Ove Knausgård. It is the fourth in a proposed seven-book series following The Morning Star, The Wolves of Eternity and The Third Realm. The novel is a first-person narrative; the narrator and protagonist is Kristian Hadeland, who first appears (posthumously) as a minor character in the first novel in the series, where his funeral is described. ([Wikipedia](https://en.wikipedia.org/wiki/The_School_of_Night_(novel)))
 
-The School of Night is a 2023 novel by the Norwegian writer Karl Ove Knausgård. It is the fourth in a proposed seven-book series following The Morning Star, The Wolves of Eternity and The Third Realm. The novel is a first-person narrative; the narrator and protagonist is Kristian Hadeland, who first appears (posthumously) as a minor character in the first novel in the series, where his funeral is described. (From [Wikipedia: The School of Night](https://en.wikipedia.org/wiki/The_School_of_Night_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Karl Ove Knausgård
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 172 of 262
-
-**Publisher:** Penguin Press
-
+**Author:** Karl Ove Knausgård\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 172 of 262, 1 source)\
+**Publisher:** Penguin Press\
 **Translation:** from the Norwegian by Martin Aitken
 
-[Search Amazon for The School of Night by Karl Ove Knausgård](https://www.amazon.com/s?k=The+School+of+Night+Karl+Ove+Knausg%C3%A5rd)
+### [Sisters in Yellow](https://www.amazon.com/s?k=Sisters+in+Yellow+Mieko+Kawakami) {#book-sisters-in-yellow}
 
-### Sisters in Yellow {#book-sisters-in-yellow}
+Sisters in Yellow  is a 2023 novel by Japanese novelist Mieko Kawakami published by Chuokoron-Shinsha. Before its publication, it was originally serialized in the Yomiuri Shimbun. A "crime novel," the book is considered Kawakami's first work in the noir genre. ([Wikipedia](https://en.wikipedia.org/wiki/Sisters_in_Yellow))
 
-Sisters in Yellow  is a 2023 novel by Japanese novelist Mieko Kawakami published by Chuokoron-Shinsha. Before its publication, it was originally serialized in the Yomiuri Shimbun. A "crime novel," the book is considered Kawakami's first work in the noir genre. (From [Wikipedia: Sisters in Yellow](https://en.wikipedia.org/wiki/Sisters_in_Yellow), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Mieko Kawakami
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 177 of 262
-
-**Publisher:** Europa
-
+**Author:** Mieko Kawakami\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 177 of 262, 1 source)\
+**Publisher:** Europa\
 **Translation:** from the Japanese by Laurel Taylor and Hitomi Yoshio
 
-[Search Amazon for Sisters in Yellow by Mieko Kawakami](https://www.amazon.com/s?k=Sisters+in+Yellow+Mieko+Kawakami)
-
-### The Song of Stork and Dromedary {#book-the-song-of-stork-and-dromedary}
+### [The Song of Stork and Dromedary](https://www.amazon.com/s?k=The+Song+of+Stork+and+Dromedary+Anjet+Daanje) {#book-the-song-of-stork-and-dromedary}
 
 Literary obsession.
 
-**Author:** Anjet Daanje
-
-**Chosen by:** Publishers Weekly, Fiction
-
-**Points:** 73.3, from 1 source; place 179 of 262
-
-**Publisher:** Farrar, Straus and Giroux
-
+**Author:** Anjet Daanje\
+**Chosen by:** Publishers Weekly, Fiction\
+**Points:** 73.3 (rank 179 of 262, 1 source)\
+**Publisher:** Farrar, Straus and Giroux\
 **Translation:** from the Dutch by David McKay
 
-[Search Amazon for The Song of Stork and Dromedary by Anjet Daanje](https://www.amazon.com/s?k=The+Song+of+Stork+and+Dromedary+Anjet+Daanje)
-
-### American Han {#book-american-han}
+### [American Han](https://www.amazon.com/s?k=American+Han+Lisa+Lee) {#book-american-han}
 
 A Korean American family faces the pressures of success and a public scandal in 2001.
 
-**Author:** Lisa Lee
+**Author:** Lisa Lee\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 205 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [The Calamity Club](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett) {#book-the-calamity-club}
 
-**Points:** 69.9, from 1 source; place 205 of 262
+The Calamity Club is a historical fiction novel by American author Kathryn Stockett, published by Spiegel & Grau on May 5, 2026. It is Stockett's second novel, appearing seventeen years after her debut The Help (2009). Set in Oxford, Mississippi in 1933 during the Great Depression, the book follows two women and a girl — an orphaned girl, an unmarried bookkeeper, and a resourceful down-on-her-luck woman — whose lives converge amid the poverty, hypocrisy, and constrained freedoms of the Depression-era Deep South. ([Wikipedia](https://en.wikipedia.org/wiki/The_Calamity_Club))
 
-[Search Amazon for American Han by Lisa Lee](https://www.amazon.com/s?k=American+Han+Lisa+Lee)
+**Author:** Kathryn Stockett\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 207 of 262, 1 source)
 
-### The Calamity Club {#book-the-calamity-club}
-
-The Calamity Club is a historical fiction novel by American author Kathryn Stockett, published by Spiegel & Grau on May 5, 2026. It is Stockett's second novel, appearing seventeen years after her debut The Help (2009). Set in Oxford, Mississippi in 1933 during the Great Depression, the book follows two women and a girl — an orphaned girl, an unmarried bookkeeper, and a resourceful down-on-her-luck woman — whose lives converge amid the poverty, hypocrisy, and constrained freedoms of the Depression-era Deep South. (From [Wikipedia: The Calamity Club](https://en.wikipedia.org/wiki/The_Calamity_Club), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Kathryn Stockett
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 207 of 262
-
-[Search Amazon for The Calamity Club by Kathryn Stockett](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett)
-
-### Eating Ashes {#book-eating-ashes}
+### [Eating Ashes](https://www.amazon.com/s?k=Eating+Ashes+Brenda+Navarro) {#book-eating-ashes}
 
 A Mexican woman living in Spain grieves her brother and searches for belonging.
 
-**Author:** Brenda Navarro
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 210 of 262
-
+**Author:** Brenda Navarro\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 210 of 262, 1 source)\
 **Translation:** from the Spanish by Megan McDowell
 
-[Search Amazon for Eating Ashes by Brenda Navarro](https://www.amazon.com/s?k=Eating+Ashes+Brenda+Navarro)
+### [Etna](https://www.amazon.com/s?k=Etna+Paul+Yoon) {#book-etna}
 
-### Etna {#book-etna}
+Etna is a 2026 novel by Paul Yoon. It received positive reviews upon release. ([Wikipedia](https://en.wikipedia.org/wiki/Etna_(novel)))
 
-Etna is a 2026 novel by Paul Yoon. It received positive reviews upon release. (From [Wikipedia: Etna](https://en.wikipedia.org/wiki/Etna_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
+**Author:** Paul Yoon\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 211 of 262, 1 source)
 
-**Author:** Paul Yoon
+### [Exit Party](https://www.amazon.com/s?k=Exit+Party+Emily+St.+John+Mandel) {#book-exit-party}
 
-**Chosen by:** TIME, 100 Must-Read Books
+Exit Party is a 2026 dystopian novel by Canadian author Emily St. John Mandel, inspired by a shelved adaptation of one of her books, The Glass Hotel (2020). The novel takes place in Los Angeles and Paris in the aftermath of the collapse of the United States, and an alternate reality where the country is an oppressive one-party state. The novel includes characters from other books by Mandel, including The Singer's Gun and The Glass Hotel. ([Wikipedia](https://en.wikipedia.org/wiki/Exit_Party))
 
-**Points:** 69.9, from 1 source; place 211 of 262
+**Author:** Emily St. John Mandel\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 212 of 262, 1 source)
 
-[Search Amazon for Etna by Paul Yoon](https://www.amazon.com/s?k=Etna+Paul+Yoon)
-
-### Exit Party {#book-exit-party}
-
-Exit Party is a 2026 dystopian novel by Canadian author Emily St. John Mandel, inspired by a shelved adaptation of one of her books, The Glass Hotel (2020). The novel takes place in Los Angeles and Paris in the aftermath of the collapse of the United States, and an alternate reality where the country is an oppressive one-party state. The novel includes characters from other books by Mandel, including The Singer's Gun and The Glass Hotel. (From [Wikipedia: Exit Party](https://en.wikipedia.org/wiki/Exit_Party), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Emily St. John Mandel
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 212 of 262
-
-[Search Amazon for Exit Party by Emily St. John Mandel](https://www.amazon.com/s?k=Exit+Party+Emily+St.+John+Mandel)
-
-### Fallow {#book-fallow}
+### [Fallow](https://www.amazon.com/s?k=Fallow+Sarah+Anderson) {#book-fallow}
 
 A young woman becomes a paid surrogate in a dystopian reproductive industry.
 
-**Author:** Sarah Anderson
+**Author:** Sarah Anderson\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 213 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 213 of 262
-
-[Search Amazon for Fallow by Sarah Anderson](https://www.amazon.com/s?k=Fallow+Sarah+Anderson)
-
-### The Fine Art of Lying {#book-the-fine-art-of-lying}
+### [The Fine Art of Lying](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews) {#book-the-fine-art-of-lying}
 
 An art historian’s affair pulls her into a murder and art theft investigation.
 
-**Author:** Alexandra Andrews
+**Author:** Alexandra Andrews\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 215 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [Go Gentle](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple) {#book-go-gentle}
 
-**Points:** 69.9, from 1 source; place 215 of 262
+Go Gentle is Maria Semple's fourth novel, published by Putnam and Sons in 2026. In the novel, the protagonist, Adora Hazzard has reinvented her life as a Stoic philosophy scholar. She is living in the historically famous Ansonia building in Manhattan. Adora's Stoic ideals are put to the test as her daily routine turns into a "madcap comedy" mystery involving museum bombings, a stolen statue, a strange European broker, and a chaotic trip to Paris. Go Gentle was selected by Oprah Winfrey as an Oprah's Book Club pick. ([Wikipedia](https://en.wikipedia.org/wiki/Go_Gentle_(novel)))
 
-[Search Amazon for The Fine Art of Lying by Alexandra Andrews](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews)
+**Author:** Maria Semple\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 217 of 262, 1 source)
 
-### Go Gentle {#book-go-gentle}
-
-Go Gentle is Maria Semple's fourth novel, published by Putnam and Sons in 2026. In the novel, the protagonist, Adora Hazzard has reinvented her life as a Stoic philosophy scholar. She is living in the historically famous Ansonia building in Manhattan. Adora's Stoic ideals are put to the test as her daily routine turns into a "madcap comedy" mystery involving museum bombings, a stolen statue, a strange European broker, and a chaotic trip to Paris. Go Gentle was selected by Oprah Winfrey as an Oprah's Book Club pick. (From [Wikipedia: Go Gentle](https://en.wikipedia.org/wiki/Go_Gentle_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Maria Semple
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 217 of 262
-
-[Search Amazon for Go Gentle by Maria Semple](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple)
-
-### Hunger and Thirst {#book-hunger-and-thirst}
+### [Hunger and Thirst](https://www.amazon.com/s?k=Hunger+and+Thirst+Claire+Fuller) {#book-hunger-and-thirst}
 
 An acclaimed sculptor confronts a troubling episode from her adolescence.
 
-**Author:** Claire Fuller
+**Author:** Claire Fuller\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 221 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [Land](https://www.amazon.com/s?k=Land+Maggie+O%27Farrell) {#book-land}
 
-**Points:** 69.9, from 1 source; place 221 of 262
+Land is a 2026 historical novel written by Maggie O'Farrell and was published in June 2026 by Alfred A. Knopf. The narrative follows an Irish family after the devastation that laid waste beginning with the 1840's Great Famine also known as the Irish Potato Famine. The protagonist, an Irish map maker, is commissioned by the British in the aftermath to survey Ireland, taking his family along with him. During his journey, he experiences an epiphany, vowing instead to tell the prehistory and true history of the land. ([Wikipedia](https://en.wikipedia.org/wiki/Land_(O'Farrell_novel)))
 
-[Search Amazon for Hunger and Thirst by Claire Fuller](https://www.amazon.com/s?k=Hunger+and+Thirst+Claire+Fuller)
+**Author:** Maggie O'Farrell\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 225 of 262, 1 source)
 
-### Land {#book-land}
-
-Land is a 2026 historical novel written by Maggie O'Farrell and was published in June 2026 by Alfred A. Knopf. The narrative follows an Irish family after the devastation that laid waste beginning with the 1840's Great Famine also known as the Irish Potato Famine. The protagonist, an Irish map maker, is commissioned by the British in the aftermath to survey Ireland, taking his family along with him. During his journey, he experiences an epiphany, vowing instead to tell the prehistory and true history of the land. (From [Wikipedia: Land](https://en.wikipedia.org/wiki/Land_(O'Farrell_novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Maggie O'Farrell
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 225 of 262
-
-[Search Amazon for Land by Maggie O'Farrell](https://www.amazon.com/s?k=Land+Maggie+O%27Farrell)
-
-### Last Night in Brooklyn {#book-last-night-in-brooklyn}
+### [Last Night in Brooklyn](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez) {#book-last-night-in-brooklyn}
 
 Friendship, aspiration and gentrification in early-2000s Brooklyn.
 
-**Author:** Xochitl Gonzalez
+**Author:** Xochitl Gonzalez\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 226 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 226 of 262
-
-[Search Amazon for Last Night in Brooklyn by Xochitl Gonzalez](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez)
-
-### Men Like Ours {#book-men-like-ours}
+### [Men Like Ours](https://www.amazon.com/s?k=Men+Like+Ours+Bindu+Bansinath) {#book-men-like-ours}
 
 A New Jersey death exposes tensions in an Indian American community.
 
-**Author:** Bindu Bansinath
+**Author:** Bindu Bansinath\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 228 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [Murder Bimbo](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack) {#book-murder-bimbo}
 
-**Points:** 69.9, from 1 source; place 228 of 262
+Murder Bimbo is a 2026 satirical novel by Rebecca Novack. It was published by Avid Reader Press on February 10, 2026. ([Wikipedia](https://en.wikipedia.org/wiki/Murder_Bimbo))
 
-[Search Amazon for Men Like Ours by Bindu Bansinath](https://www.amazon.com/s?k=Men+Like+Ours+Bindu+Bansinath)
+**Author:** Rebecca Novack\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 229 of 262, 1 source)
 
-### Murder Bimbo {#book-murder-bimbo}
-
-Murder Bimbo is a 2026 satirical novel by Rebecca Novack. It was published by Avid Reader Press on February 10, 2026. (From [Wikipedia: Murder Bimbo](https://en.wikipedia.org/wiki/Murder_Bimbo), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Rebecca Novack
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 229 of 262
-
-[Search Amazon for Murder Bimbo by Rebecca Novack](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack)
-
-### On the Calculation of Volume (Book V) {#book-on-the-calculation-of-volume-book-v}
+### [On the Calculation of Volume (Book V)](https://www.amazon.com/s?k=On+the+Calculation+of+Volume+%28Book+V%29+Solvej+Balle) {#book-on-the-calculation-of-volume-book-v}
 
 A woman and fellow time travelers live through the same date repeatedly.
 
-**Author:** Solvej Balle
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 232 of 262
-
+**Author:** Solvej Balle\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 232 of 262, 1 source)\
 **Translation:** from the Danish by Jennifer Russell and Sophia Hersi Smith
 
-[Search Amazon for On the Calculation of Volume (Book V) by Solvej Balle](https://www.amazon.com/s?k=On+the+Calculation+of+Volume+%28Book+V%29+Solvej+Balle)
-
-### Partita {#book-partita}
+### [Partita](https://www.amazon.com/s?k=Partita+Barbara+Kingsolver) {#book-partita}
 
 A former pianist in Tennessee revisits old passions and conflicting life choices.
 
-**Author:** Barbara Kingsolver
+**Author:** Barbara Kingsolver\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 235 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 235 of 262
-
-[Search Amazon for Partita by Barbara Kingsolver](https://www.amazon.com/s?k=Partita+Barbara+Kingsolver)
-
-### The Renovation {#book-the-renovation}
+### [The Renovation](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan) {#book-the-renovation}
 
 A Turkish emigrant in Italy discovers a strange connection to a prison in Istanbul.
 
-**Author:** Kenan Orhan
+**Author:** Kenan Orhan\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 238 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 238 of 262
-
-[Search Amazon for The Renovation by Kenan Orhan](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan)
-
-### The Shampoo Effect {#book-the-shampoo-effect}
+### [The Shampoo Effect](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson) {#book-the-shampoo-effect}
 
 An outsider unsettles a circle of friends in a Massachusetts coastal town.
 
-**Author:** Jenny Jackson
+**Author:** Jenny Jackson\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 240 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 240 of 262
-
-[Search Amazon for The Shampoo Effect by Jenny Jackson](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson)
-
-### Sublimation {#book-sublimation}
+### [Sublimation](https://www.amazon.com/s?k=Sublimation+Isabel+J.+Kim) {#book-sublimation}
 
 A Korean immigrant and her double reconnect across continents after a family death.
 
-**Author:** Isabel J. Kim
+**Author:** Isabel J. Kim\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 244 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 244 of 262
-
-[Search Amazon for Sublimation by Isabel J. Kim](https://www.amazon.com/s?k=Sublimation+Isabel+J.+Kim)
-
-### Sunrise {#book-sunrise}
+### [Sunrise](https://www.amazon.com/s?k=Sunrise+T%C3%A9a+Obreht) {#book-sunrise}
 
 Interlocking stories about a Western ghost town, survival and the making of history.
 
-**Author:** Téa Obreht
+**Author:** Téa Obreht\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 245 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 245 of 262
-
-[Search Amazon for Sunrise by Téa Obreht](https://www.amazon.com/s?k=Sunrise+T%C3%A9a+Obreht)
-
-### Taipei Story {#book-taipei-story}
+### [Taipei Story](https://www.amazon.com/s?k=Taipei+Story+R.F.+Kuang) {#book-taipei-story}
 
 A university student studies Mandarin in Taiwan and explores her family’s roots.
 
-**Author:** R.F. Kuang
+**Author:** R.F. Kuang\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 246 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 246 of 262
-
-[Search Amazon for Taipei Story by R.F. Kuang](https://www.amazon.com/s?k=Taipei+Story+R.F.+Kuang)
-
-### Take What You Can {#book-take-what-you-can}
+### [Take What You Can](https://www.amazon.com/s?k=Take+What+You+Can+Naima+Coster) {#book-take-what-you-can}
 
 Two longtime friends approaching motherhood revisit a formative summer abroad.
 
-**Author:** Naima Coster
+**Author:** Naima Coster\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 247 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [The Things We Never Say](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout) {#book-the-things-we-never-say}
 
-**Points:** 69.9, from 1 source; place 247 of 262
+The Things We Never Say is a 2026 novel by American author Elizabeth Strout. It marks a departure from the interconnected settings and recurring characters of her previous works, instead introducing a new protagonist in a standalone narrative. The novel was published on May 5, 2026, by Random House. ([Wikipedia](https://en.wikipedia.org/wiki/The_Things_We_Never_Say))
 
-[Search Amazon for Take What You Can by Naima Coster](https://www.amazon.com/s?k=Take+What+You+Can+Naima+Coster)
+**Author:** Elizabeth Strout\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 249 of 262, 1 source)
 
-### The Things We Never Say {#book-the-things-we-never-say}
-
-The Things We Never Say is a 2026 novel by American author Elizabeth Strout. It marks a departure from the interconnected settings and recurring characters of her previous works, instead introducing a new protagonist in a standalone narrative. The novel was published on May 5, 2026, by Random House. (From [Wikipedia: The Things We Never Say](https://en.wikipedia.org/wiki/The_Things_We_Never_Say), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Elizabeth Strout
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 249 of 262
-
-[Search Amazon for The Things We Never Say by Elizabeth Strout](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout)
-
-### This Is Not About Us {#book-this-is-not-about-us}
+### [This Is Not About Us](https://www.amazon.com/s?k=This+Is+Not+About+Us+Allegra+Goodman) {#book-this-is-not-about-us}
 
 Interconnected stories about three generations of a Jewish American family after a quarrel.
 
-**Author:** Allegra Goodman
+**Author:** Allegra Goodman\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 250 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 250 of 262
-
-[Search Amazon for This Is Not About Us by Allegra Goodman](https://www.amazon.com/s?k=This+Is+Not+About+Us+Allegra+Goodman)
-
-### The True Confessions of First Lady Freeman {#book-the-true-confessions-of-first-lady-freeman}
+### [The True Confessions of First Lady Freeman](https://www.amazon.com/s?k=The+True+Confessions+of+First+Lady+Freeman+Deesha+Philyaw) {#book-the-true-confessions-of-first-lady-freeman}
 
 A megachurch pastor’s wife navigates competition, hypocrisy and scandal.
 
-**Author:** Deesha Philyaw
+**Author:** Deesha Philyaw\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 252 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 252 of 262
-
-[Search Amazon for The True Confessions of First Lady Freeman by Deesha Philyaw](https://www.amazon.com/s?k=The+True+Confessions+of+First+Lady+Freeman+Deesha+Philyaw)
-
-### The Typing Lady {#book-the-typing-lady}
+### [The Typing Lady](https://www.amazon.com/s?k=The+Typing+Lady+Ruth+Ozeki) {#book-the-typing-lady}
 
 Short fiction about writing, identity, memory and human connection.
 
-**Author:** Ruth Ozeki
+**Author:** Ruth Ozeki\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 253 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 253 of 262
-
-[Search Amazon for The Typing Lady by Ruth Ozeki](https://www.amazon.com/s?k=The+Typing+Lady+Ruth+Ozeki)
-
-### Under Story {#book-under-story}
+### [Under Story](https://www.amazon.com/s?k=Under+Story+Chloe+Benjamin) {#book-under-story}
 
 A grieving scientist travels to Antarctica, where an anomaly raises questions about alternate realities.
 
-**Author:** Chloe Benjamin
+**Author:** Chloe Benjamin\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 255 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 255 of 262
-
-[Search Amazon for Under Story by Chloe Benjamin](https://www.amazon.com/s?k=Under+Story+Chloe+Benjamin)
-
-### Unprecedented Times {#book-unprecedented-times}
+### [Unprecedented Times](https://www.amazon.com/s?k=Unprecedented+Times+Malavika+Kannan) {#book-unprecedented-times}
 
 A queer first-year university student navigates activism, love and self-discovery during the pandemic.
 
-**Author:** Malavika Kannan
+**Author:** Malavika Kannan\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 257 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 257 of 262
-
-[Search Amazon for Unprecedented Times by Malavika Kannan](https://www.amazon.com/s?k=Unprecedented+Times+Malavika+Kannan)
-
-### Vigil {#book-vigil}
+### [Vigil](https://www.amazon.com/s?k=Vigil+George+Saunders) {#book-vigil}
 
 An oilman’s deathbed and the moral legacy of climate change.
 
-**Author:** George Saunders
+**Author:** George Saunders\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 258 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 258 of 262
-
-[Search Amazon for Vigil by George Saunders](https://www.amazon.com/s?k=Vigil+George+Saunders)
-
-### Waiting on a Friend {#book-waiting-on-a-friend}
+### [Waiting on a Friend](https://www.amazon.com/s?k=Waiting+on+a+Friend+Natalie+Adler) {#book-waiting-on-a-friend}
 
 Friendship, grief and the AIDS epidemic in New York City.
 
-**Author:** Natalie Adler
+**Author:** Natalie Adler\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 259 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 259 of 262
-
-[Search Amazon for Waiting on a Friend by Natalie Adler](https://www.amazon.com/s?k=Waiting+on+a+Friend+Natalie+Adler)
-
-### Whistler {#book-whistler}
+### [Whistler](https://www.amazon.com/s?k=Whistler+Ann+Patchett) {#book-whistler}
 
 A chance encounter renews a connection from childhood.
 
-**Author:** Ann Patchett
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 262 of 262
-
-[Search Amazon for Whistler by Ann Patchett](https://www.amazon.com/s?k=Whistler+Ann+Patchett)
+**Author:** Ann Patchett\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 262 of 262, 1 source)
 
 ## Lifestyle (5) {#kind-lifestyle}
 
-### 99 Ways to Die: And How to Avoid Them {#book-99-ways-to-die}
+### [99 Ways to Die: And How to Avoid Them](https://www.amazon.com/s?k=99+Ways+to+Die+Ashely+Alker) {#book-99-ways-to-die}
 
 Emergency medicine and prevention.
 
-**Author:** Ashely Alker
-
-**Chosen by:** Publishers Weekly, Lifestyle
-
-**Points:** 73.3, from 1 source; place 80 of 262
-
+**Author:** Ashely Alker\
+**Chosen by:** Publishers Weekly, Lifestyle\
+**Points:** 73.3 (rank 80 of 262, 1 source)\
 **Publisher:** St. Martin’s
 
-[Search Amazon for 99 Ways to Die by Ashely Alker](https://www.amazon.com/s?k=99+Ways+to+Die+Ashely+Alker)
-
-### Eat (Like) the Rich: A Cookbook {#book-eat-like-the-rich}
+### [Eat (Like) the Rich: A Cookbook](https://www.amazon.com/s?k=Eat+%28Like%29+the+Rich+Olivia+Tiedemann) {#book-eat-like-the-rich}
 
 Private chef recipes.
 
-**Author:** Olivia Tiedemann
-
-**Chosen by:** Publishers Weekly, Lifestyle
-
-**Points:** 73.3, from 1 source; place 109 of 262
-
+**Author:** Olivia Tiedemann\
+**Chosen by:** Publishers Weekly, Lifestyle\
+**Points:** 73.3 (rank 109 of 262, 1 source)\
 **Publisher:** Ten Speed
 
-[Search Amazon for Eat (Like) the Rich by Olivia Tiedemann](https://www.amazon.com/s?k=Eat+%28Like%29+the+Rich+Olivia+Tiedemann)
-
-### My Jamaican Table: Vibrant Recipes from a Sun-Drenched Island {#book-my-jamaican-table}
+### [My Jamaican Table: Vibrant Recipes from a Sun-Drenched Island](https://www.amazon.com/s?k=My+Jamaican+Table+Andre+Fowles) {#book-my-jamaican-table}
 
 Jamaican cooking.
 
-**Author:** Andre Fowles
-
-**Chosen by:** Publishers Weekly, Lifestyle
-
-**Points:** 73.3, from 1 source; place 147 of 262
-
+**Author:** Andre Fowles\
+**Chosen by:** Publishers Weekly, Lifestyle\
+**Points:** 73.3 (rank 147 of 262, 1 source)\
 **Publisher:** Artisan
 
-[Search Amazon for My Jamaican Table by Andre Fowles](https://www.amazon.com/s?k=My+Jamaican+Table+Andre+Fowles)
-
-### Padma’s All American: Tales, Travels, and Recipes from Taste the Nation and Beyond {#book-padma-s-all-american}
+### [Padma’s All American: Tales, Travels, and Recipes from Taste the Nation and Beyond](https://www.amazon.com/s?k=Padma%E2%80%99s+All+American+Padma+Lakshmi) {#book-padma-s-all-american}
 
 Regional American food.
 
-**Author:** Padma Lakshmi
-
-**Chosen by:** Publishers Weekly, Lifestyle
-
-**Points:** 73.3, from 1 source; place 156 of 262
-
-**Earlier English edition:** 2025-11-04
-
+**Author:** Padma Lakshmi\
+**Chosen by:** Publishers Weekly, Lifestyle\
+**Earlier English edition:** 2025-11-04\
+**Points:** 73.3 (rank 156 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for Padma’s All American by Padma Lakshmi](https://www.amazon.com/s?k=Padma%E2%80%99s+All+American+Padma+Lakshmi)
-
-### The Perfect Birth Myth: Pushing Back Against a Broken Industry {#book-the-perfect-birth-myth}
+### [The Perfect Birth Myth: Pushing Back Against a Broken Industry](https://www.amazon.com/s?k=The+Perfect+Birth+Myth+Avital+Norman+Nathman%2C+with+Deborah+Wage) {#book-the-perfect-birth-myth}
 
 Childbirth and maternity care.
 
-**Author:** Avital Norman Nathman, with Deborah Wage
-
-**Chosen by:** Publishers Weekly, Lifestyle
-
-**Points:** 73.3, from 1 source; place 161 of 262
-
+**Author:** Avital Norman Nathman, with Deborah Wage\
+**Chosen by:** Publishers Weekly, Lifestyle\
+**Points:** 73.3 (rank 161 of 262, 1 source)\
 **Publisher:** Bloomsbury Academic
-
-[Search Amazon for The Perfect Birth Myth by Avital Norman Nathman, with Deborah Wage](https://www.amazon.com/s?k=The+Perfect+Birth+Myth+Avital+Norman+Nathman%2C+with+Deborah+Wage)
 
 ## Middle Grade (15) {#kind-middle-grade}
 
-### The Case of the Pilfered Pearls {#book-the-case-of-the-pilfered-pearls}
+### [The Case of the Pilfered Pearls](https://www.amazon.com/s?k=The+Case+of+the+Pilfered+Pearls+Margi+Preus) {#book-the-case-of-the-pilfered-pearls}
 
 Animal detective investigates stolen jewelry.
 
-**Author:** Margi Preus
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 97 of 262
-
+**Author:** Margi Preus\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Contributors:** Illustrated by Junyi Wu\
+**Points:** 73.3 (rank 97 of 262, 1 source)\
 **Publisher:** Amulet
 
-**Contributors:** Illustrated by Junyi Wu
-
-[Search Amazon for The Case of the Pilfered Pearls by Margi Preus](https://www.amazon.com/s?k=The+Case+of+the+Pilfered+Pearls+Margi+Preus)
-
-### Chernobyl, Life, and Other Disasters {#book-chernobyl-life-and-other-disasters}
+### [Chernobyl, Life, and Other Disasters](https://www.amazon.com/s?k=Chernobyl%2C+Life%2C+and+Other+Disasters+Yevgenia+Nayberg) {#book-chernobyl-life-and-other-disasters}
 
 Graphic memoir of growing up near Chernobyl.
 
-**Author:** Yevgenia Nayberg
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 100 of 262
-
+**Author:** Yevgenia Nayberg\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 100 of 262, 1 source)\
 **Publisher:** Holiday House/Porter
 
-[Search Amazon for Chernobyl, Life, and Other Disasters by Yevgenia Nayberg](https://www.amazon.com/s?k=Chernobyl%2C+Life%2C+and+Other+Disasters+Yevgenia+Nayberg)
-
-### Hometown {#book-hometown}
+### [Hometown](https://www.amazon.com/s?k=Hometown+Shaun+Tan) {#book-hometown}
 
 Graphic fantasy about belonging and independence.
 
-**Author:** Shaun Tan
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 122 of 262
-
+**Author:** Shaun Tan\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 122 of 262, 1 source)\
 **Publisher:** Levine Querido
 
-[Search Amazon for Hometown by Shaun Tan](https://www.amazon.com/s?k=Hometown+Shaun+Tan)
-
-### La Bandera: Poems of Resistance and Pride {#book-la-bandera}
+### [La Bandera: Poems of Resistance and Pride](https://www.amazon.com/s?k=La+Bandera+Anika+Aldamuy+Denise) {#book-la-bandera}
 
 Puerto Rican history and self-determination.
 
-**Author:** Anika Aldamuy Denise
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 133 of 262
-
+**Author:** Anika Aldamuy Denise\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Contributors:** Illustrated by Ericka Lugo\
+**Points:** 73.3 (rank 133 of 262, 1 source)\
 **Publisher:** HarperCollins
 
-**Contributors:** Illustrated by Ericka Lugo
-
-[Search Amazon for La Bandera by Anika Aldamuy Denise](https://www.amazon.com/s?k=La+Bandera+Anika+Aldamuy+Denise)
-
-### Licorice {#book-licorice}
+### [Licorice](https://www.amazon.com/s?k=Licorice+Kara+LaReau) {#book-licorice}
 
 Adopted cat struggles to find belonging.
 
-**Author:** Kara LaReau
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 136 of 262
-
+**Author:** Kara LaReau\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Contributors:** Illustrated by Kelly Murphy\
+**Points:** 73.3 (rank 136 of 262, 1 source)\
 **Publisher:** Scholastic Press
 
-**Contributors:** Illustrated by Kelly Murphy
-
-[Search Amazon for Licorice by Kara LaReau](https://www.amazon.com/s?k=Licorice+Kara+LaReau)
-
-### Listen to the Girls {#book-listen-to-the-girls}
+### [Listen to the Girls](https://www.amazon.com/s?k=Listen+to+the+Girls+Chrystal+D.+Giles) {#book-listen-to-the-girls}
 
 School harassment and speaking up for survivors.
 
-**Author:** Chrystal D. Giles
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 137 of 262
-
+**Author:** Chrystal D. Giles\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 137 of 262, 1 source)\
 **Publisher:** Random House
 
-[Search Amazon for Listen to the Girls by Chrystal D. Giles](https://www.amazon.com/s?k=Listen+to+the+Girls+Chrystal+D.+Giles)
-
-### Lost in Peach Blossom Paradise {#book-lost-in-peach-blossom-paradise}
+### [Lost in Peach Blossom Paradise](https://www.amazon.com/s?k=Lost+in+Peach+Blossom+Paradise+Xiong+Liang) {#book-lost-in-peach-blossom-paradise}
 
 Illustrated fantasy rooted in Chinese mythology.
 
-**Author:** Xiong Liang
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 139 of 262
-
-**Publisher:** Elsewhere
-
+**Author:** Xiong Liang\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 139 of 262, 1 source)\
+**Publisher:** Elsewhere\
 **Translation:** from the Chinese by Chloe Garcia Roberts
 
-[Search Amazon for Lost in Peach Blossom Paradise by Xiong Liang](https://www.amazon.com/s?k=Lost+in+Peach+Blossom+Paradise+Xiong+Liang)
+### [The Moon Without Stars](https://www.amazon.com/s?k=The+Moon+Without+Stars+Chanel+Miller) {#book-the-moon-without-stars}
 
-### The Moon Without Stars {#book-the-moon-without-stars}
+The Moon Without Stars is a 2026 novel by Chanel Miller. It is aimed at middle school readers. ([Wikipedia](https://en.wikipedia.org/wiki/The_Moon_Without_Stars))
 
-The Moon Without Stars is a 2026 novel by Chanel Miller. It is aimed at middle school readers. (From [Wikipedia: The Moon Without Stars](https://en.wikipedia.org/wiki/The_Moon_Without_Stars), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Chanel Miller
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 145 of 262
-
+**Author:** Chanel Miller\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 145 of 262, 1 source)\
 **Publisher:** Philomel
 
-[Search Amazon for The Moon Without Stars by Chanel Miller](https://www.amazon.com/s?k=The+Moon+Without+Stars+Chanel+Miller)
-
-### The Queen’s Granddaughter {#book-the-queen-s-granddaughter}
+### [The Queen’s Granddaughter](https://www.amazon.com/s?k=The+Queen%E2%80%99s+Granddaughter+Diane+Zahler) {#book-the-queen-s-granddaughter}
 
 Medieval princess confronts questions of leadership.
 
-**Author:** Diane Zahler
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 168 of 262
-
+**Author:** Diane Zahler\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 168 of 262, 1 source)\
 **Publisher:** Roaring Brook
 
-[Search Amazon for The Queen’s Granddaughter by Diane Zahler](https://www.amazon.com/s?k=The+Queen%E2%80%99s+Granddaughter+Diane+Zahler)
-
-### Raise the Bar {#book-raise-the-bar}
+### [Raise the Bar](https://www.amazon.com/s?k=Raise+the+Bar+Fernanda+Frick+H.) {#book-raise-the-bar}
 
 Graphic novel about a young competitive weight lifter.
 
-**Author:** Fernanda Frick H.
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 169 of 262
-
+**Author:** Fernanda Frick H.\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 169 of 262, 1 source)\
 **Publisher:** Dial
 
-[Search Amazon for Raise the Bar by Fernanda Frick H.](https://www.amazon.com/s?k=Raise+the+Bar+Fernanda+Frick+H.)
-
-### The Second Life of Snap {#book-the-second-life-of-snap}
+### [The Second Life of Snap](https://www.amazon.com/s?k=The+Second+Life+of+Snap+Erin+Entrada+Kelly) {#book-the-second-life-of-snap}
 
 Dystopian adventure involving young people and a robot.
 
-**Author:** Erin Entrada Kelly
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 175 of 262
-
+**Author:** Erin Entrada Kelly\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 175 of 262, 1 source)\
 **Publisher:** Greenwillow
 
-[Search Amazon for The Second Life of Snap by Erin Entrada Kelly](https://www.amazon.com/s?k=The+Second+Life+of+Snap+Erin+Entrada+Kelly)
-
-### Sisters Alone {#book-sisters-alone}
+### [Sisters Alone](https://www.amazon.com/s?k=Sisters+Alone+Shifa+Saltagi+Safadi) {#book-sisters-alone}
 
 Verse novel about siblings surviving a snowstorm.
 
-**Author:** Shifa Saltagi Safadi
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 176 of 262
-
+**Author:** Shifa Saltagi Safadi\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 176 of 262, 1 source)\
 **Publisher:** Putnam
 
-[Search Amazon for Sisters Alone by Shifa Saltagi Safadi](https://www.amazon.com/s?k=Sisters+Alone+Shifa+Saltagi+Safadi)
-
-### This Is a Door {#book-this-is-a-door}
+### [This Is a Door](https://www.amazon.com/s?k=This+Is+a+Door+Daniel+Nayeri) {#book-this-is-a-door}
 
 Fantasy quest of a young orphan.
 
-**Author:** Daniel Nayeri
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 185 of 262
-
+**Author:** Daniel Nayeri\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 185 of 262, 1 source)\
 **Publisher:** Stonefruit
 
-[Search Amazon for This Is a Door by Daniel Nayeri](https://www.amazon.com/s?k=This+Is+a+Door+Daniel+Nayeri)
-
-### Where the Wild Horses Are {#book-where-the-wild-horses-are}
+### [Where the Wild Horses Are](https://www.amazon.com/s?k=Where+the+Wild+Horses+Are+Amy+Alznauer) {#book-where-the-wild-horses-are}
 
 Girl and horse develop trust.
 
-**Author:** Amy Alznauer
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 195 of 262
-
+**Author:** Amy Alznauer\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Points:** 73.3 (rank 195 of 262, 1 source)\
 **Publisher:** Holiday House/Porter
 
-[Search Amazon for Where the Wild Horses Are by Amy Alznauer](https://www.amazon.com/s?k=Where+the+Wild+Horses+Are+Amy+Alznauer)
-
-### You Are Now Old Enough to Hear This {#book-you-are-now-old-enough-to-hear-this}
+### [You Are Now Old Enough to Hear This](https://www.amazon.com/s?k=You+Are+Now+Old+Enough+to+Hear+This+Aaron+Starmer) {#book-you-are-now-old-enough-to-hear-this}
 
 An eerie family mystery.
 
-**Author:** Aaron Starmer
-
-**Chosen by:** Publishers Weekly, Middle Grade
-
-**Points:** 73.3, from 1 source; place 203 of 262
-
+**Author:** Aaron Starmer\
+**Chosen by:** Publishers Weekly, Middle Grade\
+**Contributors:** Illustrated by Jaime Zollars\
+**Points:** 73.3 (rank 203 of 262, 1 source)\
 **Publisher:** Penguin Workshop
-
-**Contributors:** Illustrated by Jaime Zollars
-
-[Search Amazon for You Are Now Old Enough to Hear This by Aaron Starmer](https://www.amazon.com/s?k=You+Are+Now+Old+Enough+to+Hear+This+Aaron+Starmer)
 
 ## Mystery (12) {#kind-mystery}
 
-### Fruit Fly {#book-fruit-fly}
+### [Fruit Fly](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver) {#book-fruit-fly}
 
 Psychological suspense.
 
-**Author:** Josh Silver
-
-**Chosen by:** Publishers Weekly, Mystery; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 27 of 262
-
+**Author:** Josh Silver\
+**Chosen by:** Publishers Weekly, Mystery; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 27 of 262, 2 sources)\
 **Publisher:** Crooked Lane
 
-[Search Amazon for Fruit Fly by Josh Silver](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver)
-
-### The Amateur {#book-the-amateur}
+### [The Amateur](https://www.amazon.com/s?k=The+Amateur+Chris+Bohjalian) {#book-the-amateur}
 
 Golf and a fatal accident in 1970s New York.
 
-**Author:** Chris Bohjalian
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 84 of 262
-
+**Author:** Chris Bohjalian\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 84 of 262, 1 source)\
 **Publisher:** Doubleday
 
-[Search Amazon for The Amateur by Chris Bohjalian](https://www.amazon.com/s?k=The+Amateur+Chris+Bohjalian)
-
-### Backwater {#book-backwater}
+### [Backwater](https://www.amazon.com/s?k=Backwater+James+Sallis) {#book-backwater}
 
 A missing police chief.
 
-**Author:** James Sallis
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 89 of 262
-
+**Author:** James Sallis\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 89 of 262, 1 source)\
 **Publisher:** Soho Crime
 
-[Search Amazon for Backwater by James Sallis](https://www.amazon.com/s?k=Backwater+James+Sallis)
-
-### Die Famous {#book-die-famous}
+### [Die Famous](https://www.amazon.com/s?k=Die+Famous+Michael+Koryta) {#book-die-famous}
 
 Historical thriller.
 
-**Author:** Michael Koryta
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 107 of 262
-
+**Author:** Michael Koryta\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 107 of 262, 1 source)\
 **Publisher:** Little, Brown
 
-[Search Amazon for Die Famous by Michael Koryta](https://www.amazon.com/s?k=Die+Famous+Michael+Koryta)
-
-### The Fervent Whites {#book-the-fervent-whites}
+### [The Fervent Whites](https://www.amazon.com/s?k=The+Fervent+Whites+De%E2%80%99Shawn+Charles+Winslow) {#book-the-fervent-whites}
 
 Accusations in the Hudson Valley.
 
-**Author:** De’Shawn Charles Winslow
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 113 of 262
-
+**Author:** De’Shawn Charles Winslow\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 113 of 262, 1 source)\
 **Publisher:** One World
 
-[Search Amazon for The Fervent Whites by De’Shawn Charles Winslow](https://www.amazon.com/s?k=The+Fervent+Whites+De%E2%80%99Shawn+Charles+Winslow)
-
-### Furious Violet {#book-furious-violet}
+### [Furious Violet](https://www.amazon.com/s?k=Furious+Violet+Sarai+Walker) {#book-furious-violet}
 
 A true crime writer investigates.
 
-**Author:** Sarai Walker
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 118 of 262
-
+**Author:** Sarai Walker\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 118 of 262, 1 source)\
 **Publisher:** Harper
 
-[Search Amazon for Furious Violet by Sarai Walker](https://www.amazon.com/s?k=Furious+Violet+Sarai+Walker)
-
-### The Midnight Taxi {#book-the-midnight-taxi}
+### [The Midnight Taxi](https://www.amazon.com/s?k=The+Midnight+Taxi+Yosha+Gunasekera) {#book-the-midnight-taxi}
 
 Cozy mystery.
 
-**Author:** Yosha Gunasekera
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 144 of 262
-
+**Author:** Yosha Gunasekera\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 144 of 262, 1 source)\
 **Publisher:** Berkley
 
-[Search Amazon for The Midnight Taxi by Yosha Gunasekera](https://www.amazon.com/s?k=The+Midnight+Taxi+Yosha+Gunasekera)
-
-### My Name Was Gerry Sass {#book-my-name-was-gerry-sass}
+### [My Name Was Gerry Sass](https://www.amazon.com/s?k=My+Name+Was+Gerry+Sass+Tiffany+Hanssen) {#book-my-name-was-gerry-sass}
 
 A radio host and a mystery.
 
-**Author:** Tiffany Hanssen
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 148 of 262
-
+**Author:** Tiffany Hanssen\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 148 of 262, 1 source)\
 **Publisher:** Atlantic Crime
 
-[Search Amazon for My Name Was Gerry Sass by Tiffany Hanssen](https://www.amazon.com/s?k=My+Name+Was+Gerry+Sass+Tiffany+Hanssen)
-
-### Paper Cut {#book-paper-cut}
+### [Paper Cut](https://www.amazon.com/s?k=Paper+Cut+Rachel+Taff) {#book-paper-cut}
 
 Cults and anger.
 
-**Author:** Rachel Taff
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 158 of 262
-
+**Author:** Rachel Taff\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 158 of 262, 1 source)\
 **Publisher:** Morrow
 
-[Search Amazon for Paper Cut by Rachel Taff](https://www.amazon.com/s?k=Paper+Cut+Rachel+Taff)
-
-### A Past Without Pictures {#book-a-past-without-pictures}
+### [A Past Without Pictures](https://www.amazon.com/s?k=A+Past+Without+Pictures+Jonathan+Ames) {#book-a-past-without-pictures}
 
 Los Angeles police detective.
 
-**Author:** Jonathan Ames
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 160 of 262
-
+**Author:** Jonathan Ames\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 160 of 262, 1 source)\
 **Publisher:** Mysterious Press
 
-[Search Amazon for A Past Without Pictures by Jonathan Ames](https://www.amazon.com/s?k=A+Past+Without+Pictures+Jonathan+Ames)
-
-### A Violent Masterpiece {#book-a-violent-masterpiece}
+### [A Violent Masterpiece](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper) {#book-a-violent-masterpiece}
 
 Los Angeles noir.
 
-**Author:** Jordan Harper
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 191 of 262
-
+**Author:** Jordan Harper\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 191 of 262, 1 source)\
 **Publisher:** Mulholland
 
-[Search Amazon for A Violent Masterpiece by Jordan Harper](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper)
-
-### The Windowman {#book-the-windowman}
+### [The Windowman](https://www.amazon.com/s?k=The+Windowman+Christopher+Goffard) {#book-the-windowman}
 
 A disappearance and social satire.
 
-**Author:** Christopher Goffard
-
-**Chosen by:** Publishers Weekly, Mystery
-
-**Points:** 73.3, from 1 source; place 198 of 262
-
+**Author:** Christopher Goffard\
+**Chosen by:** Publishers Weekly, Mystery\
+**Points:** 73.3 (rank 198 of 262, 1 source)\
 **Publisher:** Crooked Lane
-
-[Search Amazon for The Windowman by Christopher Goffard](https://www.amazon.com/s?k=The+Windowman+Christopher+Goffard)
 
 ## Nonfiction (74) {#kind-nonfiction}
 
-### London Falling {#book-london-falling}
+### [London Falling](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe) {#book-london-falling}
 
 True crime and a death in the Thames.
 
-**Author:** Patrick Radden Keefe
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 2; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
-
-**Points:** 248.7, from 3 sources; place 5 of 262
-
+**Author:** Patrick Radden Keefe\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 2; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 248.7 (rank 5 of 262, 3 sources)\
 **Publisher:** Doubleday
 
-**Listed formats:** E-book; audiobook download; large print
+### [Days of Love and Rage: A Story of Ordinary People Forging a Revolution](https://www.amazon.com/s?k=Days+of+Love+and+Rage+Anand+Gopal) {#book-days-of-love-and-rage}
 
-[Format evidence for London Falling by Patrick Radden Keefe](https://www.penguinrandomhouse.com/books/704979/london-falling-by-patrick-radden-keefe/) (checked 16 December 2026)
+Days of Love and Rage: A Story of Ordinary People Forging a Revolution is a 2026 non-fiction book by the journalist Anand Gopal. It is his second book, following No Good Men Among the Living (2014), which was a finalist for the Pulitzer Prize and the National Book Award. The book covers six decades of Syrian history, from the rise of the Ba'ath Party to the fall of Bashar al-Assad in December 2024, with the Syrian revolution of 2011 in the city of Manbij as its central narrative. ([Wikipedia](https://en.wikipedia.org/wiki/Days_of_Love_and_Rage))
 
-[Search Amazon for London Falling by Patrick Radden Keefe](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe)
-
-### Days of Love and Rage: A Story of Ordinary People Forging a Revolution {#book-days-of-love-and-rage}
-
-Days of Love and Rage: A Story of Ordinary People Forging a Revolution is a 2026 non-fiction book by the journalist Anand Gopal. It is his second book, following No Good Men Among the Living (2014), which was a finalist for the Pulitzer Prize and the National Book Award. The book covers six decades of Syrian history, from the rise of the Ba'ath Party to the fall of Bashar al-Assad in December 2024, with the Syrian revolution of 2011 in the city of Manbij as its central narrative. (From [Wikipedia: Days of Love and Rage](https://en.wikipedia.org/wiki/Days_of_Love_and_Rage), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Anand Gopal
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 4; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads
-
-**Points:** 246.7, from 3 sources; place 6 of 262
-
+**Author:** Anand Gopal\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 4; The Atlantic, The Atlantic 10; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 246.7 (rank 6 of 262, 3 sources)\
 **Publisher:** Simon & Schuster
 
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for Days of Love and Rage by Anand Gopal](https://www.simonandschuster.net/books/Days-of-Love-and-Rage/Anand-Gopal/9781668062197) (checked 16 December 2026)
-
-[Search Amazon for Days of Love and Rage by Anand Gopal](https://www.amazon.com/s?k=Days+of+Love+and+Rage+Anand+Gopal)
-
-### On Morrison {#book-on-morrison}
+### [On Morrison](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell) {#book-on-morrison}
 
 Literary criticism of Toni Morrison.
 
-**Author:** Namwali Serpell
-
-**Chosen by:** Publishers Weekly, Nonfiction; TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 3; The New Yorker, The Essential Reads
-
-**Points:** 246.0, from 3 sources; place 7 of 262
-
+**Author:** Namwali Serpell\
+**Chosen by:** Publishers Weekly, Nonfiction; TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 3; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 246.0 (rank 7 of 262, 3 sources)\
 **Publisher:** Hogarth
 
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for On Morrison by Namwali Serpell](https://www.penguinrandomhouse.com/books/752344/on-morrison-by-namwali-serpell/) (checked 16 December 2026)
-
-[Search Amazon for On Morrison by Namwali Serpell](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell)
-
-### The Castle: Adventures in a World of Unraveling Men {#book-the-castle}
+### [The Castle: Adventures in a World of Unraveling Men](https://www.amazon.com/s?k=The+Castle+Jon+Ronson) {#book-the-castle}
 
 A personal investigation of online radicalization and the modern crisis of masculinity.
 
-**Author:** Jon Ronson
-
-**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026
-
-**Points:** 243.4, from 3 sources; place 9 of 262
-
+**Author:** Jon Ronson\
+**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026\
+**Formats:** E-book; audiobook download\
+**Points:** 243.4 (rank 9 of 262, 3 sources)\
 **Publisher:** Riverhead
 
-**Listed formats:** E-book; audiobook download
+### [Famesick](https://www.amazon.com/s?k=Famesick+Lena+Dunham) {#book-famesick}
 
-[Format evidence for The Castle by Jon Ronson](https://www.penguin.co.uk/books/455289/the-castle-by-ronson-jon/9781405982085) (checked 16 December 2026)
+Famesick: A Memoir is a 2026 memoir written by American writer, director, and actress Lena Dunham. Her second memoir after 2014's Not That Kind of Girl, the book covers Dunham's life in the public eye after rising to fame from her semi-autobiographical television series Girls and her coinciding health issues, particularly with endometriosis, Ehlers–Danlos syndrome, and her addictions to opioids and benzodiazepines. The book also covers Dunham's relationships with other high-profile figures, including her ex-boyfriend Jack Antonoff, her former creative collaborator Jenni Konner, and her Girls co-star Adam Driver. ([Wikipedia](https://en.wikipedia.org/wiki/Famesick))
 
-[Search Amazon for The Castle by Jon Ronson](https://www.amazon.com/s?k=The+Castle+Jon+Ronson)
-
-### Famesick {#book-famesick}
-
-Famesick: A Memoir is a 2026 memoir written by American writer, director, and actress Lena Dunham. Her second memoir after 2014's Not That Kind of Girl, the book covers Dunham's life in the public eye after rising to fame from her semi-autobiographical television series Girls and her coinciding health issues, particularly with endometriosis, Ehlers–Danlos syndrome, and her addictions to opioids and benzodiazepines. The book also covers Dunham's relationships with other high-profile figures, including her ex-boyfriend Jack Antonoff, her former creative collaborator Jenni Konner, and her Girls co-star Adam Driver. (From [Wikipedia: Famesick](https://en.wikipedia.org/wiki/Famesick), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Lena Dunham
-
-**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads
-
-**Points:** 219.9, from 3 sources; place 11 of 262
-
+**Author:** Lena Dunham\
+**Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026; The New Yorker, The Essential Reads\
+**Points:** 219.9 (rank 11 of 262, 3 sources)\
 **Publisher:** Random House
 
-[Search Amazon for Famesick by Lena Dunham](https://www.amazon.com/s?k=Famesick+Lena+Dunham)
-
-### Catch the Devil {#book-catch-the-devil}
+### [Catch the Devil](https://www.amazon.com/s?k=Catch+the+Devil+Pamela+Colloff) {#book-catch-the-devil}
 
 Jailhouse informants and wrongful convictions.
 
-**Author:** Pamela Colloff
-
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 6; The New Yorker, The Essential Reads
-
-**Points:** 169.7, from 2 sources; place 14 of 262
-
+**Author:** Pamela Colloff\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 6; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download; large print\
+**Points:** 169.7 (rank 14 of 262, 2 sources)\
 **Publisher:** Knopf
 
-**Listed formats:** E-book; audiobook download; large print
-
-[Format evidence for Catch the Devil by Pamela Colloff](https://www.penguinrandomhouse.com/books/665293/catch-the-devil-by-pamela-colloff/) (checked 16 December 2026)
-
-[Search Amazon for Catch the Devil by Pamela Colloff](https://www.amazon.com/s?k=Catch+the+Devil+Pamela+Colloff)
-
-### The Rise and Fall of the Artificial State {#book-the-rise-and-fall-of-the-artificial-state}
+### [The Rise and Fall of the Artificial State](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore) {#book-the-rise-and-fall-of-the-artificial-state}
 
 Artificial intelligence and government.
 
-**Author:** Jill Lepore
-
-**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books
-
-**Points:** 168.4, from 2 sources; place 16 of 262
-
+**Author:** Jill Lepore\
+**Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books\
+**Points:** 168.4 (rank 16 of 262, 2 sources)\
 **Publisher:** Liveright
 
-[Search Amazon for The Rise and Fall of the Artificial State by Jill Lepore](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore)
-
-### The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers {#book-the-yahoo-boys}
+### [The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers](https://www.amazon.com/s?k=The+Yahoo+Boys+Carlos+Barrag%C3%A1n) {#book-the-yahoo-boys}
 
 Online romance scams in Nigeria.
 
-**Author:** Carlos Barragán
-
-**Chosen by:** Publishers Weekly, Nonfiction; TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 10
-
-**Points:** 164.0, from 2 sources; place 17 of 262
-
+**Author:** Carlos Barragán\
+**Chosen by:** Publishers Weekly, Nonfiction; TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 10\
+**Points:** 164.0 (rank 17 of 262, 2 sources)\
 **Publisher:** Farrar, Straus and Giroux
 
-[Search Amazon for The Yahoo Boys by Carlos Barragán](https://www.amazon.com/s?k=The+Yahoo+Boys+Carlos+Barrag%C3%A1n)
-
-### The Frenchmen: Or, My Life in Theory {#book-the-frenchmen}
+### [The Frenchmen: Or, My Life in Theory](https://www.amazon.com/s?k=The+Frenchmen+Emily+Eakin) {#book-the-frenchmen}
 
 The rise of French philosophy in US academic and intellectual life, seen through the author’s experience.
 
-**Author:** Emily Eakin
-
-**Chosen by:** Publishers Weekly, Nonfiction; The New Yorker, The Essential Reads
-
-**Points:** 148.3, from 2 sources; place 19 of 262
-
+**Author:** Emily Eakin\
+**Chosen by:** Publishers Weekly, Nonfiction; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 148.3 (rank 19 of 262, 2 sources)\
 **Publisher:** Penguin Press
 
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for The Frenchmen by Emily Eakin](https://www.penguinrandomhouse.com/books/317335/the-frenchmen-by-emily-eakin/) (checked 16 December 2026)
-
-[Search Amazon for The Frenchmen by Emily Eakin](https://www.amazon.com/s?k=The+Frenchmen+Emily+Eakin)
-
-### In Trees: An Exploration {#book-in-trees}
+### [In Trees: An Exploration](https://www.amazon.com/s?k=In+Trees+Robert+Moor) {#book-in-trees}
 
 A personal exploration of trees, their ecology and their role in human lives.
 
-**Author:** Robert Moor
-
-**Chosen by:** Publishers Weekly, Nonfiction; The New Yorker, The Essential Reads
-
-**Points:** 148.3, from 2 sources; place 20 of 262
-
+**Author:** Robert Moor\
+**Chosen by:** Publishers Weekly, Nonfiction; The New Yorker, The Essential Reads\
+**Formats:** E-book; audiobook download\
+**Points:** 148.3 (rank 20 of 262, 2 sources)\
 **Publisher:** Simon & Schuster
 
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for In Trees by Robert Moor](https://www.simonandschuster.com/books/In-Trees/Robert-Moor/9781476739250/) (checked 16 December 2026)
-
-[Search Amazon for In Trees by Robert Moor](https://www.amazon.com/s?k=In+Trees+Robert+Moor)
-
-### The Rush: California Gold, the Civil War, and the Making of the Modern World {#book-the-rush}
+### [The Rush: California Gold, the Civil War, and the Making of the Modern World](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick) {#book-the-rush}
 
 California gold rush and the Civil War.
 
-**Author:** Nathaniel Philbrick
-
-**Chosen by:** Publishers Weekly, Nonfiction; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 33 of 262
-
+**Author:** Nathaniel Philbrick\
+**Chosen by:** Publishers Weekly, Nonfiction; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 33 of 262, 2 sources)\
 **Publisher:** Viking
 
-[Search Amazon for The Rush by Nathaniel Philbrick](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick)
-
-### The Vanishing Family {#book-the-vanishing-family}
+### [The Vanishing Family](https://www.amazon.com/s?k=The+Vanishing+Family+Robert+Kolker) {#book-the-vanishing-family}
 
 Inherited disease and family history.
 
-**Author:** Robert Kolker
+**Author:** Robert Kolker\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 1\
+**Points:** 99.7 (rank 36 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 1
-
-**Points:** 99.7, from 1 source; place 36 of 262
-
-[Search Amazon for The Vanishing Family by Robert Kolker](https://www.amazon.com/s?k=The+Vanishing+Family+Robert+Kolker)
-
-### The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence {#book-the-agi-chronicles}
+### [The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence](https://www.amazon.com/s?k=The+AGI+Chronicles+Kevin+Roose) {#book-the-agi-chronicles}
 
 Competition among AI companies.
 
-**Author:** Kevin Roose
-
-**Chosen by:** Publishers Weekly, Top 10
-
-**Points:** 98.5, from 1 source; place 38 of 262
-
+**Author:** Kevin Roose\
+**Chosen by:** Publishers Weekly, Top 10\
+**Points:** 98.5 (rank 38 of 262, 1 source)\
 **Publisher:** Farrar, Straus and Giroux
 
-[Search Amazon for The AGI Chronicles by Kevin Roose](https://www.amazon.com/s?k=The+AGI+Chronicles+Kevin+Roose)
-
-### The Danger to Be Sane: Creativity and the Eccentric Mind {#book-the-danger-to-be-sane}
+### [The Danger to Be Sane: Creativity and the Eccentric Mind](https://www.amazon.com/s?k=The+Danger+to+Be+Sane+Rosa+Montero) {#book-the-danger-to-be-sane}
 
 Creativity and mental health.
 
-**Author:** Rosa Montero
-
-**Chosen by:** Publishers Weekly, Top 10
-
-**Points:** 98.5, from 1 source; place 39 of 262
-
-**Publisher:** Europa
-
+**Author:** Rosa Montero\
+**Chosen by:** Publishers Weekly, Top 10\
+**Points:** 98.5 (rank 39 of 262, 1 source)\
+**Publisher:** Europa\
 **Translation:** from the Spanish by Lindsey Ford
 
-[Search Amazon for The Danger to Be Sane by Rosa Montero](https://www.amazon.com/s?k=The+Danger+to+Be+Sane+Rosa+Montero)
-
-### This Vast Enterprise: A New History of Lewis & Clark {#book-this-vast-enterprise}
+### [This Vast Enterprise: A New History of Lewis & Clark](https://www.amazon.com/s?k=This+Vast+Enterprise+Craig+Fehrman) {#book-this-vast-enterprise}
 
 Lewis and Clark expedition.
 
-**Author:** Craig Fehrman
-
-**Chosen by:** Publishers Weekly, Top 10
-
-**Points:** 98.5, from 1 source; place 40 of 262
-
+**Author:** Craig Fehrman\
+**Chosen by:** Publishers Weekly, Top 10\
+**Points:** 98.5 (rank 40 of 262, 1 source)\
 **Publisher:** Avid Reader
 
-[Search Amazon for This Vast Enterprise by Craig Fehrman](https://www.amazon.com/s?k=This+Vast+Enterprise+Craig+Fehrman)
-
-### Keeper of My Kin {#book-keeper-of-my-kin}
+### [Keeper of My Kin](https://www.amazon.com/s?k=Keeper+of+My+Kin+Ada+Ferrer) {#book-keeper-of-my-kin}
 
 Cuban migration and family separation.
 
-**Author:** Ada Ferrer
+**Author:** Ada Ferrer\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 5\
+**Points:** 95.7 (rank 42 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 5
-
-**Points:** 95.7, from 1 source; place 42 of 262
-
-[Search Amazon for Keeper of My Kin by Ada Ferrer](https://www.amazon.com/s?k=Keeper+of+My+Kin+Ada+Ferrer)
-
-### Mother Tongue {#book-mother-tongue}
+### [Mother Tongue](https://www.amazon.com/s?k=Mother+Tongue+Sara+Novi%C4%87) {#book-mother-tongue}
 
 Deafness and language.
 
-**Author:** Sara Nović
+**Author:** Sara Nović\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 7\
+**Points:** 93.7 (rank 44 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 7
-
-**Points:** 93.7, from 1 source; place 44 of 262
-
-[Search Amazon for Mother Tongue by Sara Nović](https://www.amazon.com/s?k=Mother+Tongue+Sara+Novi%C4%87)
-
-### American Scoundrel {#book-american-scoundrel}
+### [American Scoundrel](https://www.amazon.com/s?k=American+Scoundrel+Kai+Bird+with+Susan+Goldmark) {#book-american-scoundrel}
 
 Roy Cohn biography.
 
-**Author:** Kai Bird with Susan Goldmark
+**Author:** Kai Bird with Susan Goldmark\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 8\
+**Points:** 92.7 (rank 46 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 8
-
-**Points:** 92.7, from 1 source; place 46 of 262
-
-[Search Amazon for American Scoundrel by Kai Bird with Susan Goldmark](https://www.amazon.com/s?k=American+Scoundrel+Kai+Bird+with+Susan+Goldmark)
-
-### The Savage Mind {#book-the-savage-mind}
+### [The Savage Mind](https://www.amazon.com/s?k=The+Savage+Mind+David+Treuer) {#book-the-savage-mind}
 
 A father writes to his children.
 
-**Author:** David Treuer
+**Author:** David Treuer\
+**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 9\
+**Points:** 91.7 (rank 47 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Nonfiction, number 9
-
-**Points:** 91.7, from 1 source; place 47 of 262
-
-[Search Amazon for The Savage Mind by David Treuer](https://www.amazon.com/s?k=The+Savage+Mind+David+Treuer)
-
-### Alone with a Book: On Reading, Writing and Looking {#book-alone-with-a-book}
+### [Alone with a Book: On Reading, Writing and Looking](https://www.amazon.com/s?k=Alone+with+a+Book+Tessa+Hadley) {#book-alone-with-a-book}
 
 Essays on literature, art and reading.
 
-**Author:** Tessa Hadley
-
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 49 of 262
-
+**Author:** Tessa Hadley\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 49 of 262, 1 source)\
 **Publisher:** Jonathan Cape
 
-[Search Amazon for Alone with a Book by Tessa Hadley](https://www.amazon.com/s?k=Alone+with+a+Book+Tessa+Hadley)
-
-### A Bigger Life {#book-a-bigger-life}
+### [A Bigger Life](https://www.amazon.com/s?k=A+Bigger+Life+Louise+O%E2%80%99Neill) {#book-a-bigger-life}
 
 Memoir of starting over after a breakup.
 
-**Author:** Louise O’Neill
+**Author:** Louise O’Neill\
+**Chosen by:** The Independent, 18 Best Books of 2026\
+**Points:** 75.0 (rank 52 of 262, 1 source)
 
-**Chosen by:** The Independent, 18 Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 52 of 262
-
-[Search Amazon for A Bigger Life by Louise O’Neill](https://www.amazon.com/s?k=A+Bigger+Life+Louise+O%E2%80%99Neill)
-
-### Freedom Round the Globe {#book-freedom-round-the-globe}
+### [Freedom Round the Globe](https://www.amazon.com/s?k=Freedom+Round+the+Globe+Sarah+M.+S.+Pearsall) {#book-freedom-round-the-globe}
 
 Eighteenth-century revolutionary movements worldwide.
 
-**Author:** Sarah M. S. Pearsall
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 57 of 262
-
+**Author:** Sarah M. S. Pearsall\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 57 of 262, 1 source)\
 **Publisher:** Doubleday
 
-[Search Amazon for Freedom Round the Globe by Sarah M. S. Pearsall](https://www.amazon.com/s?k=Freedom+Round+the+Globe+Sarah+M.+S.+Pearsall)
-
-### Frenchman Flat: The Rise and Fall of Atomic Bombs {#book-frenchman-flat}
+### [Frenchman Flat: The Rise and Fall of Atomic Bombs](https://www.amazon.com/s?k=Frenchman+Flat+Jon+Else) {#book-frenchman-flat}
 
 History and human consequences of nuclear testing.
 
-**Author:** Jon Else
+**Author:** Jon Else\
+**Chosen by:** The Atlantic, The Atlantic 10\
+**Points:** 75.0 (rank 58 of 262, 1 source)
 
-**Chosen by:** The Atlantic, The Atlantic 10
-
-**Points:** 75.0, from 1 source; place 58 of 262
-
-[Search Amazon for Frenchman Flat by Jon Else](https://www.amazon.com/s?k=Frenchman+Flat+Jon+Else)
-
-### The Intangibles {#book-the-intangibles}
+### [The Intangibles](https://www.amazon.com/s?k=The+Intangibles+Nick+Paumgarten) {#book-the-intangibles}
 
 Memoir of family and ice hockey.
 
-**Author:** Nick Paumgarten
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 63 of 262
-
+**Author:** Nick Paumgarten\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 63 of 262, 1 source)\
 **Publisher:** Penguin
 
-[Search Amazon for The Intangibles by Nick Paumgarten](https://www.amazon.com/s?k=The+Intangibles+Nick+Paumgarten)
-
-### Still in a Dream: Shoegaze, Slackers and the Reinvention of Rock {#book-still-in-a-dream}
+### [Still in a Dream: Shoegaze, Slackers and the Reinvention of Rock](https://www.amazon.com/s?k=Still+in+a+Dream+Simon+Reynolds) {#book-still-in-a-dream}
 
 History of alternative rock.
 
-**Author:** Simon Reynolds
-
-**Chosen by:** ABC Arts (Australia), Best Books of 2026
-
-**Points:** 75.0, from 1 source; place 69 of 262
-
+**Author:** Simon Reynolds\
+**Chosen by:** ABC Arts (Australia), Best Books of 2026\
+**Points:** 75.0 (rank 69 of 262, 1 source)\
 **Publisher:** White Rabbit
 
-[Search Amazon for Still in a Dream by Simon Reynolds](https://www.amazon.com/s?k=Still+in+a+Dream+Simon+Reynolds)
-
-### The Telephone {#book-the-telephone}
+### [The Telephone](https://www.amazon.com/s?k=The+Telephone+James+Gleick) {#book-the-telephone}
 
 Invention and social history of the telephone.
 
-**Author:** James Gleick
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 71 of 262
-
+**Author:** James Gleick\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 71 of 262, 1 source)\
 **Publisher:** Farrar, Straus and Giroux
 
-[Search Amazon for The Telephone by James Gleick](https://www.amazon.com/s?k=The+Telephone+James+Gleick)
+### [They Stole a City](https://www.amazon.com/s?k=They+Stole+a+City+Lauren+Collins) {#book-they-stole-a-city}
 
-### They Stole a City {#book-they-stole-a-city}
+They Stole a City: Wilmington’s White Supremacist Coup and the Families Who Live with Its Legacy is a book-length nonfiction historical account that details the 1898 massacre of African American citizens and the overthrow of the multiracial city government of Wilmington, North Carolina. It is a multigenerational account that follows four Wilmington families for 125 years, beginning with the 1898 massacre. The book was written by Lauren Collins, a staff writer for The New Yorker. It was published on July 14, 2026 by Penguin Press. ([Wikipedia](https://en.wikipedia.org/wiki/They_Stole_a_City))
 
-They Stole a City: Wilmington’s White Supremacist Coup and the Families Who Live with Its Legacy is a book-length nonfiction historical account that details the 1898 massacre of African American citizens and the overthrow of the multiracial city government of Wilmington, North Carolina. It is a multigenerational account that follows four Wilmington families for 125 years, beginning with the 1898 massacre. The book was written by Lauren Collins, a staff writer for The New Yorker. It was published on July 14, 2026 by Penguin Press. (From [Wikipedia: They Stole a City](https://en.wikipedia.org/wiki/They_Stole_a_City), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Lauren Collins
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 73 of 262
-
+**Author:** Lauren Collins\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 73 of 262, 1 source)\
 **Publisher:** Penguin Press
 
-[Search Amazon for They Stole a City by Lauren Collins](https://www.amazon.com/s?k=They+Stole+a+City+Lauren+Collins)
-
-### This Cursed Beautiful Land: A Russian-American Story {#book-this-cursed-beautiful-land}
+### [This Cursed Beautiful Land: A Russian-American Story](https://www.amazon.com/s?k=This+Cursed+Beautiful+Land+Evan+Gershkovich) {#book-this-cursed-beautiful-land}
 
 Russia, journalism and imprisonment.
 
-**Author:** Evan Gershkovich
+**Author:** Evan Gershkovich\
+**Chosen by:** The Atlantic, The Atlantic 10\
+**Points:** 75.0 (rank 74 of 262, 1 source)
 
-**Chosen by:** The Atlantic, The Atlantic 10
-
-**Points:** 75.0, from 1 source; place 74 of 262
-
-[Search Amazon for This Cursed Beautiful Land by Evan Gershkovich](https://www.amazon.com/s?k=This+Cursed+Beautiful+Land+Evan+Gershkovich)
-
-### Will and Attention: A Memoir {#book-will-and-attention}
+### [Will and Attention: A Memoir](https://www.amazon.com/s?k=Will+and+Attention+Meghan+O%E2%80%99Gieblyn) {#book-will-and-attention}
 
 Memoir of faith, addiction and philosophy.
 
-**Author:** Meghan O’Gieblyn
+**Author:** Meghan O’Gieblyn\
+**Chosen by:** The Atlantic, The Atlantic 10\
+**Points:** 75.0 (rank 77 of 262, 1 source)
 
-**Chosen by:** The Atlantic, The Atlantic 10
-
-**Points:** 75.0, from 1 source; place 77 of 262
-
-[Search Amazon for Will and Attention by Meghan O’Gieblyn](https://www.amazon.com/s?k=Will+and+Attention+Meghan+O%E2%80%99Gieblyn)
-
-### You Won’t Get Free of It {#book-you-won-t-get-free-of-it}
+### [You Won’t Get Free of It](https://www.amazon.com/s?k=You+Won%E2%80%99t+Get+Free+of+It+Rachel+Aviv) {#book-you-won-t-get-free-of-it}
 
 Essays on motherhood and family relationships.
 
-**Author:** Rachel Aviv
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 78 of 262
-
+**Author:** Rachel Aviv\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 78 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for You Won’t Get Free of It by Rachel Aviv](https://www.amazon.com/s?k=You+Won%E2%80%99t+Get+Free+of+It+Rachel+Aviv)
-
-### 1873: The Rothschilds, the First Great Depression, and the Making of the Modern World {#book-1873}
+### [1873: The Rothschilds, the First Great Depression, and the Making of the Modern World](https://www.amazon.com/s?k=1873+Liaquat+Ahamed) {#book-1873}
 
 Financial panic and banking history.
 
-**Author:** Liaquat Ahamed
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 79 of 262
-
+**Author:** Liaquat Ahamed\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 79 of 262, 1 source)\
 **Publisher:** Penguin Press
 
-[Search Amazon for 1873 by Liaquat Ahamed](https://www.amazon.com/s?k=1873+Liaquat+Ahamed)
-
-### Country of Lords: Neo-Aristocrats, Social Darwinists, Tech Utopians, and the Long Fight Against Equality in America {#book-country-of-lords}
+### [Country of Lords: Neo-Aristocrats, Social Darwinists, Tech Utopians, and the Long Fight Against Equality in America](https://www.amazon.com/s?k=Country+of+Lords+Kim+Phillips-Fein) {#book-country-of-lords}
 
 Wealth and political power in America.
 
-**Author:** Kim Phillips-Fein
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 102 of 262
-
+**Author:** Kim Phillips-Fein\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 102 of 262, 1 source)\
 **Publisher:** Norton
 
-[Search Amazon for Country of Lords by Kim Phillips-Fein](https://www.amazon.com/s?k=Country+of+Lords+Kim+Phillips-Fein)
-
-### End Times Fascism: And the Fight for the Living World {#book-end-times-fascism}
+### [End Times Fascism: And the Fight for the Living World](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor) {#book-end-times-fascism}
 
 Right-wing politics and climate.
 
-**Author:** Naomi Klein and Astra Taylor
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 110 of 262
-
+**Author:** Naomi Klein and Astra Taylor\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 110 of 262, 1 source)\
 **Publisher:** Norton
 
-[Search Amazon for End Times Fascism by Naomi Klein and Astra Taylor](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor)
+### [Here Where We Live Is Our Country: The Story of the Jewish Bund](https://www.amazon.com/s?k=Here+Where+We+Live+Is+Our+Country+Molly+Crabapple) {#book-here-where-we-live-is-our-country}
 
-### Here Where We Live Is Our Country: The Story of the Jewish Bund {#book-here-where-we-live-is-our-country}
+Here Where We Live Is Our Country: The Story of the Jewish Bund is a 2026 book by American artist and writer Molly Crabapple in which she narrates the history of The General Jewish Labour Bund, an anti-Zionist socialist party of the Eastern European Jewish working class founded by revolutionaries in Vilna in the Russian Empire in 1897. ([Wikipedia](https://en.wikipedia.org/wiki/Here_Where_We_Live_Is_Our_Country))
 
-Here Where We Live Is Our Country: The Story of the Jewish Bund is a 2026 book by American artist and writer Molly Crabapple in which she narrates the history of The General Jewish Labour Bund, an anti-Zionist socialist party of the Eastern European Jewish working class founded by revolutionaries in Vilna in the Russian Empire in 1897. (From [Wikipedia: Here Where We Live Is Our Country](https://en.wikipedia.org/wiki/Here_Where_We_Live_Is_Our_Country), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Molly Crabapple
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 120 of 262
-
+**Author:** Molly Crabapple\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 120 of 262, 1 source)\
 **Publisher:** One World
 
-[Search Amazon for Here Where We Live Is Our Country by Molly Crabapple](https://www.amazon.com/s?k=Here+Where+We+Live+Is+Our+Country+Molly+Crabapple)
-
-### Holding Lightning: The Life, Loves, and Art of Whitney Houston {#book-holding-lightning}
+### [Holding Lightning: The Life, Loves, and Art of Whitney Houston](https://www.amazon.com/s?k=Holding+Lightning+Emily+Lordi) {#book-holding-lightning}
 
 Whitney Houston biography.
 
-**Author:** Emily Lordi
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 121 of 262
-
+**Author:** Emily Lordi\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 121 of 262, 1 source)\
 **Publisher:** Mariner
 
-[Search Amazon for Holding Lightning by Emily Lordi](https://www.amazon.com/s?k=Holding+Lightning+Emily+Lordi)
-
-### I Eat the Stars: How to Live Fully and Beautifully in a Collapsing World {#book-i-eat-the-stars}
+### [I Eat the Stars: How to Live Fully and Beautifully in a Collapsing World](https://www.amazon.com/s?k=I+Eat+the+Stars+Sarah+Wilson) {#book-i-eat-the-stars}
 
 Living with the risk of social collapse.
 
-**Author:** Sarah Wilson
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 128 of 262
-
+**Author:** Sarah Wilson\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 128 of 262, 1 source)\
 **Publisher:** Penguin Life
 
-[Search Amazon for I Eat the Stars by Sarah Wilson](https://www.amazon.com/s?k=I+Eat+the+Stars+Sarah+Wilson)
-
-### Kings and Pawns: Jackie Robinson and Paul Robeson in America {#book-kings-and-pawns}
+### [Kings and Pawns: Jackie Robinson and Paul Robeson in America](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant) {#book-kings-and-pawns}
 
 Robinson, Robeson and Cold War politics.
 
-**Author:** Howard Bryant
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 132 of 262
-
+**Author:** Howard Bryant\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 132 of 262, 1 source)\
 **Publisher:** Mariner
 
-[Search Amazon for Kings and Pawns by Howard Bryant](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant)
-
-### Leaving Home: A Memoir in Full Colour {#book-leaving-home}
+### [Leaving Home: A Memoir in Full Colour](https://www.amazon.com/s?k=Leaving+Home+Mark+Haddon) {#book-leaving-home}
 
 Illustrated memoir.
 
-**Author:** Mark Haddon
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 134 of 262
-
+**Author:** Mark Haddon\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 134 of 262, 1 source)\
 **Publisher:** Doubleday
 
-[Search Amazon for Leaving Home by Mark Haddon](https://www.amazon.com/s?k=Leaving+Home+Mark+Haddon)
-
-### Man in the Mirror: Hope, Struggle, and Belonging in an American City {#book-man-in-the-mirror}
+### [Man in the Mirror: Hope, Struggle, and Belonging in an American City](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas) {#book-man-in-the-mirror}
 
 Jordan Neely and the New York subway.
 
-**Author:** Anand Giridharadas
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 141 of 262
-
+**Author:** Anand Giridharadas\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 141 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for Man in the Mirror by Anand Giridharadas](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas)
-
-### The Mattering Instinct: How Our Deepest Longing Drives Us and Divides Us {#book-the-mattering-instinct}
+### [The Mattering Instinct: How Our Deepest Longing Drives Us and Divides Us](https://www.amazon.com/s?k=The+Mattering+Instinct+Rebecca+Newberger+Goldstein) {#book-the-mattering-instinct}
 
 Philosophy of personal significance.
 
-**Author:** Rebecca Newberger Goldstein
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 142 of 262
-
+**Author:** Rebecca Newberger Goldstein\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 142 of 262, 1 source)\
 **Publisher:** Liveright
 
-[Search Amazon for The Mattering Instinct by Rebecca Newberger Goldstein](https://www.amazon.com/s?k=The+Mattering+Instinct+Rebecca+Newberger+Goldstein)
-
-### Metropolitans: New York Baseball, Class Struggle, and the People’s Team {#book-metropolitans}
+### [Metropolitans: New York Baseball, Class Struggle, and the People’s Team](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz) {#book-metropolitans}
 
 Baseball and social class.
 
-**Author:** A.M. Gittlitz
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 143 of 262
-
+**Author:** A.M. Gittlitz\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 143 of 262, 1 source)\
 **Publisher:** Astra House
 
-[Search Amazon for Metropolitans by A.M. Gittlitz](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz)
-
-### Nothing Random: Bennett Cerf and the Publishing House He Built {#book-nothing-random}
+### [Nothing Random: Bennett Cerf and the Publishing House He Built](https://www.amazon.com/s?k=Nothing+Random+Gayle+Feldman) {#book-nothing-random}
 
 Bennett Cerf and Random House.
 
-**Author:** Gayle Feldman
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 152 of 262
-
+**Author:** Gayle Feldman\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 152 of 262, 1 source)\
 **Publisher:** Random House
 
-[Search Amazon for Nothing Random by Gayle Feldman](https://www.amazon.com/s?k=Nothing+Random+Gayle+Feldman)
-
-### Our Arab: On Longing, Belonging, and Hope {#book-our-arab}
+### [Our Arab: On Longing, Belonging, and Hope](https://www.amazon.com/s?k=Our+Arab+Zaina+Arafat) {#book-our-arab}
 
 Arab identity and family.
 
-**Author:** Zaina Arafat
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 155 of 262
-
+**Author:** Zaina Arafat\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 155 of 262, 1 source)\
 **Publisher:** Little, Brown
 
-[Search Amazon for Our Arab by Zaina Arafat](https://www.amazon.com/s?k=Our+Arab+Zaina+Arafat)
-
-### The Proof in the Code: How a Truth Machine Is Transforming Math and AI {#book-the-proof-in-the-code}
+### [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett) {#book-the-proof-in-the-code}
 
 Artificial intelligence and mathematical proof.
 
-**Author:** Kevin Hartnett
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 165 of 262
-
+**Author:** Kevin Hartnett\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 165 of 262, 1 source)\
 **Publisher:** Quanta
 
-[Search Amazon for The Proof in the Code by Kevin Hartnett](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett)
-
-### Q: The Hidden Power of Questions in a World That Wants Answers {#book-q}
+### [Q: The Hidden Power of Questions in a World That Wants Answers](https://www.amazon.com/s?k=Q+Lani+Watson) {#book-q}
 
 The philosophy of asking questions.
 
-**Author:** Lani Watson
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 166 of 262
-
+**Author:** Lani Watson\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 166 of 262, 1 source)\
 **Publisher:** Viking
 
-[Search Amazon for Q by Lani Watson](https://www.amazon.com/s?k=Q+Lani+Watson)
+### [The Score: How to Stop Playing Somebody Else’s Game](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen) {#book-the-score}
 
-### The Score: How to Stop Playing Somebody Else’s Game {#book-the-score}
+The Score: How to Stop Playing Somebody Else's Game is a book by C. Thi Nguyen. ([Wikipedia](https://en.wikipedia.org/wiki/The_Score_(book)))
 
-The Score: How to Stop Playing Somebody Else's Game is a book by C. Thi Nguyen. (From [Wikipedia: The Score](https://en.wikipedia.org/wiki/The_Score_(book)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** C. Thi Nguyen
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 174 of 262
-
+**Author:** C. Thi Nguyen\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 174 of 262, 1 source)\
 **Publisher:** Penguin Press
 
-[Search Amazon for The Score by C. Thi Nguyen](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen)
-
-### Small Town Girls: A Writer’s Memoir {#book-small-town-girls}
+### [Small Town Girls: A Writer’s Memoir](https://www.amazon.com/s?k=Small+Town+Girls+Jayne+Anne+Phillips) {#book-small-town-girls}
 
 West Virginia childhood.
 
-**Author:** Jayne Anne Phillips
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 178 of 262
-
+**Author:** Jayne Anne Phillips\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 178 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for Small Town Girls by Jayne Anne Phillips](https://www.amazon.com/s?k=Small+Town+Girls+Jayne+Anne+Phillips)
-
-### Spawning Season: An Experiment in Queer Parenthood {#book-spawning-season}
+### [Spawning Season: An Experiment in Queer Parenthood](https://www.amazon.com/s?k=Spawning+Season+Joseph+Osmundson) {#book-spawning-season}
 
 Biology and queer parenthood.
 
-**Author:** Joseph Osmundson
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 180 of 262
-
+**Author:** Joseph Osmundson\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 180 of 262, 1 source)\
 **Publisher:** Bloomsbury
 
-[Search Amazon for Spawning Season by Joseph Osmundson](https://www.amazon.com/s?k=Spawning+Season+Joseph+Osmundson)
-
-### When the World Sleeps: Stories, Words, and Wounds of Palestine {#book-when-the-world-sleeps}
+### [When the World Sleeps: Stories, Words, and Wounds of Palestine](https://www.amazon.com/s?k=When+the+World+Sleeps+Francesca+Albanese) {#book-when-the-world-sleeps}
 
 Palestinian lives.
 
-**Author:** Francesca Albanese
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 194 of 262
-
-**Publisher:** Other Press
-
+**Author:** Francesca Albanese\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 194 of 262, 1 source)\
+**Publisher:** Other Press\
 **Translation:** from the Italian by Gregory Conti
 
-[Search Amazon for When the World Sleeps by Francesca Albanese](https://www.amazon.com/s?k=When+the+World+Sleeps+Francesca+Albanese)
-
-### A Year with Gilbert White: The First Great Nature Writer {#book-a-year-with-gilbert-white}
+### [A Year with Gilbert White: The First Great Nature Writer](https://www.amazon.com/s?k=A+Year+with+Gilbert+White+Jenny+Uglow) {#book-a-year-with-gilbert-white}
 
 Biography of a naturalist.
 
-**Author:** Jenny Uglow
-
-**Chosen by:** Publishers Weekly, Nonfiction
-
-**Points:** 73.3, from 1 source; place 201 of 262
-
+**Author:** Jenny Uglow\
+**Chosen by:** Publishers Weekly, Nonfiction\
+**Points:** 73.3 (rank 201 of 262, 1 source)\
 **Publisher:** Farrar, Straus and Giroux
 
-[Search Amazon for A Year with Gilbert White by Jenny Uglow](https://www.amazon.com/s?k=A+Year+with+Gilbert+White+Jenny+Uglow)
+### [Backtalker: An American Memoir](https://www.amazon.com/s?k=Backtalker+Kimberl%C3%A9+Williams+Crenshaw) {#book-backtalker}
 
-### Backtalker: An American Memoir {#book-backtalker}
+Backtalker: An American Memoir is a 2026 autobiography by legal scholar Kimberlé Crenshaw. Published by Simon & Schuster on May 5, the book details her early life and personal conceptualization of intersectionality and critical race theory (CRT). It also divulges into her reaction to the 2020s critical race theory controversies, simultaneously serving as a refutation of accusations that her work was a "European import" based on cultural Marxism and "identity politics on steroids". ([Wikipedia](https://en.wikipedia.org/wiki/Backtalker))
 
-Backtalker: An American Memoir is a 2026 autobiography by legal scholar Kimberlé Crenshaw. Published by Simon & Schuster on May 5, the book details her early life and personal conceptualization of intersectionality and critical race theory (CRT). It also divulges into her reaction to the 2020s critical race theory controversies, simultaneously serving as a refutation of accusations that her work was a "European import" based on cultural Marxism and "identity politics on steroids". (From [Wikipedia: Backtalker](https://en.wikipedia.org/wiki/Backtalker), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
+**Author:** Kimberlé Williams Crenshaw\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 206 of 262, 1 source)
 
-**Author:** Kimberlé Williams Crenshaw
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 206 of 262
-
-[Search Amazon for Backtalker by Kimberlé Williams Crenshaw](https://www.amazon.com/s?k=Backtalker+Kimberl%C3%A9+Williams+Crenshaw)
-
-### Crossing the Wine-Dark Sea: Journeys Through Ancient Literature {#book-crossing-the-wine-dark-sea}
+### [Crossing the Wine-Dark Sea: Journeys Through Ancient Literature](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson) {#book-crossing-the-wine-dark-sea}
 
 Reading and interpreting ancient literature.
 
-**Author:** Emily Wilson
+**Author:** Emily Wilson\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 208 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 208 of 262
-
-[Search Amazon for Crossing the Wine-Dark Sea by Emily Wilson](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson)
-
-### Dispatches from Rural America: Sixteen Essays {#book-dispatches-from-rural-america}
+### [Dispatches from Rural America: Sixteen Essays](https://www.amazon.com/s?k=Dispatches+from+Rural+America+Wendell+Berry) {#book-dispatches-from-rural-america}
 
 Essays on rural American life.
 
-**Author:** Wendell Berry
+**Author:** Wendell Berry\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 209 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [Fear and Fury](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson) {#book-fear-and-fury}
 
-**Points:** 69.9, from 1 source; place 209 of 262
+Fear and Fury: The Reagan Eighties, the Bernie Goetz Shootings, and the Rebirth of White Rage is a nonfiction book by Heather Ann Thompson. The book revisits the 1984 New York City Subway shooting, a significant moment in the history of New York City in which a middle-aged white man, Bernie Goetz, shot four black teenagers when one asked for five dollars on the subway. ([Wikipedia](https://en.wikipedia.org/wiki/Fear_and_Fury))
 
-[Search Amazon for Dispatches from Rural America by Wendell Berry](https://www.amazon.com/s?k=Dispatches+from+Rural+America+Wendell+Berry)
+**Author:** Heather Ann Thompson\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 214 of 262, 1 source)
 
-### Fear and Fury {#book-fear-and-fury}
-
-Fear and Fury: The Reagan Eighties, the Bernie Goetz Shootings, and the Rebirth of White Rage is a nonfiction book by Heather Ann Thompson. The book revisits the 1984 New York City Subway shooting, a significant moment in the history of New York City in which a middle-aged white man, Bernie Goetz, shot four black teenagers when one asked for five dollars on the subway. (From [Wikipedia: Fear and Fury](https://en.wikipedia.org/wiki/Fear_and_Fury), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Heather Ann Thompson
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 214 of 262
-
-[Search Amazon for Fear and Fury by Heather Ann Thompson](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson)
-
-### How to Look Away: On American Cruelty and the Refusal to Disappear {#book-how-to-look-away}
+### [How to Look Away: On American Cruelty and the Refusal to Disappear](https://www.amazon.com/s?k=How+to+Look+Away+Daniel+Pe%C3%B1a) {#book-how-to-look-away}
 
 Social cruelty and public attention.
 
-**Author:** Daniel Peña
+**Author:** Daniel Peña\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 219 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [How to Rule the World: An Education in Power at Stanford University](https://www.amazon.com/s?k=How+to+Rule+the+World+Theo+Baker) {#book-how-to-rule-the-world}
 
-**Points:** 69.9, from 1 source; place 219 of 262
+How to Rule the World: An Education in Power at Stanford University is a nonfiction book written by Theo Baker that provides a critical look at the culture of Stanford University from his perspective as a freshman and computer programmer in 2022. As a reporter for The Stanford Daily, a student newspaper, Baker was instrumental in the investigation and subsequent resignation of then Stanford University president Marc Tessier-Lavigne the following year. The book was published by Penguin Press in May 2026. ([Wikipedia](https://en.wikipedia.org/wiki/How_to_Rule_the_World))
 
-[Search Amazon for How to Look Away by Daniel Peña](https://www.amazon.com/s?k=How+to+Look+Away+Daniel+Pe%C3%B1a)
+**Author:** Theo Baker\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 220 of 262, 1 source)
 
-### How to Rule the World: An Education in Power at Stanford University {#book-how-to-rule-the-world}
-
-How to Rule the World: An Education in Power at Stanford University is a nonfiction book written by Theo Baker that provides a critical look at the culture of Stanford University from his perspective as a freshman and computer programmer in 2022. As a reporter for The Stanford Daily, a student newspaper, Baker was instrumental in the investigation and subsequent resignation of then Stanford University president Marc Tessier-Lavigne the following year. The book was published by Penguin Press in May 2026. (From [Wikipedia: How to Rule the World](https://en.wikipedia.org/wiki/How_to_Rule_the_World), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Theo Baker
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 220 of 262
-
-[Search Amazon for How to Rule the World by Theo Baker](https://www.amazon.com/s?k=How+to+Rule+the+World+Theo+Baker)
-
-### A Hymn to Life: Shame Has to Change Sides {#book-a-hymn-to-life}
+### [A Hymn to Life: Shame Has to Change Sides](https://www.amazon.com/s?k=A+Hymn+to+Life+Gis%C3%A8le+Pelicot) {#book-a-hymn-to-life}
 
 Memoir about survival and challenging shame.
 
-**Author:** Gisèle Pelicot
+**Author:** Gisèle Pelicot\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 222 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 222 of 262
-
-[Search Amazon for A Hymn to Life by Gisèle Pelicot](https://www.amazon.com/s?k=A+Hymn+to+Life+Gis%C3%A8le+Pelicot)
-
-### I Choose My Beginning: A Story of Courage and Activism {#book-i-choose-my-beginning}
+### [I Choose My Beginning: A Story of Courage and Activism](https://www.amazon.com/s?k=I+Choose+My+Beginning+Nadia+Murad+with+Jenna+Krajeski) {#book-i-choose-my-beginning}
 
 Memoir of survival and human rights advocacy.
 
-**Author:** Nadia Murad with Jenna Krajeski
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 223 of 262
-
+**Author:** Nadia Murad with Jenna Krajeski\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Contributors:** Foreword by Gloria Steinem\
+**Formats:** E-book; audiobook download\
+**Points:** 69.9 (rank 223 of 262, 1 source)\
 **Publisher:** Summit Books
 
-**Contributors:** Foreword by Gloria Steinem
-
-**Listed formats:** E-book; audiobook download
-
-[Format evidence for I Choose My Beginning by Nadia Murad with Jenna Krajeski](https://www.simonandschuster.com/books/I-Choose-My-Beginning/Nadia-Murad/9781668097052) (checked 16 December 2026)
-
-[Search Amazon for I Choose My Beginning by Nadia Murad with Jenna Krajeski](https://www.amazon.com/s?k=I+Choose+My+Beginning+Nadia+Murad+with+Jenna+Krajeski)
-
-### In the Days of My Youth I Was Told What It Means to Be a Man: A Memoir {#book-in-the-days-of-my-youth-i-was-told-what-it-means-to-be-a-man}
+### [In the Days of My Youth I Was Told What It Means to Be a Man: A Memoir](https://www.amazon.com/s?k=In+the+Days+of+My+Youth+I+Was+Told+What+It+Means+to+Be+a+Man+Tom+Junod) {#book-in-the-days-of-my-youth-i-was-told-what-it-means-to-be-a-man}
 
 Memoir of masculinity and growing up.
 
-**Author:** Tom Junod
+**Author:** Tom Junod\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 224 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 224 of 262
-
-[Search Amazon for In the Days of My Youth I Was Told What It Means to Be a Man by Tom Junod](https://www.amazon.com/s?k=In+the+Days+of+My+Youth+I+Was+Told+What+It+Means+to+Be+a+Man+Tom+Junod)
-
-### Let the Poets Govern: A Declaration of Freedom {#book-let-the-poets-govern}
+### [Let the Poets Govern: A Declaration of Freedom](https://www.amazon.com/s?k=Let+the+Poets+Govern+Camonghne+Felix) {#book-let-the-poets-govern}
 
 Freedom and the role of poetry in public life.
 
-**Author:** Camonghne Felix
+**Author:** Camonghne Felix\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 227 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [The Nerd Reich: Silicon Valley Fascism and the War on Democracy](https://www.amazon.com/s?k=The+Nerd+Reich+Gil+Dur%C3%A1n) {#book-the-nerd-reich}
 
-**Points:** 69.9, from 1 source; place 227 of 262
+The Nerd Reich: Silicon Valley Fascism and the War on Democracy is a 2026 non-fiction book by American journalist Gil Durán, who argues that some venture capitalists in Silicon Valley use technologies such as cryptocurrency and artificial intelligence to undermine democracy in the United States in an attempt to establish a new form of governance resembling a corporate dictatorship. To mitigate these threats, Durán suggests banning crypto, identifying network state proposals as anti-government extremism, breaking up tech monopolies, and regulating AI. ([Wikipedia](https://en.wikipedia.org/wiki/The_Nerd_Reich))
 
-[Search Amazon for Let the Poets Govern by Camonghne Felix](https://www.amazon.com/s?k=Let+the+Poets+Govern+Camonghne+Felix)
+**Author:** Gil Durán\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 230 of 262, 1 source)
 
-### The Nerd Reich: Silicon Valley Fascism and the War on Democracy {#book-the-nerd-reich}
-
-The Nerd Reich: Silicon Valley Fascism and the War on Democracy is a 2026 non-fiction book by American journalist Gil Durán, who argues that some venture capitalists in Silicon Valley use technologies such as cryptocurrency and artificial intelligence to undermine democracy in the United States in an attempt to establish a new form of governance resembling a corporate dictatorship. To mitigate these threats, Durán suggests banning crypto, identifying network state proposals as anti-government extremism, breaking up tech monopolies, and regulating AI. (From [Wikipedia: The Nerd Reich](https://en.wikipedia.org/wiki/The_Nerd_Reich), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Gil Durán
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 230 of 262
-
-[Search Amazon for The Nerd Reich by Gil Durán](https://www.amazon.com/s?k=The+Nerd+Reich+Gil+Dur%C3%A1n)
-
-### Never Say Die: A Memoir {#book-never-say-die}
+### [Never Say Die: A Memoir](https://www.amazon.com/s?k=Never+Say+Die+Ke+Huy+Quan) {#book-never-say-die}
 
 Memoir by the actor Ke Huy Quan.
 
-**Author:** Ke Huy Quan
+**Author:** Ke Huy Quan\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 231 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 231 of 262
-
-[Search Amazon for Never Say Die by Ke Huy Quan](https://www.amazon.com/s?k=Never+Say+Die+Ke+Huy+Quan)
-
-### On Witness and Respair: Essays {#book-on-witness-and-respair}
+### [On Witness and Respair: Essays](https://www.amazon.com/s?k=On+Witness+and+Respair+Jesmyn+Ward) {#book-on-witness-and-respair}
 
 Essays on bearing witness.
 
-**Author:** Jesmyn Ward
+**Author:** Jesmyn Ward\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 233 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 233 of 262
-
-[Search Amazon for On Witness and Respair by Jesmyn Ward](https://www.amazon.com/s?k=On+Witness+and+Respair+Jesmyn+Ward)
-
-### The Only Thing There Is to Want: A Memoir of Three Loves {#book-the-only-thing-there-is-to-want}
+### [The Only Thing There Is to Want: A Memoir of Three Loves](https://www.amazon.com/s?k=The+Only+Thing+There+Is+to+Want+Sarah+Hepola) {#book-the-only-thing-there-is-to-want}
 
 Memoir about love and relationships.
 
-**Author:** Sarah Hepola
+**Author:** Sarah Hepola\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 234 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 234 of 262
-
-[Search Amazon for The Only Thing There Is to Want by Sarah Hepola](https://www.amazon.com/s?k=The+Only+Thing+There+Is+to+Want+Sarah+Hepola)
-
-### Redwood {#book-redwood}
+### [Redwood](https://www.amazon.com/s?k=Redwood+Ben+Macintyre) {#book-redwood}
 
 Espionage during the Cold War.
 
-**Author:** Ben Macintyre
+**Author:** Ben Macintyre\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 236 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 236 of 262
-
-[Search Amazon for Redwood by Ben Macintyre](https://www.amazon.com/s?k=Redwood+Ben+Macintyre)
-
-### The Renoir Girls: A Hidden History of Art, War & Betrayal {#book-the-renoir-girls}
+### [The Renoir Girls: A Hidden History of Art, War & Betrayal](https://www.amazon.com/s?k=The+Renoir+Girls+Catherine+Ostler) {#book-the-renoir-girls}
 
 Art, war and family history.
 
-**Author:** Catherine Ostler
+**Author:** Catherine Ostler\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 237 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
+### [Seasons of Fury: Four Families and the Rise of Islamophobia in America](https://www.amazon.com/s?k=Seasons+of+Fury+Rozina+Ali) {#book-seasons-of-fury}
 
-**Points:** 69.9, from 1 source; place 237 of 262
+Seasons of Fury: Four Families and the Rise of Islamophobia in America is a 2026 non-fiction book by the American journalist Rozina Ali, published by Crown. Through the experiences of four families over roughly eight decades, it examines government surveillance and discrimination against Muslim Americans. Ali argues that policies introduced after the September 11 attacks continued an established pattern of suspicion toward Muslim communities. The book was longlisted for the 2026 National Book Award for Nonfiction. ([Wikipedia](https://en.wikipedia.org/wiki/Seasons_of_Fury))
 
-[Search Amazon for The Renoir Girls by Catherine Ostler](https://www.amazon.com/s?k=The+Renoir+Girls+Catherine+Ostler)
+**Author:** Rozina Ali\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 239 of 262, 1 source)
 
-### Seasons of Fury: Four Families and the Rise of Islamophobia in America {#book-seasons-of-fury}
-
-Seasons of Fury: Four Families and the Rise of Islamophobia in America is a 2026 non-fiction book by the American journalist Rozina Ali, published by Crown. Through the experiences of four families over roughly eight decades, it examines government surveillance and discrimination against Muslim Americans. Ali argues that policies introduced after the September 11 attacks continued an established pattern of suspicion toward Muslim communities. The book was longlisted for the 2026 National Book Award for Nonfiction. (From [Wikipedia: Seasons of Fury](https://en.wikipedia.org/wiki/Seasons_of_Fury), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Rozina Ali
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 239 of 262
-
-[Search Amazon for Seasons of Fury by Rozina Ali](https://www.amazon.com/s?k=Seasons+of+Fury+Rozina+Ali)
-
-### Something We Said: Richard Pryor, a Notorious Word, and Me {#book-something-we-said}
+### [Something We Said: Richard Pryor, a Notorious Word, and Me](https://www.amazon.com/s?k=Something+We+Said+Elizabeth+Stordeur+Pryor) {#book-something-we-said}
 
 Language, race and Richard Pryor.
 
-**Author:** Elizabeth Stordeur Pryor
+**Author:** Elizabeth Stordeur Pryor\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 241 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 241 of 262
-
-[Search Amazon for Something We Said by Elizabeth Stordeur Pryor](https://www.amazon.com/s?k=Something+We+Said+Elizabeth+Stordeur+Pryor)
-
-### Strangers: A Memoir of Marriage {#book-strangers}
+### [Strangers: A Memoir of Marriage](https://www.amazon.com/s?k=Strangers+Belle+Burden) {#book-strangers}
 
 A memoir about marriage and its breakdown.
 
-**Author:** Belle Burden
+**Author:** Belle Burden\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 243 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 243 of 262
-
-[Search Amazon for Strangers by Belle Burden](https://www.amazon.com/s?k=Strangers+Belle+Burden)
-
-### Ten Lives: How What We Have Shapes Who We Are {#book-ten-lives}
+### [Ten Lives: How What We Have Shapes Who We Are](https://www.amazon.com/s?k=Ten+Lives+Mona+Chalabi) {#book-ten-lives}
 
 The relationship of possessions to identity.
 
-**Author:** Mona Chalabi
+**Author:** Mona Chalabi\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 248 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 248 of 262
-
-[Search Amazon for Ten Lives by Mona Chalabi](https://www.amazon.com/s?k=Ten+Lives+Mona+Chalabi)
-
-### Ugly: A Letter to My Daughter {#book-ugly}
+### [Ugly: A Letter to My Daughter](https://www.amazon.com/s?k=Ugly+Stephanie+Fairyington) {#book-ugly}
 
 Personal reflections addressed to the author’s daughter.
 
-**Author:** Stephanie Fairyington
+**Author:** Stephanie Fairyington\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 254 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 254 of 262
-
-[Search Amazon for Ugly by Stephanie Fairyington](https://www.amazon.com/s?k=Ugly+Stephanie+Fairyington)
-
-### An Unexpected Life: A Memoir {#book-an-unexpected-life}
+### [An Unexpected Life: A Memoir](https://www.amazon.com/s?k=An+Unexpected+Life+Gloria+Steinem) {#book-an-unexpected-life}
 
 Memoir by the feminist activist Gloria Steinem.
 
-**Author:** Gloria Steinem
+**Author:** Gloria Steinem\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 256 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 256 of 262
-
-[Search Amazon for An Unexpected Life by Gloria Steinem](https://www.amazon.com/s?k=An+Unexpected+Life+Gloria+Steinem)
-
-### The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet {#book-the-wall-dancers}
+### [The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet](https://www.amazon.com/s?k=The+Wall+Dancers+Yi-Ling+Liu) {#book-the-wall-dancers}
 
 Online expression and connection in China.
 
-**Author:** Yi-Ling Liu
+**Author:** Yi-Ling Liu\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 260 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 260 of 262
-
-[Search Amazon for The Wall Dancers by Yi-Ling Liu](https://www.amazon.com/s?k=The+Wall+Dancers+Yi-Ling+Liu)
-
-### When Trees Testify: Science, Wisdom, History, and America’s Black Botanical Legacy {#book-when-trees-testify}
+### [When Trees Testify: Science, Wisdom, History, and America’s Black Botanical Legacy](https://www.amazon.com/s?k=When+Trees+Testify+Beronda+L.+Montgomery) {#book-when-trees-testify}
 
 Botany, history and Black Americans’ knowledge of plants.
 
-**Author:** Beronda L. Montgomery
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 261 of 262
-
-[Search Amazon for When Trees Testify by Beronda L. Montgomery](https://www.amazon.com/s?k=When+Trees+Testify+Beronda+L.+Montgomery)
+**Author:** Beronda L. Montgomery\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 261 of 262, 1 source)
 
 ## Picture Books (19) {#kind-picture-books}
 
-### And Then We Saw the Bag...: Trash to Them, Treasure to Us {#book-and-then-we-saw-the-bag}
+### [And Then We Saw the Bag...: Trash to Them, Treasure to Us](https://www.amazon.com/s?k=And+Then+We+Saw+the+Bag...+Emma+AdB%C3%A5ge) {#book-and-then-we-saw-the-bag}
 
 Children reclaim belongings discarded by parents.
 
-**Author:** Emma AdBåge
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 85 of 262
-
-**Publisher:** Arctis
-
+**Author:** Emma AdBåge\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 85 of 262, 1 source)\
+**Publisher:** Arctis\
 **Translation:** from the Swedish by Melissa Bowers
 
-[Search Amazon for And Then We Saw the Bag... by Emma AdBåge](https://www.amazon.com/s?k=And+Then+We+Saw+the+Bag...+Emma+AdB%C3%A5ge)
-
-### Dad {#book-dad}
+### [Dad](https://www.amazon.com/s?k=Dad+Christian+Robinson) {#book-dad}
 
 Animal fathers and imperfect caregiving.
 
-**Author:** Christian Robinson
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 104 of 262
-
+**Author:** Christian Robinson\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 104 of 262, 1 source)\
 **Publisher:** Balzer + Bray
 
-[Search Amazon for Dad by Christian Robinson](https://www.amazon.com/s?k=Dad+Christian+Robinson)
-
-### Goodbye, Koi {#book-goodbye-koi}
+### [Goodbye, Koi](https://www.amazon.com/s?k=Goodbye%2C+Koi+Jack+Wong) {#book-goodbye-koi}
 
 Moving house and saying goodbye to a pet.
 
-**Author:** Jack Wong
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 119 of 262
-
+**Author:** Jack Wong\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 119 of 262, 1 source)\
 **Publisher:** Orchard
 
-[Search Amazon for Goodbye, Koi by Jack Wong](https://www.amazon.com/s?k=Goodbye%2C+Koi+Jack+Wong)
-
-### The House with Nobody in It {#book-the-house-with-nobody-in-it}
+### [The House with Nobody in It](https://www.amazon.com/s?k=The+House+with+Nobody+in+It+Jon+Klassen) {#book-the-house-with-nobody-in-it}
 
 Illustrated ghost story.
 
-**Author:** Jon Klassen
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 124 of 262
-
+**Author:** Jon Klassen\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 124 of 262, 1 source)\
 **Publisher:** Candlewick
 
-[Search Amazon for The House with Nobody in It by Jon Klassen](https://www.amazon.com/s?k=The+House+with+Nobody+in+It+Jon+Klassen)
-
-### I Am Here {#book-i-am-here}
+### [I Am Here](https://www.amazon.com/s?k=I+Am+Here+Kim+Hyo-eun) {#book-i-am-here}
 
 Early language and a child's changing perspective.
 
-**Author:** Kim Hyo-eun
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 126 of 262
-
-**Publisher:** Scribble US
-
+**Author:** Kim Hyo-eun\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 126 of 262, 1 source)\
+**Publisher:** Scribble US\
 **Translation:** from the Korean by Aerin Park
 
-[Search Amazon for I Am Here by Kim Hyo-eun](https://www.amazon.com/s?k=I+Am+Here+Kim+Hyo-eun)
-
-### I Am the Mountain {#book-i-am-the-mountain}
+### [I Am the Mountain](https://www.amazon.com/s?k=I+Am+the+Mountain+Steven+Weinberg) {#book-i-am-the-mountain}
 
 Nature through seasonal and sensory changes.
 
-**Author:** Steven Weinberg
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 127 of 262
-
+**Author:** Steven Weinberg\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 127 of 262, 1 source)\
 **Publisher:** Holiday House/Porter
 
-[Search Amazon for I Am the Mountain by Steven Weinberg](https://www.amazon.com/s?k=I+Am+the+Mountain+Steven+Weinberg)
-
-### I Will Eat You in the End {#book-i-will-eat-you-in-the-end}
+### [I Will Eat You in the End](https://www.amazon.com/s?k=I+Will+Eat+You+in+the+End+David+Duff) {#book-i-will-eat-you-in-the-end}
 
 Animals, friendship and the life cycle.
 
-**Author:** David Duff
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 129 of 262
-
+**Author:** David Duff\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Marianna Coppo\
+**Points:** 73.3 (rank 129 of 262, 1 source)\
 **Publisher:** Holiday House/Porter
 
-**Contributors:** Illustrated by Marianna Coppo
-
-[Search Amazon for I Will Eat You in the End by David Duff](https://www.amazon.com/s?k=I+Will+Eat+You+in+the+End+David+Duff)
-
-### Loops {#book-loops}
+### [Loops](https://www.amazon.com/s?k=Loops+Jashar+Awan) {#book-loops}
 
 Learning to tie shoes and building confidence.
 
-**Author:** Jashar Awan
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 138 of 262
-
+**Author:** Jashar Awan\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 138 of 262, 1 source)\
 **Publisher:** Simon & Schuster
 
-[Search Amazon for Loops by Jashar Awan](https://www.amazon.com/s?k=Loops+Jashar+Awan)
-
-### The Muéganos {#book-the-muéganos}
+### [The Muéganos](https://www.amazon.com/s?k=The+Mu%C3%A9ganos+Jaque+Jours) {#book-the-muéganos}
 
 A rabbit family and a child's growing independence.
 
-**Author:** Jaque Jours
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 146 of 262
-
+**Author:** Jaque Jours\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 146 of 262, 1 source)\
 **Publisher:** Transit
 
-[Search Amazon for The Muéganos by Jaque Jours](https://www.amazon.com/s?k=The+Mu%C3%A9ganos+Jaque+Jours)
-
-### Navigating Night {#book-navigating-night}
+### [Navigating Night](https://www.amazon.com/s?k=Navigating+Night+Julie+Leung) {#book-navigating-night}
 
 Family, migration and finding one's way.
 
-**Author:** Julie Leung
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 149 of 262
-
+**Author:** Julie Leung\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Angie Kang\
+**Points:** 73.3 (rank 149 of 262, 1 source)\
 **Publisher:** Random House/Schwartz
 
-**Contributors:** Illustrated by Angie Kang
-
-[Search Amazon for Navigating Night by Julie Leung](https://www.amazon.com/s?k=Navigating+Night+Julie+Leung)
-
-### The Ones Who Came Before {#book-the-ones-who-came-before}
+### [The Ones Who Came Before](https://www.amazon.com/s?k=The+Ones+Who+Came+Before+Kevin+Maillard) {#book-the-ones-who-came-before}
 
 Indigenous heritage and family connections.
 
-**Author:** Kevin Maillard
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 153 of 262
-
+**Author:** Kevin Maillard\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Sibu T.P.\
+**Points:** 73.3 (rank 153 of 262, 1 source)\
 **Publisher:** Roaring Brook
 
-**Contributors:** Illustrated by Sibu T.P.
-
-[Search Amazon for The Ones Who Came Before by Kevin Maillard](https://www.amazon.com/s?k=The+Ones+Who+Came+Before+Kevin+Maillard)
-
-### Open: Every Seed Has Its Moment {#book-open}
+### [Open: Every Seed Has Its Moment](https://www.amazon.com/s?k=Open+Robert+Agis) {#book-open}
 
 A seed's growth and potential.
 
-**Author:** Robert Agis
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 154 of 262
-
+**Author:** Robert Agis\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Sarah Jacoby\
+**Points:** 73.3 (rank 154 of 262, 1 source)\
 **Publisher:** Candlewick
 
-**Contributors:** Illustrated by Sarah Jacoby
-
-[Search Amazon for Open by Robert Agis](https://www.amazon.com/s?k=Open+Robert+Agis)
-
-### A Riddle of Eels {#book-a-riddle-of-eels}
+### [A Riddle of Eels](https://www.amazon.com/s?k=A+Riddle+of+Eels+Nicholas+Day) {#book-a-riddle-of-eels}
 
 The mysterious lives of eels.
 
-**Author:** Nicholas Day
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 170 of 262
-
+**Author:** Nicholas Day\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Corey R. Tabor\
+**Points:** 73.3 (rank 170 of 262, 1 source)\
 **Publisher:** Random House Studio
 
-**Contributors:** Illustrated by Corey R. Tabor
-
-[Search Amazon for A Riddle of Eels by Nicholas Day](https://www.amazon.com/s?k=A+Riddle+of+Eels+Nicholas+Day)
-
-### Story Rug {#book-story-rug}
+### [Story Rug](https://www.amazon.com/s?k=Story+Rug+Sophie+Blackall) {#book-story-rug}
 
 Classmates create a shared textile.
 
-**Author:** Sophie Blackall
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 182 of 262
-
+**Author:** Sophie Blackall\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Phoebe Wahl\
+**Points:** 73.3 (rank 182 of 262, 1 source)\
 **Publisher:** Little, Brown
 
-**Contributors:** Illustrated by Phoebe Wahl
-
-[Search Amazon for Story Rug by Sophie Blackall](https://www.amazon.com/s?k=Story+Rug+Sophie+Blackall)
-
-### The Sweetest of Lemons {#book-the-sweetest-of-lemons}
+### [The Sweetest of Lemons](https://www.amazon.com/s?k=The+Sweetest+of+Lemons+Daniel+Nayeri) {#book-the-sweetest-of-lemons}
 
 Family road trip and folk storytelling.
 
-**Author:** Daniel Nayeri
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 183 of 262
-
+**Author:** Daniel Nayeri\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Rahele Jomepour Bell\
+**Points:** 73.3 (rank 183 of 262, 1 source)\
 **Publisher:** Levine Querido
 
-**Contributors:** Illustrated by Rahele Jomepour Bell
-
-[Search Amazon for The Sweetest of Lemons by Daniel Nayeri](https://www.amazon.com/s?k=The+Sweetest+of+Lemons+Daniel+Nayeri)
-
-### Troubled Waters: A River’s Journey Toward Justice {#book-troubled-waters}
+### [Troubled Waters: A River’s Journey Toward Justice](https://www.amazon.com/s?k=Troubled+Waters+Carole+Boston+Weatherford) {#book-troubled-waters}
 
 Alabama River and the history of civil rights.
 
-**Author:** Carole Boston Weatherford
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 189 of 262
-
+**Author:** Carole Boston Weatherford\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Bryan Collier\
+**Points:** 73.3 (rank 189 of 262, 1 source)\
 **Publisher:** Bloomsbury
 
-**Contributors:** Illustrated by Bryan Collier
-
-[Search Amazon for Troubled Waters by Carole Boston Weatherford](https://www.amazon.com/s?k=Troubled+Waters+Carole+Boston+Weatherford)
-
-### A Very Good Parade {#book-a-very-good-parade}
+### [A Very Good Parade](https://www.amazon.com/s?k=A+Very+Good+Parade+Eleanor+Davis) {#book-a-very-good-parade}
 
 A child brings a community together through celebration.
 
-**Author:** Eleanor Davis
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 190 of 262
-
+**Author:** Eleanor Davis\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Points:** 73.3 (rank 190 of 262, 1 source)\
 **Publisher:** Abrams
 
-[Search Amazon for A Very Good Parade by Eleanor Davis](https://www.amazon.com/s?k=A+Very+Good+Parade+Eleanor+Davis)
-
-### While We’re Here {#book-while-we-re-here}
+### [While We’re Here](https://www.amazon.com/s?k=While+We%E2%80%99re+Here+Anne+Wynter) {#book-while-we-re-here}
 
 Unexpected pleasures of an unplanned visit.
 
-**Author:** Anne Wynter
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 197 of 262
-
+**Author:** Anne Wynter\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Micha Archer\
+**Points:** 73.3 (rank 197 of 262, 1 source)\
 **Publisher:** Clarion
 
-**Contributors:** Illustrated by Micha Archer
-
-[Search Amazon for While We’re Here by Anne Wynter](https://www.amazon.com/s?k=While+We%E2%80%99re+Here+Anne+Wynter)
-
-### The Wise Pickle {#book-the-wise-pickle}
+### [The Wise Pickle](https://www.amazon.com/s?k=The+Wise+Pickle+Sarah+Howden) {#book-the-wise-pickle}
 
 Humorous fable about acceptance.
 
-**Author:** Sarah Howden
-
-**Chosen by:** Publishers Weekly, Picture Books
-
-**Points:** 73.3, from 1 source; place 199 of 262
-
+**Author:** Sarah Howden\
+**Chosen by:** Publishers Weekly, Picture Books\
+**Contributors:** Illustrated by Sabina Hahn\
+**Points:** 73.3 (rank 199 of 262, 1 source)\
 **Publisher:** Tundra
-
-**Contributors:** Illustrated by Sabina Hahn
-
-[Search Amazon for The Wise Pickle by Sarah Howden](https://www.amazon.com/s?k=The+Wise+Pickle+Sarah+Howden)
 
 ## Poetry (12) {#kind-poetry}
 
-### We {#book-we}
+### [We](https://www.amazon.com/s?k=We+Layli+Long+Soldier) {#book-we}
 
 Indigenous history, language and resistance.
 
-**Author:** Layli Long Soldier
-
-**Chosen by:** Publishers Weekly, Poetry; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 34 of 262
-
+**Author:** Layli Long Soldier\
+**Chosen by:** Publishers Weekly, Poetry; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 34 of 262, 2 sources)\
 **Publisher:** Graywolf
 
-[Search Amazon for We by Layli Long Soldier](https://www.amazon.com/s?k=We+Layli+Long+Soldier)
-
-### The Channel {#book-the-channel}
+### [The Channel](https://www.amazon.com/s?k=The+Channel+Jana+Prikryl) {#book-the-channel}
 
 Poems on displacement, family and grief.
 
-**Author:** Jana Prikryl
-
-**Chosen by:** The New Yorker, The Essential Reads
-
-**Points:** 75.0, from 1 source; place 53 of 262
-
+**Author:** Jana Prikryl\
+**Chosen by:** The New Yorker, The Essential Reads\
+**Points:** 75.0 (rank 53 of 262, 1 source)\
 **Publisher:** Norton
 
-[Search Amazon for The Channel by Jana Prikryl](https://www.amazon.com/s?k=The+Channel+Jana+Prikryl)
-
-### Killing Spree {#book-killing-spree}
+### [Killing Spree](https://www.amazon.com/s?k=Killing+Spree+Jorie+Graham) {#book-killing-spree}
 
 Poems about environmental and social crises.
 
-**Author:** Jorie Graham
+**Author:** Jorie Graham\
+**Chosen by:** The Atlantic, The Atlantic 10\
+**Points:** 75.0 (rank 64 of 262, 1 source)
 
-**Chosen by:** The Atlantic, The Atlantic 10
-
-**Points:** 75.0, from 1 source; place 64 of 262
-
-[Search Amazon for Killing Spree by Jorie Graham](https://www.amazon.com/s?k=Killing+Spree+Jorie+Graham)
-
-### Be Easy: New and Selected Poems {#book-be-easy}
+### [Be Easy: New and Selected Poems](https://www.amazon.com/s?k=Be+Easy+Adrian+Matejka) {#book-be-easy}
 
 New and selected poems on American life.
 
-**Author:** Adrian Matejka
-
-**Chosen by:** Publishers Weekly, Poetry
-
-**Points:** 73.3, from 1 source; place 91 of 262
-
+**Author:** Adrian Matejka\
+**Chosen by:** Publishers Weekly, Poetry\
+**Points:** 73.3 (rank 91 of 262, 1 source)\
 **Publisher:** Liveright
 
-[Search Amazon for Be Easy by Adrian Matejka](https://www.amazon.com/s?k=Be+Easy+Adrian+Matejka)
-
-### Intifadas {#book-intifadas}
+### [Intifadas](https://www.amazon.com/s?k=Intifadas+Edward+Salem) {#book-intifadas}
 
 Palestinian diaspora and grief.
 
-**Author:** Edward Salem
-
-**Chosen by:** Publishers Weekly, Poetry
-
-**Points:** 73.3, from 1 source; place 130 of 262
-
+**Author:** Edward Salem\
+**Chosen by:** Publishers Weekly, Poetry\
+**Points:** 73.3 (rank 130 of 262, 1 source)\
 **Publisher:** Sarabande
 
-[Search Amazon for Intifadas by Edward Salem](https://www.amazon.com/s?k=Intifadas+Edward+Salem)
-
-### Still House in the Desert: An Eco-Contemplation {#book-still-house-in-the-desert}
+### [Still House in the Desert: An Eco-Contemplation](https://www.amazon.com/s?k=Still+House+in+the+Desert+Brenda+Hillman) {#book-still-house-in-the-desert}
 
 Ecology, memory and loss.
 
-**Author:** Brenda Hillman
-
-**Chosen by:** Publishers Weekly, Poetry
-
-**Points:** 73.3, from 1 source; place 181 of 262
-
+**Author:** Brenda Hillman\
+**Chosen by:** Publishers Weekly, Poetry\
+**Points:** 73.3 (rank 181 of 262, 1 source)\
 **Publisher:** Wesleyan University Press
 
-[Search Amazon for Still House in the Desert by Brenda Hillman](https://www.amazon.com/s?k=Still+House+in+the+Desert+Brenda+Hillman)
-
-### Swirl & Vortex {#book-swirl-vortex}
+### [Swirl & Vortex](https://www.amazon.com/s?k=Swirl+%26+Vortex+Larry+Levis) {#book-swirl-vortex}
 
 Collected poems on ordinary lives and imagination.
 
-**Author:** Larry Levis
-
-**Chosen by:** Publishers Weekly, Poetry
-
-**Points:** 73.3, from 1 source; place 184 of 262
-
+**Author:** Larry Levis\
+**Chosen by:** Publishers Weekly, Poetry\
+**Contributors:** Edited by David St. John\
+**Points:** 73.3 (rank 184 of 262, 1 source)\
 **Publisher:** Graywolf
 
-**Contributors:** Edited by David St. John
-
-[Search Amazon for Swirl & Vortex by Larry Levis](https://www.amazon.com/s?k=Swirl+%26+Vortex+Larry+Levis)
-
-### America, A Love Story {#book-america-a-love-story}
+### [America, A Love Story](https://www.amazon.com/s?k=America%2C+A+Love+Story+Camille+T.+Dungy) {#book-america-a-love-story}
 
 Poems exploring Black motherhood, US history and national identity.
 
-**Author:** Camille T. Dungy
+**Author:** Camille T. Dungy\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 204 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 204 of 262
-
-[Search Amazon for America, A Love Story by Camille T. Dungy](https://www.amazon.com/s?k=America%2C+A+Love+Story+Camille+T.+Dungy)
-
-### Freely Frayed {#book-freely-frayed}
+### [Freely Frayed](https://www.amazon.com/s?k=Freely+Frayed+Don+Mee+Choi) {#book-freely-frayed}
 
 Poetry and essays on Korean history, language, empire and translation.
 
-**Author:** Don Mee Choi
+**Author:** Don Mee Choi\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 216 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 216 of 262
-
-[Search Amazon for Freely Frayed by Don Mee Choi](https://www.amazon.com/s?k=Freely+Frayed+Don+Mee+Choi)
-
-### Horses {#book-horses}
+### [Horses](https://www.amazon.com/s?k=Horses+Jake+Skeets) {#book-horses}
 
 Diné poetry on drought, climate change, land and loss.
 
-**Author:** Jake Skeets
+**Author:** Jake Skeets\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 218 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 218 of 262
-
-[Search Amazon for Horses by Jake Skeets](https://www.amazon.com/s?k=Horses+Jake+Skeets)
-
-### Staying Still {#book-staying-still}
+### [Staying Still](https://www.amazon.com/s?k=Staying+Still+Hieu+Minh+Nguyen) {#book-staying-still}
 
 Poetry about queer desire, hesitation and family history.
 
-**Author:** Hieu Minh Nguyen
+**Author:** Hieu Minh Nguyen\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 242 of 262, 1 source)
 
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 242 of 262
-
-[Search Amazon for Staying Still by Hieu Minh Nguyen](https://www.amazon.com/s?k=Staying+Still+Hieu+Minh+Nguyen)
-
-### Tree of Knowledge {#book-tree-of-knowledge}
+### [Tree of Knowledge](https://www.amazon.com/s?k=Tree+of+Knowledge+Victoria+Chang) {#book-tree-of-knowledge}
 
 Poetry connecting personal grief, art, trees and anti-Chinese injustice in California.
 
-**Author:** Victoria Chang
-
-**Chosen by:** TIME, 100 Must-Read Books
-
-**Points:** 69.9, from 1 source; place 251 of 262
-
-[Search Amazon for Tree of Knowledge by Victoria Chang](https://www.amazon.com/s?k=Tree+of+Knowledge+Victoria+Chang)
+**Author:** Victoria Chang\
+**Chosen by:** TIME, 100 Must-Read Books\
+**Points:** 69.9 (rank 251 of 262, 1 source)
 
 ## Religion (4) {#kind-religion}
 
-### Braving the Truth: Essential Essays for Reckoning with and Reimagining Faith {#book-braving-the-truth}
+### [Braving the Truth: Essential Essays for Reckoning with and Reimagining Faith](https://www.amazon.com/s?k=Braving+the+Truth+Rachel+Held+Evans) {#book-braving-the-truth}
 
 Essays on Christian faith.
 
-**Author:** Rachel Held Evans
-
-**Chosen by:** Publishers Weekly, Religion
-
-**Points:** 73.3, from 1 source; place 93 of 262
-
+**Author:** Rachel Held Evans\
+**Chosen by:** Publishers Weekly, Religion\
+**Points:** 73.3 (rank 93 of 262, 1 source)\
 **Publisher:** HarperOne
 
-[Search Amazon for Braving the Truth by Rachel Held Evans](https://www.amazon.com/s?k=Braving+the+Truth+Rachel+Held+Evans)
+### [The Final Solution to the Jewish Question: A Love Story for the Living](https://www.amazon.com/s?k=The+Final+Solution+to+the+Jewish+Question+Dara+Horn) {#book-the-final-solution-to-the-jewish-question}
 
-### The Final Solution to the Jewish Question: A Love Story for the Living {#book-the-final-solution-to-the-jewish-question}
+The Final Solution to the Jewish Question: A Love Story for the Living is a non-fiction book by American essayist and novelist Dara Horn. It was published on September 1, 2026, by Avid Reader press, an imprint of Simon & Schuster. It is a collection of interconnected essays combining personal reflection, historical analysis and observations spanning the representation of Jewish tradition in public discourse throughout history and the question of how education might more effectively address antisemitism. ([Wikipedia](https://en.wikipedia.org/wiki/The_Final_Solution_to_the_Jewish_Question))
 
-The Final Solution to the Jewish Question: A Love Story for the Living is a non-fiction book by American essayist and novelist Dara Horn. It was published on September 1, 2026, by Avid Reader press, an imprint of Simon & Schuster. It is a collection of interconnected essays combining personal reflection, historical analysis and observations spanning the representation of Jewish tradition in public discourse throughout history and the question of how education might more effectively address antisemitism. (From [Wikipedia: The Final Solution to the Jewish Question](https://en.wikipedia.org/wiki/The_Final_Solution_to_the_Jewish_Question), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
-
-**Author:** Dara Horn
-
-**Chosen by:** Publishers Weekly, Religion
-
-**Points:** 73.3, from 1 source; place 116 of 262
-
+**Author:** Dara Horn\
+**Chosen by:** Publishers Weekly, Religion\
+**Points:** 73.3 (rank 116 of 262, 1 source)\
 **Publisher:** Avid Reader
 
-[Search Amazon for The Final Solution to the Jewish Question by Dara Horn](https://www.amazon.com/s?k=The+Final+Solution+to+the+Jewish+Question+Dara+Horn)
-
-### Pretend You Believe: How to Enter Religion {#book-pretend-you-believe}
+### [Pretend You Believe: How to Enter Religion](https://www.amazon.com/s?k=Pretend+You+Believe+Noa+Kushner) {#book-pretend-you-believe}
 
 Jewish practice and belief.
 
-**Author:** Noa Kushner
-
-**Chosen by:** Publishers Weekly, Religion
-
-**Points:** 73.3, from 1 source; place 164 of 262
-
+**Author:** Noa Kushner\
+**Chosen by:** Publishers Weekly, Religion\
+**Points:** 73.3 (rank 164 of 262, 1 source)\
 **Publisher:** Schocken
 
-[Search Amazon for Pretend You Believe by Noa Kushner](https://www.amazon.com/s?k=Pretend+You+Believe+Noa+Kushner)
-
-### We Mend with Gold: An Immigrant Daughter’s Reckoning with American Christianity {#book-we-mend-with-gold}
+### [We Mend with Gold: An Immigrant Daughter’s Reckoning with American Christianity](https://www.amazon.com/s?k=We+Mend+with+Gold+Kristin+T.+Lee) {#book-we-mend-with-gold}
 
 Immigration and American Christianity.
 
-**Author:** Kristin T. Lee
-
-**Chosen by:** Publishers Weekly, Religion
-
-**Points:** 73.3, from 1 source; place 193 of 262
-
+**Author:** Kristin T. Lee\
+**Chosen by:** Publishers Weekly, Religion\
+**Points:** 73.3 (rank 193 of 262, 1 source)\
 **Publisher:** Broadleaf
-
-[Search Amazon for We Mend with Gold by Kristin T. Lee](https://www.amazon.com/s?k=We+Mend+with+Gold+Kristin+T.+Lee)
 
 ## Romance (6) {#kind-romance}
 
-### Bad Words {#book-bad-words}
+### [Bad Words](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson) {#book-bad-words}
 
 A novelist and a critic.
 
-**Author:** Ríoghnach Robinson
-
-**Chosen by:** Publishers Weekly, Romance
-
-**Points:** 73.3, from 1 source; place 90 of 262
-
+**Author:** Ríoghnach Robinson\
+**Chosen by:** Publishers Weekly, Romance\
+**Points:** 73.3 (rank 90 of 262, 1 source)\
 **Publisher:** St. Martin’s
 
-[Search Amazon for Bad Words by Ríoghnach Robinson](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson)
-
-### Enemies to Lovers {#book-enemies-to-lovers}
+### [Enemies to Lovers](https://www.amazon.com/s?k=Enemies+to+Lovers+Alisha+Rai) {#book-enemies-to-lovers}
 
 Road trip comedy.
 
-**Author:** Alisha Rai
-
-**Chosen by:** Publishers Weekly, Romance
-
-**Points:** 73.3, from 1 source; place 111 of 262
-
+**Author:** Alisha Rai\
+**Chosen by:** Publishers Weekly, Romance\
+**Points:** 73.3 (rank 111 of 262, 1 source)\
 **Publisher:** Avon
 
-[Search Amazon for Enemies to Lovers by Alisha Rai](https://www.amazon.com/s?k=Enemies+to+Lovers+Alisha+Rai)
-
-### How to Kill a Guy in 10 Dates {#book-how-to-kill-a-guy-in-10-dates}
+### [How to Kill a Guy in 10 Dates](https://www.amazon.com/s?k=How+to+Kill+a+Guy+in+10+Dates+Shailee+Thompson) {#book-how-to-kill-a-guy-in-10-dates}
 
 Dating and danger.
 
-**Author:** Shailee Thompson
-
-**Chosen by:** Publishers Weekly, Romance
-
-**Points:** 73.3, from 1 source; place 125 of 262
-
+**Author:** Shailee Thompson\
+**Chosen by:** Publishers Weekly, Romance\
+**Points:** 73.3 (rank 125 of 262, 1 source)\
 **Publisher:** Gallery
 
-[Search Amazon for How to Kill a Guy in 10 Dates by Shailee Thompson](https://www.amazon.com/s?k=How+to+Kill+a+Guy+in+10+Dates+Shailee+Thompson)
-
-### The Jezebel List {#book-the-jezebel-list}
+### [The Jezebel List](https://www.amazon.com/s?k=The+Jezebel+List+Alisa+Dean) {#book-the-jezebel-list}
 
 Growing up in a strict religious home.
 
-**Author:** Alisa Dean
-
-**Chosen by:** Publishers Weekly, Romance
-
-**Points:** 73.3, from 1 source; place 131 of 262
-
+**Author:** Alisa Dean\
+**Chosen by:** Publishers Weekly, Romance\
+**Points:** 73.3 (rank 131 of 262, 1 source)\
 **Publisher:** Alcove
 
-[Search Amazon for The Jezebel List by Alisa Dean](https://www.amazon.com/s?k=The+Jezebel+List+Alisa+Dean)
-
-### Score {#book-score}
+### [Score](https://www.amazon.com/s?k=Score+Kennedy+Ryan) {#book-score}
 
 Contemporary romance.
 
-**Author:** Kennedy Ryan
-
-**Chosen by:** Publishers Weekly, Romance
-
-**Points:** 73.3, from 1 source; place 173 of 262
-
+**Author:** Kennedy Ryan\
+**Chosen by:** Publishers Weekly, Romance\
+**Points:** 73.3 (rank 173 of 262, 1 source)\
 **Publisher:** Forever
 
-[Search Amazon for Score by Kennedy Ryan](https://www.amazon.com/s?k=Score+Kennedy+Ryan)
-
-### You & Me and You & Me and You & Me {#book-you-me-and-you-me-and-you-me}
+### [You & Me and You & Me and You & Me](https://www.amazon.com/s?k=You+%26+Me+and+You+%26+Me+and+You+%26+Me+Josie+Lloyd+and+Emlyn+Rees) {#book-you-me-and-you-me-and-you-me}
 
 A married couple revisits the past through cassette tapes.
 
-**Author:** Josie Lloyd and Emlyn Rees
-
-**Chosen by:** Publishers Weekly, Romance
-
-**Points:** 73.3, from 1 source; place 202 of 262
-
+**Author:** Josie Lloyd and Emlyn Rees\
+**Chosen by:** Publishers Weekly, Romance\
+**Points:** 73.3 (rank 202 of 262, 1 source)\
 **Publisher:** Putnam
-
-[Search Amazon for You & Me and You & Me and You & Me by Josie Lloyd and Emlyn Rees](https://www.amazon.com/s?k=You+%26+Me+and+You+%26+Me+and+You+%26+Me+Josie+Lloyd+and+Emlyn+Rees)
 
 ## Science Fiction, Fantasy and Horror (8) {#kind-science-fiction-fantasy-and-horror}
 
-### Mazywood {#book-mazywood}
+### [Mazywood](https://www.amazon.com/s?k=Mazywood+Tananarive+Due) {#book-mazywood}
 
 Black actors and historical horror.
 
-**Author:** Tananarive Due
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror; TIME, 100 Must-Read Books
-
-**Points:** 143.3, from 2 sources; place 30 of 262
-
+**Author:** Tananarive Due\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror; TIME, 100 Must-Read Books\
+**Points:** 143.3 (rank 30 of 262, 2 sources)\
 **Publisher:** Saga
 
-[Search Amazon for Mazywood by Tananarive Due](https://www.amazon.com/s?k=Mazywood+Tananarive+Due)
-
-### As You Wake, Break the Shell {#book-as-you-wake-break-the-shell}
+### [As You Wake, Break the Shell](https://www.amazon.com/s?k=As+You+Wake%2C+Break+the+Shell+Becky+Chambers) {#book-as-you-wake-break-the-shell}
 
 Space travel and alien contact.
 
-**Author:** Becky Chambers
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 87 of 262
-
+**Author:** Becky Chambers\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 87 of 262, 1 source)\
 **Publisher:** Harper Voyager
 
-[Search Amazon for As You Wake, Break the Shell by Becky Chambers](https://www.amazon.com/s?k=As+You+Wake%2C+Break+the+Shell+Becky+Chambers)
-
-### Defy the Dusk {#book-defy-the-dusk}
+### [Defy the Dusk](https://www.amazon.com/s?k=Defy+the+Dusk+Danielle+L.+Jensen) {#book-defy-the-dusk}
 
 Postapocalyptic desert fantasy.
 
-**Author:** Danielle L. Jensen
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 105 of 262
-
+**Author:** Danielle L. Jensen\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 105 of 262, 1 source)\
 **Publisher:** Del Rey
 
-[Search Amazon for Defy the Dusk by Danielle L. Jensen](https://www.amazon.com/s?k=Defy+the+Dusk+Danielle+L.+Jensen)
-
-### Honeysuckle {#book-honeysuckle}
+### [Honeysuckle](https://www.amazon.com/s?k=Honeysuckle+Bar+Fridman-Tell) {#book-honeysuckle}
 
 Welsh folklore.
 
-**Author:** Bar Fridman-Tell
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 123 of 262
-
+**Author:** Bar Fridman-Tell\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 123 of 262, 1 source)\
 **Publisher:** Bloomsbury
 
-[Search Amazon for Honeysuckle by Bar Fridman-Tell](https://www.amazon.com/s?k=Honeysuckle+Bar+Fridman-Tell)
-
-### Palaces of the Crow {#book-palaces-of-the-crow}
+### [Palaces of the Crow](https://www.amazon.com/s?k=Palaces+of+the+Crow+Ray+Nayler) {#book-palaces-of-the-crow}
 
 Speculative survival story.
 
-**Author:** Ray Nayler
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 157 of 262
-
+**Author:** Ray Nayler\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 157 of 262, 1 source)\
 **Publisher:** MCD
 
-[Search Amazon for Palaces of the Crow by Ray Nayler](https://www.amazon.com/s?k=Palaces+of+the+Crow+Ray+Nayler)
-
-### Persona {#book-persona}
+### [Persona](https://www.amazon.com/s?k=Persona+Aoife+Josie+Clements) {#book-persona}
 
 Online identity and agoraphobia.
 
-**Author:** Aoife Josie Clements
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 162 of 262
-
+**Author:** Aoife Josie Clements\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 162 of 262, 1 source)\
 **Publisher:** Littlepuss
 
-[Search Amazon for Persona by Aoife Josie Clements](https://www.amazon.com/s?k=Persona+Aoife+Josie+Clements)
-
-### The Poet Empress {#book-the-poet-empress}
+### [The Poet Empress](https://www.amazon.com/s?k=The+Poet+Empress+Shen+Tao) {#book-the-poet-empress}
 
 Dark fantasy and poetry.
 
-**Author:** Shen Tao
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 163 of 262
-
+**Author:** Shen Tao\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 163 of 262, 1 source)\
 **Publisher:** Bramble
 
-[Search Amazon for The Poet Empress by Shen Tao](https://www.amazon.com/s?k=The+Poet+Empress+Shen+Tao)
-
-### To Bewitch a Hunter {#book-to-bewitch-a-hunter}
+### [To Bewitch a Hunter](https://www.amazon.com/s?k=To+Bewitch+a+Hunter+Luciano+Lamberti) {#book-to-bewitch-a-hunter}
 
 Kidnapping and horror.
 
-**Author:** Luciano Lamberti
-
-**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror
-
-**Points:** 73.3, from 1 source; place 187 of 262
-
-**Publisher:** HarperVia
-
+**Author:** Luciano Lamberti\
+**Chosen by:** Publishers Weekly, Science Fiction, Fantasy and Horror\
+**Points:** 73.3 (rank 187 of 262, 1 source)\
+**Publisher:** HarperVia\
 **Translation:** from the Spanish by Frank Wynne
-
-[Search Amazon for To Bewitch a Hunter by Luciano Lamberti](https://www.amazon.com/s?k=To+Bewitch+a+Hunter+Luciano+Lamberti)
 
 ## Young Adult (15) {#kind-young-adult}
 
-### As I Dream of You {#book-as-i-dream-of-you}
+### [As I Dream of You](https://www.amazon.com/s?k=As+I+Dream+of+You+Jennifer+Lee) {#book-as-i-dream-of-you}
 
 Graphic novel about grief after a relationship loss.
 
-**Author:** Jennifer Lee
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 86 of 262
-
+**Author:** Jennifer Lee\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Contributors:** Illustrated by LeUyen Pham\
+**Points:** 73.3 (rank 86 of 262, 1 source)\
 **Publisher:** First Second
 
-**Contributors:** Illustrated by LeUyen Pham
-
-[Search Amazon for As I Dream of You by Jennifer Lee](https://www.amazon.com/s?k=As+I+Dream+of+You+Jennifer+Lee)
-
-### Beth Is Dead {#book-beth-is-dead}
+### [Beth Is Dead](https://www.amazon.com/s?k=Beth+Is+Dead+Katie+Bernet) {#book-beth-is-dead}
 
 Modern mystery inspired by Little Women.
 
-**Author:** Katie Bernet
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 92 of 262
-
+**Author:** Katie Bernet\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 92 of 262, 1 source)\
 **Publisher:** S&S/Barley
 
-[Search Amazon for Beth Is Dead by Katie Bernet](https://www.amazon.com/s?k=Beth+Is+Dead+Katie+Bernet)
-
-### Call of the Dragon {#book-call-of-the-dragon}
+### [Call of the Dragon](https://www.amazon.com/s?k=Call+of+the+Dragon+Natasha+Bowen) {#book-call-of-the-dragon}
 
 African mythology-inspired fantasy about a priestess.
 
-**Author:** Natasha Bowen
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 95 of 262
-
+**Author:** Natasha Bowen\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 95 of 262, 1 source)\
 **Publisher:** Random House
 
-[Search Amazon for Call of the Dragon by Natasha Bowen](https://www.amazon.com/s?k=Call+of+the+Dragon+Natasha+Bowen)
-
-### The Celestial Seas {#book-the-celestial-seas}
+### [The Celestial Seas](https://www.amazon.com/s?k=The+Celestial+Seas+T.A.+Chan) {#book-the-celestial-seas}
 
 Space adventure involving a captain's quest for revenge.
 
-**Author:** T.A. Chan
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 98 of 262
-
+**Author:** T.A. Chan\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 98 of 262, 1 source)\
 **Publisher:** Viking
 
-[Search Amazon for The Celestial Seas by T.A. Chan](https://www.amazon.com/s?k=The+Celestial+Seas+T.A.+Chan)
-
-### Children of Owl {#book-children-of-owl}
+### [Children of Owl](https://www.amazon.com/s?k=Children+of+Owl+Darcie+Little+Badger) {#book-children-of-owl}
 
 Lipan Apache mythology and protecting one's home.
 
-**Author:** Darcie Little Badger
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 101 of 262
-
+**Author:** Darcie Little Badger\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Contributors:** Illustrated by Abigail Rajunov\
+**Points:** 73.3 (rank 101 of 262, 1 source)\
 **Publisher:** Levine Querido
 
-**Contributors:** Illustrated by Abigail Rajunov
-
-[Search Amazon for Children of Owl by Darcie Little Badger](https://www.amazon.com/s?k=Children+of+Owl+Darcie+Little+Badger)
-
-### An Expanse of Blue {#book-an-expanse-of-blue}
+### [An Expanse of Blue](https://www.amazon.com/s?k=An+Expanse+of+Blue+Kauakanilehua+M%C4%81hoe+Adams) {#book-an-expanse-of-blue}
 
 Verse novel about family and Native Hawaiian identity.
 
-**Author:** Kauakanilehua Māhoe Adams
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 112 of 262
-
+**Author:** Kauakanilehua Māhoe Adams\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 112 of 262, 1 source)\
 **Publisher:** Heartdrum
 
-[Search Amazon for An Expanse of Blue by Kauakanilehua Māhoe Adams](https://www.amazon.com/s?k=An+Expanse+of+Blue+Kauakanilehua+M%C4%81hoe+Adams)
-
-### Few Blue Skies {#book-few-blue-skies}
+### [Few Blue Skies](https://www.amazon.com/s?k=Few+Blue+Skies+Carolina+Ixta) {#book-few-blue-skies}
 
 Young people challenge corporate environmental harm.
 
-**Author:** Carolina Ixta
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 114 of 262
-
+**Author:** Carolina Ixta\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 114 of 262, 1 source)\
 **Publisher:** Quill Tree
 
-[Search Amazon for Few Blue Skies by Carolina Ixta](https://www.amazon.com/s?k=Few+Blue+Skies+Carolina+Ixta)
-
-### The Fight of Our Lives: AIDS in America {#book-the-fight-of-our-lives}
+### [The Fight of Our Lives: AIDS in America](https://www.amazon.com/s?k=The+Fight+of+Our+Lives+Gabriel+Duckels+and+David+Levithan) {#book-the-fight-of-our-lives}
 
 History of the American AIDS epidemic.
 
-**Author:** Gabriel Duckels and David Levithan
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 115 of 262
-
+**Author:** Gabriel Duckels and David Levithan\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 115 of 262, 1 source)\
 **Publisher:** Knopf
 
-[Search Amazon for The Fight of Our Lives by Gabriel Duckels and David Levithan](https://www.amazon.com/s?k=The+Fight+of+Our+Lives+Gabriel+Duckels+and+David+Levithan)
-
-### Queen of Faces {#book-queen-of-faces}
+### [Queen of Faces](https://www.amazon.com/s?k=Queen+of+Faces+Petra+Lord) {#book-queen-of-faces}
 
 Fantasy of body, identity and war.
 
-**Author:** Petra Lord
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 167 of 262
-
+**Author:** Petra Lord\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 167 of 262, 1 source)\
 **Publisher:** Holt
 
-[Search Amazon for Queen of Faces by Petra Lord](https://www.amazon.com/s?k=Queen+of+Faces+Petra+Lord)
-
-### A Scar Like a River {#book-a-scar-like-a-river}
+### [A Scar Like a River](https://www.amazon.com/s?k=A+Scar+Like+a+River+Lisa+Graff) {#book-a-scar-like-a-river}
 
 Family abuse, trauma and healing.
 
-**Author:** Lisa Graff
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 171 of 262
-
+**Author:** Lisa Graff\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 171 of 262, 1 source)\
 **Publisher:** Little, Brown/Ottaviano
 
-[Search Amazon for A Scar Like a River by Lisa Graff](https://www.amazon.com/s?k=A+Scar+Like+a+River+Lisa+Graff)
-
-### Thornbird {#book-thornbird}
+### [Thornbird](https://www.amazon.com/s?k=Thornbird+E.+Kennedy) {#book-thornbird}
 
 Thriller about the family of a convicted killer.
 
-**Author:** E. Kennedy
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 186 of 262
-
+**Author:** E. Kennedy\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 186 of 262, 1 source)\
 **Publisher:** Delacorte
 
-[Search Amazon for Thornbird by E. Kennedy](https://www.amazon.com/s?k=Thornbird+E.+Kennedy)
-
-### Traitors’ Nest {#book-traitors-nest}
+### [Traitors’ Nest](https://www.amazon.com/s?k=Traitors%E2%80%99+Nest+Frances+Hardinge) {#book-traitors-nest}
 
 Medieval fantasy about a dangerous supernatural contest.
 
-**Author:** Frances Hardinge
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 188 of 262
-
+**Author:** Frances Hardinge\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 188 of 262, 1 source)\
 **Publisher:** Amulet
 
-[Search Amazon for Traitors’ Nest by Frances Hardinge](https://www.amazon.com/s?k=Traitors%E2%80%99+Nest+Frances+Hardinge)
-
-### Wake Now in the Fire {#book-wake-now-in-the-fire}
+### [Wake Now in the Fire](https://www.amazon.com/s?k=Wake+Now+in+the+Fire+Jarrett+Dapier) {#book-wake-now-in-the-fire}
 
 Graphic novel about students resisting book censorship.
 
-**Author:** Jarrett Dapier
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 192 of 262
-
+**Author:** Jarrett Dapier\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Contributors:** Illustrated by AJ Dungo\
+**Points:** 73.3 (rank 192 of 262, 1 source)\
 **Publisher:** Ten Speed Graphic
 
-**Contributors:** Illustrated by AJ Dungo
-
-[Search Amazon for Wake Now in the Fire by Jarrett Dapier](https://www.amazon.com/s?k=Wake+Now+in+the+Fire+Jarrett+Dapier)
-
-### Where You’ll Find Us {#book-where-you-ll-find-us}
+### [Where You’ll Find Us](https://www.amazon.com/s?k=Where+You%E2%80%99ll+Find+Us+Jen+St.+Jude) {#book-where-you-ll-find-us}
 
 Queer identity, refuge and magical realism.
 
-**Author:** Jen St. Jude
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 196 of 262
-
+**Author:** Jen St. Jude\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 196 of 262, 1 source)\
 **Publisher:** Bloomsbury
 
-[Search Amazon for Where You’ll Find Us by Jen St. Jude](https://www.amazon.com/s?k=Where+You%E2%80%99ll+Find+Us+Jen+St.+Jude)
-
-### Words Spoken True {#book-words-spoken-true}
+### [Words Spoken True](https://www.amazon.com/s?k=Words+Spoken+True+Anne+Broyles) {#book-words-spoken-true}
 
 Historical novel about Cherokee forced removal.
 
-**Author:** Anne Broyles
-
-**Chosen by:** Publishers Weekly, Young Adult
-
-**Points:** 73.3, from 1 source; place 200 of 262
-
+**Author:** Anne Broyles\
+**Chosen by:** Publishers Weekly, Young Adult\
+**Points:** 73.3 (rank 200 of 262, 1 source)\
 **Publisher:** Scholastic Press
-
-[Search Amazon for Words Spoken True by Anne Broyles](https://www.amazon.com/s?k=Words+Spoken+True+Anne+Broyles)
 
 ## Appendix A: Books by Title {#appendix-a}
 
