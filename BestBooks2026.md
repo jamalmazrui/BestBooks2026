@@ -4,7 +4,7 @@ subtitle: "A Directory of 262 Books Chosen by Year-End Lists of 2026, Ranked by 
 description: "The books chosen by qualifying year-end best-books lists of 2026, ranked by points under written criteria, grouped by kind of book, with indexes by title and by writer."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.6.1"
+version: "v1.7.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,7 +15,7 @@ keywords:
   - accessible reading guide
 ---
 
-Version 1.6.1, December 2026
+Version 1.7.0, December 2026
 
 ## Introduction {#introduction}
 
@@ -25,7 +25,7 @@ The guide is intended to help you discover books and decide what to read next. I
 
 Coverage: 262 books from 6 publications across 20 lists. Dated format evidence is included for 20 books; other books have not been checked for formats in this guide.
 
-Books are grouped by kind, with the kinds in alphabetical order. Within each kind, the books come in ranked order, highest first. Under each title come its details: **Author**, **Chosen by**, **Points**, and then, when known, **Earlier English edition**, **Publisher**, **Subtitle**, **Topic**, **Translation** and **Contributors**. Each entry ends with a link that searches Amazon for the book; the search shows whatever editions Amazon has, which may or may not include an e-book or audiobook. Illustrated books and comics may rely heavily on visual content; check the particular edition for accessibility. For some books, **Listed formats** and a dated source link identify formats recorded by a publisher or library. Formats can vary by country. A listing does not establish availability to you, compatibility with a screen reader, or the accessibility of illustrations. No listing here means unknown. Appendixes list every book by title and every writer by surname. Titles ignore a leading "A", "An" or "The"; all sorting ignores case.
+Books are grouped by kind, with the kinds in alphabetical order. Within each kind, the books come in ranked order, highest first. Each heading gives the title and, after a colon, any subtitle. The first paragraph says what the book is about: the opening of its English Wikipedia article when it has one, with a link to the article, or else a short description written for this guide. Then come its details: **Author**, **Chosen by**, **Points**, and then, when known, **Earlier English edition**, **Publisher**, **Translation** and **Contributors**. Each entry ends with a link that searches Amazon for the book; the search shows whatever editions Amazon has, which may or may not include an e-book or audiobook. Illustrated books and comics may rely heavily on visual content; check the particular edition for accessibility. For some books, **Listed formats** and a dated source link identify formats recorded by a publisher or library. Formats can vary by country. A listing does not establish availability to you, compatibility with a screen reader, or the accessibility of illustrations. No listing here means unknown. Appendixes list every book by title and every writer by surname. Titles ignore a leading "A", "An" or "The"; all sorting ignores case.
 
 BestBooks2026.db is the companion database for DbDo, distributed through the [BestBooks2026 in the DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/#db-bestbooks2026), for searching, sorting and keeping a reading list.
 
@@ -218,6 +218,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### The Abyss of Oblivion {#book-the-abyss-of-oblivion}
 
+Historical memory and recovery of victims of Franco's regime.
+
 **Author:** Paco Roca and Rodrigo Terrasa
 
 **Chosen by:** Publishers Weekly, Comics
@@ -226,13 +228,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Fantagraphics
 
-**Topic:** Historical memory and recovery of victims of Franco's regime
-
 **Translation:** from the Spanish by Andrea Rosenberg
 
 [Search Amazon for The Abyss of Oblivion by Paco Roca and Rodrigo Terrasa](https://www.amazon.com/s?k=The+Abyss+of+Oblivion+Paco+Roca+and+Rodrigo+Terrasa)
 
-### Bury Me Already (It’s Nice Down Here) {#book-bury-me-already-it-s-nice-down-here}
+### Bury Me Already (It’s Nice Down Here): Comics on Pregnancy and Parenting {#book-bury-me-already-it-s-nice-down-here}
+
+Graphic memoir of pregnancy and parenthood.
 
 **Author:** Julia Wertz
 
@@ -242,13 +244,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Black Dog & Leventhal
 
-**Subtitle:** Comics on Pregnancy and Parenting
-
-**Topic:** Graphic memoir of pregnancy and parenthood
-
 [Search Amazon for Bury Me Already (It’s Nice Down Here) by Julia Wertz](https://www.amazon.com/s?k=Bury+Me+Already+%28It%E2%80%99s+Nice+Down+Here%29+Julia+Wertz)
 
 ### The Case of David Zimmerman {#book-the-case-of-david-zimmerman}
+
+Graphic novel about identity and body swapping.
 
 **Author:** Lucas Harari and Arthur Harari
 
@@ -258,13 +258,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Arsenal Pulp
 
-**Topic:** Graphic novel about identity and body swapping
-
 **Translation:** from the French by David Homel
 
 [Search Amazon for The Case of David Zimmerman by Lucas Harari and Arthur Harari](https://www.amazon.com/s?k=The+Case+of+David+Zimmerman+Lucas+Harari+and+Arthur+Harari)
 
 ### Charity and Sylvia {#book-charity-and-sylvia}
+
+Graphic history of a lesbian couple in early Vermont.
 
 **Author:** Tillie Walden
 
@@ -274,11 +274,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Drawn & Quarterly
 
-**Topic:** Graphic history of a lesbian couple in early Vermont
-
 [Search Amazon for Charity and Sylvia by Tillie Walden](https://www.amazon.com/s?k=Charity+and+Sylvia+Tillie+Walden)
 
 ### The Nightingales {#book-the-nightingales}
+
+Graphic novel about friendship during the AIDS crisis.
 
 **Author:** Emil Wilson
 
@@ -288,13 +288,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Avid Reader
 
-**Topic:** Graphic novel about friendship during the AIDS crisis
-
 [Search Amazon for The Nightingales by Emil Wilson](https://www.amazon.com/s?k=The+Nightingales+Emil+Wilson)
 
 ## Fiction (87) {#kind-fiction}
 
 ### The Disappearers {#book-the-disappearers}
+
+The Disappearers is a 2026 novel by Jamaican writer Marlon James, published in the UK by Hamish Hamilton and in the United States by Riverhead Books. It is his sixth novel overall and the first since 2015's A Brief History of Seven Killings to be set in Jamaica. The Disappearers focuses on a group of gay men in Jamaica in the 1980s. (From [Wikipedia: The Disappearers](https://en.wikipedia.org/wiki/The_Disappearers), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Marlon James
 
@@ -304,8 +304,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Riverhead
 
-**Topic:** Queer life and violence in Jamaica
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for The Disappearers by Marlon James](https://www.penguinrandomhouse.com/books/742603/the-disappearers-by-marlon-james/) (checked 16 December 2026)
@@ -313,6 +311,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for The Disappearers by Marlon James](https://www.amazon.com/s?k=The+Disappearers+Marlon+James)
 
 ### Transcription {#book-transcription}
+
+Transcription is a 2026 novel by Ben Lerner, published by Farrar, Straus and Giroux. It follows a 45-year-old man as he interviews his mentor shortly before the mentor’s death, and events that follow. (From [Wikipedia: Transcription](https://en.wikipedia.org/wiki/Transcription_(Lerner_novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Ben Lerner
 
@@ -322,8 +322,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Topic:** An interview without a recorder becomes a meditation on friendship, memory and technology
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for Transcription by Ben Lerner](https://catalog.freelibrary.org/Record/2823123/Versions) (checked 16 December 2026)
@@ -331,6 +329,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for Transcription by Ben Lerner](https://www.amazon.com/s?k=Transcription+Ben+Lerner)
 
 ### Cool Machine {#book-cool-machine}
+
+Cool Machine is the third novel in Colson Whitehead's Harlem Trilogy series. It was released by Doubleday on July 21, 2026. (From [Wikipedia: Cool Machine](https://en.wikipedia.org/wiki/Cool_Machine), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Colson Whitehead
 
@@ -340,8 +340,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Doubleday
 
-**Topic:** The final Harlem Trilogy novel, set in 1980s New York
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for Cool Machine by Colson Whitehead](https://www.penguinrandomhouse.com/books/742026/cool-machine-by-colson-whitehead/) (checked 16 December 2026)
@@ -349,6 +347,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for Cool Machine by Colson Whitehead](https://www.amazon.com/s?k=Cool+Machine+Colson+Whitehead)
 
 ### Switzy {#book-switzy}
+
+Switzy is a 2026 novel by American writer Emma Cline, published in the UK by Chatto & Windus. Well received by critics, it was on the longlist for the 2026 Booker Prize. (From [Wikipedia: Switzy](https://en.wikipedia.org/wiki/Switzy), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Emma Cline
 
@@ -358,8 +358,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House
 
-**Topic:** Aging, memory and strained family ties
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for Switzy by Emma Cline](https://www.penguinrandomhouse.com/books/717336/switzy-by-emma-cline/) (checked 16 December 2026)
@@ -367,6 +365,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for Switzy by Emma Cline](https://www.amazon.com/s?k=Switzy+Emma+Cline)
 
 ### American Hagwon {#book-american-hagwon}
+
+Korean diaspora and education.
 
 **Author:** Min Jin Lee
 
@@ -376,8 +376,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Cardinal
 
-**Topic:** Korean diaspora and education
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for American Hagwon by Min Jin Lee](https://www.hachettebookgroup.com/titles/min-jin-lee/american-hagwon/9781538752036/) (checked 16 December 2026)
@@ -386,13 +384,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### Kin {#book-kin}
 
+Family ties and childhood needs.
+
 **Author:** Tayari Jones
 
 **Chosen by:** ABC Arts (Australia), Best Books of 2026; TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 9; The Independent, 18 Best Books of 2026
 
 **Points:** 241.7, from 3 sources; place 10 of 262
-
-**Topic:** Family ties and childhood needs
 
 **Listed formats:** E-book; audiobook download; large print
 
@@ -402,6 +400,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### A Tender Age {#book-a-tender-age}
 
+An eleven-year-old son of Korean immigrants confronts guilt and belonging in the summer of 1976.
+
 **Author:** Chang-rae Lee
 
 **Chosen by:** Publishers Weekly, Fiction; TIME, 100 Must-Read Books; The New Yorker, The Essential Reads
@@ -409,8 +409,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 **Points:** 218.3, from 3 sources; place 12 of 262
 
 **Publisher:** Riverhead
-
-**Topic:** An eleven-year-old son of Korean immigrants confronts guilt and belonging in the summer of 1976
 
 **Listed formats:** E-book; audiobook download; large print
 
@@ -420,6 +418,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### The Palm House {#book-the-palm-house}
 
+Longtime friendship, grief and work in London’s literary world.
+
 **Author:** Gwendoline Riley
 
 **Chosen by:** Publishers Weekly, Top 10; The New Yorker, The Essential Reads
@@ -427,8 +427,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 **Points:** 173.5, from 2 sources; place 13 of 262
 
 **Publisher:** New York Review Books
-
-**Topic:** Longtime friendship, grief and work in London’s literary world
 
 **Listed formats:** E-book
 
@@ -438,6 +436,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### Public Access Afterworld {#book-public-access-afterworld}
 
+The mystery of David Sawyer.
+
 **Author:** Jane Schoenbrun
 
 **Chosen by:** Publishers Weekly, Top 10; TIME, 100 Must-Read Books
@@ -446,11 +446,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Hogarth
 
-**Topic:** The mystery of David Sawyer
-
 [Search Amazon for Public Access Afterworld by Jane Schoenbrun](https://www.amazon.com/s?k=Public+Access+Afterworld+Jane+Schoenbrun)
 
 ### The Hill {#book-the-hill}
+
+Childhood, political activism and an imprisoned parent.
 
 **Author:** Harriet Clark
 
@@ -460,8 +460,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Topic:** Childhood, political activism and an imprisoned parent
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for The Hill by Harriet Clark](https://www.hachette.co.uk/titles/harriet-clark/the-hill/9781399766388/) (checked 16 December 2026)
@@ -470,17 +468,19 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### Brawler {#book-brawler}
 
+Short stories about conflict and resilience.
+
 **Author:** Lauren Groff
 
 **Chosen by:** TIME, 100 Must-Read Books; The Independent, 18 Best Books of 2026
 
 **Points:** 144.9, from 2 sources; place 21 of 262
 
-**Topic:** Short stories about conflict and resilience
-
 [Search Amazon for Brawler by Lauren Groff](https://www.amazon.com/s?k=Brawler+Lauren+Groff)
 
 ### Good People {#book-good-people}
+
+Good People is a 2026 debut novel by Afghan American author Patmeena Sabit. Published by Crown in the United States and Virago in the United Kingdom, the novel centers on the Sharaf family, Afghan refugees who have achieved the American dream in Northern Virginia, and the suspicious death of their eldest daughter, Zorah. The narrative is told through voices of neighbors, friends, journalists, and investigators assembling a fractured portrait of the family and the tragedy that befalls them. (From [Wikipedia: Good People](https://en.wikipedia.org/wiki/Good_People_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Patmeena Sabit
 
@@ -490,8 +490,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Virago
 
-**Topic:** A tragedy exposes tensions around belonging and prejudice in an Afghan American family
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for Good People by Patmeena Sabit](https://www.penguinrandomhouse.com/books/777077/good-people-by-patmeena-sabit/) (checked 16 December 2026)
@@ -499,6 +497,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for Good People by Patmeena Sabit](https://www.amazon.com/s?k=Good+People+Patmeena+Sabit)
 
 ### Half His Age {#book-half-his-age}
+
+Half His Age is the second book and first novel by Jennette McCurdy. It was published by Ballantine Books on January 20, 2026. The novel follows Waldo, a 17-year-old high school student, as she becomes involved in a relationship with her teacher, Mr. Korgy. McCurdy has described the novel as an exploration of female rage, power, and desire, drawing from her own experiences. (From [Wikipedia: Half His Age](https://en.wikipedia.org/wiki/Half_His_Age), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Jennette McCurdy
 
@@ -508,11 +508,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Fourth Estate
 
-**Topic:** Teenage desire and unequal power in a relationship
-
 [Search Amazon for Half His Age by Jennette McCurdy](https://www.amazon.com/s?k=Half+His+Age+Jennette+McCurdy)
 
 ### Lost Lambs {#book-lost-lambs}
+
+Satirical novel about a family in crisis.
 
 **Author:** Madeline Cash
 
@@ -520,11 +520,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 144.9, from 2 sources; place 24 of 262
 
-**Topic:** Satirical novel about a family in crisis
-
 [Search Amazon for Lost Lambs by Madeline Cash](https://www.amazon.com/s?k=Lost+Lambs+Madeline+Cash)
 
 ### May We Feed the King {#book-may-we-feed-the-king}
+
+May We Feed the King is the first novel by English poet and novelist Rebecca Perry. Published by Granta in 2026, it won the Waterstones Debut Fiction Prize that year and was one of six novels chosen for the 2026 Booker Prize shortlist. (From [Wikipedia: May We Feed the King](https://en.wikipedia.org/wiki/May_We_Feed_the_King), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Rebecca Perry
 
@@ -532,11 +532,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 144.9, from 2 sources; place 25 of 262
 
-**Topic:** Literary novel linking a curator's work and historical lives
-
 [Search Amazon for May We Feed the King by Rebecca Perry](https://www.amazon.com/s?k=May+We+Feed+the+King+Rebecca+Perry)
 
 ### Dèy {#book-dèy}
+
+Magnolia and her family.
 
 **Author:** Edwidge Danticat
 
@@ -546,11 +546,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** Magnolia and her family
-
 [Search Amazon for Dèy by Edwidge Danticat](https://www.amazon.com/s?k=D%C3%A8y+Edwidge+Danticat)
 
 ### It Will Come Back to You {#book-it-will-come-back-to-you}
+
+Interwoven stories.
 
 **Author:** Sigrid Nunez
 
@@ -560,11 +560,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Riverhead
 
-**Topic:** Interwoven stories
-
 [Search Amazon for It Will Come Back to You by Sigrid Nunez](https://www.amazon.com/s?k=It+Will+Come+Back+to+You+Sigrid+Nunez)
 
 ### Life of M {#book-life-of-m}
+
+Life of M is a novel written by Rachel Cusk. It was published by Farrar, Straus and Giroux in 2026. In this story, the narrator is chronicling the life of the actress known to readers only as M. (From [Wikipedia: Life of M](https://en.wikipedia.org/wiki/Life_of_M), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Rachel Cusk
 
@@ -574,11 +574,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Topic:** Portrait of a movie star
-
 [Search Amazon for Life of M by Rachel Cusk](https://www.amazon.com/s?k=Life+of+M+Rachel+Cusk)
 
 ### The Occidental Book of the Dead {#book-the-occidental-book-of-the-dead}
+
+Conflicting accounts of a police shooting.
 
 **Author:** T. Geronimo Johnson
 
@@ -588,11 +588,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Morrow
 
-**Topic:** Conflicting accounts of a police shooting
-
 [Search Amazon for The Occidental Book of the Dead by T. Geronimo Johnson](https://www.amazon.com/s?k=The+Occidental+Book+of+the+Dead+T.+Geronimo+Johnson)
 
 ### One Leg on Earth {#book-one-leg-on-earth}
+
+One Leg on Earth is the debut novel by Nigerian author 'Pemi Aguda. It was published on May 5, 2026, by W. W. Norton & Company in the United States and by Virago in the United Kingdom. The book blends literary fiction, horror, and speculative elements to tell the story of a young woman navigating an unexpected pregnancy during a mysterious wave of suicides among expectant mothers in Lagos. (From [Wikipedia: One Leg on Earth](https://en.wikipedia.org/wiki/One_Leg_on_Earth), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** ’Pemi Aguda
 
@@ -602,11 +602,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Norton
 
-**Topic:** Nigerian literary fiction
-
 [Search Amazon for One Leg on Earth by ’Pemi Aguda](https://www.amazon.com/s?k=One+Leg+on+Earth+%E2%80%99Pemi+Aguda)
 
 ### Luna, Phoenix, Queen {#book-luna-phoenix-queen}
+
+Marriage, literary appropriation, memory and betrayal.
 
 **Author:** Julie Orringer
 
@@ -616,8 +616,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** Marriage, literary appropriation, memory and betrayal
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for Luna, Phoenix, Queen by Julie Orringer](https://www.penguinrandomhouse.com/books/805796/luna-phoenix-queen-by-julie-orringer/9798217207886/) (checked 16 December 2026)
@@ -626,17 +624,19 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### John of John {#book-john-of-john}
 
+John of John is a 2026 novel by Scottish-American author Douglas Stuart. Well received by critics, it is a finalist for the 2026 Orwell Prize for Political Fiction and the 2026 Kirkus Prize for Fiction. It was shortlisted for the 2026 Booker Prize. (From [Wikipedia: John of John](https://en.wikipedia.org/wiki/John_of_John), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
+
 **Author:** Douglas Stuart
 
 **Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 2
 
 **Points:** 98.7, from 1 source; place 37 of 262
 
-**Topic:** Homecoming on a Scottish island
-
 [Search Amazon for John of John by Douglas Stuart](https://www.amazon.com/s?k=John+of+John+Douglas+Stuart)
 
 ### Music Against the Night {#book-music-against-the-night}
+
+Two artists whose lives intersect in Moscow.
 
 **Author:** Yiyun Li
 
@@ -644,11 +644,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 97.7, from 1 source; place 41 of 262
 
-**Topic:** Two artists whose lives intersect in Moscow
-
 [Search Amazon for Music Against the Night by Yiyun Li](https://www.amazon.com/s?k=Music+Against+the+Night+Yiyun+Li)
 
 ### Yesteryear {#book-yesteryear}
+
+Yesteryear is a 2026 debut novel by Caro Claire Burke. The story follows Natalie Heller Mills, a "tradwife" social media influencer, who wakes up one day in the 19th century, where she must learn how to live without the convenience of modern society. The novel is both satire and suspense. (From [Wikipedia: Yesteryear](https://en.wikipedia.org/wiki/Yesteryear_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Caro Claire Burke
 
@@ -656,11 +656,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 95.7, from 1 source; place 43 of 262
 
-**Topic:** Domestic life and social satire
-
 [Search Amazon for Yesteryear by Caro Claire Burke](https://www.amazon.com/s?k=Yesteryear+Caro+Claire+Burke)
 
 ### Whidbey {#book-whidbey}
+
+Three women connected by a man’s murder confront abuse, revenge and justice.
 
 **Author:** T Kira Madden
 
@@ -670,8 +670,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Mariner Books
 
-**Topic:** Three women connected by a man’s murder confront abuse, revenge and justice
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for Whidbey by T Kira Madden](https://kcls.bibliocommons.com/v2/record/S82C2604230) (checked 16 December 2026)
@@ -680,17 +678,19 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 ### A Real Animal {#book-a-real-animal}
 
+A college student recovering from trauma.
+
 **Author:** Emeline Atwood
 
 **Chosen by:** TIME, 100 Must-Read Books; TIME, Top 10 Fiction, number 10
 
 **Points:** 90.7, from 1 source; place 48 of 262
 
-**Topic:** A college student recovering from trauma
-
 [Search Amazon for A Real Animal by Emeline Atwood](https://www.amazon.com/s?k=A+Real+Animal+Emeline+Atwood)
 
 ### Bastards {#book-bastards}
+
+Loss, class and survival in the US Midwest.
 
 **Author:** Nate Lippens
 
@@ -700,11 +700,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Semiotext(e)
 
-**Topic:** Loss, class and survival in the US Midwest
-
 [Search Amazon for Bastards by Nate Lippens](https://www.amazon.com/s?k=Bastards+Nate+Lippens)
 
 ### Beginning Middle End {#book-beginning-middle-end}
+
+A mother and daughter seek a new start in Sicily.
 
 **Author:** Valeria Luiselli
 
@@ -714,11 +714,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** A mother and daughter seek a new start in Sicily
-
 [Search Amazon for Beginning Middle End by Valeria Luiselli](https://www.amazon.com/s?k=Beginning+Middle+End+Valeria+Luiselli)
 
 ### The Copywriter {#book-the-copywriter}
+
+A poet navigates commercial work and creative ambition.
 
 **Author:** Daniel Poppick
 
@@ -728,11 +728,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Scribner
 
-**Topic:** A poet navigates commercial work and creative ambition
-
 [Search Amazon for The Copywriter by Daniel Poppick](https://www.amazon.com/s?k=The+Copywriter+Daniel+Poppick)
 
 ### Dad Had a Bad Day {#book-dad-had-a-bad-day}
+
+Dark comedy about work, family and tennis.
 
 **Author:** Ashton Politanoff
 
@@ -740,11 +740,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 55 of 262
 
-**Topic:** Dark comedy about work, family and tennis
-
 [Search Amazon for Dad Had a Bad Day by Ashton Politanoff](https://www.amazon.com/s?k=Dad+Had+a+Bad+Day+Ashton+Politanoff)
 
 ### The End of Everything {#book-the-end-of-everything}
+
+The End of Everything is a post-apocalyptic novel by English author M. John Harrison, first published in the UK in 2026 by Serpent's Tail. Harrison's 13th novel, it won the 2026 Booker Prize. (From [Wikipedia: The End of Everything](https://en.wikipedia.org/wiki/The_End_of_Everything_(Harrison_novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** M John Harrison
 
@@ -752,11 +752,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 56 of 262
 
-**Topic:** Speculative novel about life amid catastrophe
-
 [Search Amazon for The End of Everything by M John Harrison](https://www.amazon.com/s?k=The+End+of+Everything+M+John+Harrison)
 
 ### The Good Time {#book-the-good-time}
+
+Short stories exploring everyday and uncanny experiences.
 
 **Author:** Nell Stevens
 
@@ -764,11 +764,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 59 of 262
 
-**Topic:** Short stories exploring everyday and uncanny experiences
-
 [Search Amazon for The Good Time by Nell Stevens](https://www.amazon.com/s?k=The+Good+Time+Nell+Stevens)
 
 ### Hooked {#book-hooked}
+
+Friendship, obsession and social isolation.
 
 **Author:** Asako Yuzuki
 
@@ -776,13 +776,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 60 of 262
 
-**Topic:** Friendship, obsession and social isolation
-
 **Translation:** from the Japanese by Polly Barton
 
 [Search Amazon for Hooked by Asako Yuzuki](https://www.amazon.com/s?k=Hooked+Asako+Yuzuki)
 
 ### I Want You To Be Happy {#book-i-want-you-to-be-happy}
+
+Contemporary relationships and alienation.
 
 **Author:** Jem Calder
 
@@ -790,11 +790,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 61 of 262
 
-**Topic:** Contemporary relationships and alienation
-
 [Search Amazon for I Want You To Be Happy by Jem Calder](https://www.amazon.com/s?k=I+Want+You+To+Be+Happy+Jem+Calder)
 
 ### In a Common Hour {#book-in-a-common-hour}
+
+Australian literary novel.
 
 **Author:** Sita Walker
 
@@ -804,11 +804,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Ultimo Press
 
-**Topic:** Australian literary novel
-
 [Search Amazon for In a Common Hour by Sita Walker](https://www.amazon.com/s?k=In+a+Common+Hour+Sita+Walker)
 
 ### Little Vanities {#book-little-vanities}
+
+Two couples and the strains of long relationships.
 
 **Author:** Sarah Gilmartin
 
@@ -816,11 +816,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 65 of 262
 
-**Topic:** Two couples and the strains of long relationships
-
 [Search Amazon for Little Vanities by Sarah Gilmartin](https://www.amazon.com/s?k=Little+Vanities+Sarah+Gilmartin)
 
 ### Natural Disaster {#book-natural-disaster}
+
+Motherhood, work and a chaotic final day of leave.
 
 **Author:** Lisa Owens
 
@@ -828,11 +828,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 66 of 262
 
-**Topic:** Motherhood, work and a chaotic final day of leave
-
 [Search Amazon for Natural Disaster by Lisa Owens](https://www.amazon.com/s?k=Natural+Disaster+Lisa+Owens)
 
 ### Now I Surrender {#book-now-i-surrender}
+
+Historical novel about the US–Mexico borderlands.
 
 **Author:** Álvaro Enrigue
 
@@ -842,13 +842,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Riverhead
 
-**Topic:** Historical novel about the US–Mexico borderlands
-
 **Translation:** from the Spanish by Natasha Wimmer
 
 [Search Amazon for Now I Surrender by Álvaro Enrigue](https://www.amazon.com/s?k=Now+I+Surrender+%C3%81lvaro+Enrigue)
 
 ### Said the Dead {#book-said-the-dead}
+
+Said the Dead is a 2026 work of non-fiction by Doireann Ní Ghríofa. It received positive reception upon release. (From [Wikipedia: Said the Dead](https://en.wikipedia.org/wiki/Said_the_Dead), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Doireann Ní Ghríofa
 
@@ -858,11 +858,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Faber
 
-**Topic:** Memory and traces of forgotten lives
-
 [Search Amazon for Said the Dead by Doireann Ní Ghríofa](https://www.amazon.com/s?k=Said+the+Dead+Doireann+N%C3%AD+Ghr%C3%ADofa)
 
 ### Taiwan Travelogue {#book-taiwan-travelogue}
+
+Taiwan Travelogue is a novel by Taiwanese writer Yang Shuang-zi. Written in Mandarin Chinese, it was first published in 2020 in Taiwan. The book follows fictional Japanese writer Aoyama Chizuko's 1938 visit to Taiwan, then a Japanese colony, and her developing relationship with her Taiwanese translator, whom she knows as Ō Chizuru. The book is framed as Chizuko's autofiction originally published in 1954 and derived from a travelogue she serialized in 1938 during the trip, rediscovered and translated from Japanese into Chinese by Yang in the 21st century. (From [Wikipedia: Taiwan Travelogue](https://en.wikipedia.org/wiki/Taiwan_Travelogue), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Yáng Shuāng-zǐ
 
@@ -874,13 +874,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Scribe
 
-**Topic:** Food, intimacy and colonial power in 1930s Taiwan
-
 **Translation:** from the Mandarin Chinese by Lin King
 
 [Search Amazon for Taiwan Travelogue by Yáng Shuāng-zǐ](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90)
 
 ### The Ten Year Affair {#book-the-ten-year-affair}
+
+Marriage, desire and imagined alternatives.
 
 **Author:** Erin Somers
 
@@ -892,11 +892,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Canongate
 
-**Topic:** Marriage, desire and imagined alternatives
-
 [Search Amazon for The Ten Year Affair by Erin Somers](https://www.amazon.com/s?k=The+Ten+Year+Affair+Erin+Somers)
 
 ### This Is Where the Serpent Lives {#book-this-is-where-the-serpent-lives}
+
+This Is Where the Serpent Lives is a Pakistani coming-of-age novel by Daniyal Mueenuddin. The narrative centres on Yazid, a chauffeur, who begins life as an illiterate orphan and gradually acquires literacy and social mobility. As he matures, his ambition, intelligence and sociability enable him to build relationships across social classes, including within elite circles. The novel explores themes of class hierarchy, social mobility, and the relationships between a wealthy family and those in their service. It was published by Alfred A. Knopf on 13 January 2026. (From [Wikipedia: This Is Where the Serpent Lives](https://en.wikipedia.org/wiki/This_Is_Where_the_Serpent_Lives), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Daniyal Mueenuddin
 
@@ -906,11 +906,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** Class, ambition and inequality in Pakistan
-
 [Search Amazon for This Is Where the Serpent Lives by Daniyal Mueenuddin](https://www.amazon.com/s?k=This+Is+Where+the+Serpent+Lives+Daniyal+Mueenuddin)
 
 ### When I Am Sixty-Four {#book-when-i-am-sixty-four}
+
+Friendship, grief and writing.
 
 **Author:** Debra Adelaide
 
@@ -920,11 +920,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** UQP
 
-**Topic:** Friendship, grief and writing
-
 [Search Amazon for When I Am Sixty-Four by Debra Adelaide](https://www.amazon.com/s?k=When+I+Am+Sixty-Four+Debra+Adelaide)
 
 ### The Abyss {#book-the-abyss}
+
+India and forced begging.
 
 **Author:** Jeyamohan
 
@@ -936,13 +936,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Transit
 
-**Topic:** India and forced begging
-
 **Translation:** from the Tamil by Suchitra Ramachandran
 
 [Search Amazon for The Abyss by Jeyamohan](https://www.amazon.com/s?k=The+Abyss+Jeyamohan)
 
 ### Acid Green Velvet {#book-acid-green-velvet}
+
+Gilded Age California.
 
 **Author:** Grace Krilanovich
 
@@ -952,11 +952,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Two Dollar Radio
 
-**Topic:** Gilded Age California
-
 [Search Amazon for Acid Green Velvet by Grace Krilanovich](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich)
 
 ### Aside from My Heart, All Is Well {#book-aside-from-my-heart-all-is-well}
+
+A priest in Medellín.
 
 **Author:** Héctor Abad
 
@@ -966,13 +966,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Archipelago
 
-**Topic:** A priest in Medellín
-
 **Translation:** from the Spanish by Anne McLean
 
 [Search Amazon for Aside from My Heart, All Is Well by Héctor Abad](https://www.amazon.com/s?k=Aside+from+My+Heart%2C+All+Is+Well+H%C3%A9ctor+Abad)
 
 ### Country People {#book-country-people}
+
+City dwellers in the countryside.
 
 **Author:** Daniel Mason
 
@@ -982,11 +982,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House
 
-**Topic:** City dwellers in the countryside
-
 [Search Amazon for Country People by Daniel Mason](https://www.amazon.com/s?k=Country+People+Daniel+Mason)
 
 ### Desperate Bodies {#book-desperate-bodies}
+
+Short stories about girlhood and more.
 
 **Author:** Lydia Mathis
 
@@ -996,11 +996,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Grove/Gay
 
-**Topic:** Short stories about girlhood and more
-
 [Search Amazon for Desperate Bodies by Lydia Mathis](https://www.amazon.com/s?k=Desperate+Bodies+Lydia+Mathis)
 
 ### Dooneen {#book-dooneen}
+
+A writer returns to Dublin.
 
 **Author:** Keith Ridgway
 
@@ -1010,11 +1010,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** New Directions
 
-**Topic:** A writer returns to Dublin
-
 [Search Amazon for Dooneen by Keith Ridgway](https://www.amazon.com/s?k=Dooneen+Keith+Ridgway)
 
 ### The Frenzy {#book-the-frenzy}
+
+The Frenzy is a collection of short stories by Joyce Carol Oates, published in 2026 by Hogarth Press. It is her fiftieth short story collection. (From [Wikipedia: The Frenzy](https://en.wikipedia.org/wiki/The_Frenzy_(short_story_collection)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Joyce Carol Oates
 
@@ -1024,11 +1024,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Hogarth
 
-**Topic:** Short fiction by Oates
-
 [Search Amazon for The Frenzy by Joyce Carol Oates](https://www.amazon.com/s?k=The+Frenzy+Joyce+Carol+Oates)
 
 ### The Left and the Lucky {#book-the-left-and-the-lucky}
+
+Working-class Portland, Oregon.
 
 **Author:** Willy Vlautin
 
@@ -1038,11 +1038,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Harper
 
-**Topic:** Working-class Portland, Oregon
-
 [Search Amazon for The Left and the Lucky by Willy Vlautin](https://www.amazon.com/s?k=The+Left+and+the+Lucky+Willy+Vlautin)
 
 ### Lovers XXX {#book-lovers-xxx}
+
+Teen runaways in 1980s Los Angeles.
 
 **Author:** Allie Rowbottom
 
@@ -1052,11 +1052,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Soho
 
-**Topic:** Teen runaways in 1980s Los Angeles
-
 [Search Amazon for Lovers XXX by Allie Rowbottom](https://www.amazon.com/s?k=Lovers+XXX+Allie+Rowbottom)
 
 ### Nebraska {#book-nebraska}
+
+Crime and psychiatry.
 
 **Author:** Monica Datta
 
@@ -1066,11 +1066,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Astra House
 
-**Topic:** Crime and psychiatry
-
 [Search Amazon for Nebraska by Monica Datta](https://www.amazon.com/s?k=Nebraska+Monica+Datta)
 
 ### Paradiso 17 {#book-paradiso-17}
+
+Paradiso 17 is a 2026 novel by Hannah Lillith Assadi. Following the life of a Palestinian forced to leave Palestine during the Nakba and his subsequent struggle to establish a home in various parts of the world, it won the 2026 National Book Award for Fiction. (From [Wikipedia: Paradiso 17](https://en.wikipedia.org/wiki/Paradiso_17), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Hannah Lillith Assadi
 
@@ -1080,11 +1080,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** A father and daughter struggle to communicate
-
 [Search Amazon for Paradiso 17 by Hannah Lillith Assadi](https://www.amazon.com/s?k=Paradiso+17+Hannah+Lillith+Assadi)
 
 ### The School of Night {#book-the-school-of-night}
+
+The School of Night is a 2023 novel by the Norwegian writer Karl Ove Knausgård. It is the fourth in a proposed seven-book series following The Morning Star, The Wolves of Eternity and The Third Realm. The novel is a first-person narrative; the narrator and protagonist is Kristian Hadeland, who first appears (posthumously) as a minor character in the first novel in the series, where his funeral is described. (From [Wikipedia: The School of Night](https://en.wikipedia.org/wiki/The_School_of_Night_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Karl Ove Knausgård
 
@@ -1094,13 +1094,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Press
 
-**Topic:** A famous photographer threatened by a deed from his youth
-
 **Translation:** from the Norwegian by Martin Aitken
 
 [Search Amazon for The School of Night by Karl Ove Knausgård](https://www.amazon.com/s?k=The+School+of+Night+Karl+Ove+Knausg%C3%A5rd)
 
 ### Sisters in Yellow {#book-sisters-in-yellow}
+
+Sisters in Yellow  is a 2023 novel by Japanese novelist Mieko Kawakami published by Chuokoron-Shinsha. Before its publication, it was originally serialized in the Yomiuri Shimbun. A "crime novel," the book is considered Kawakami's first work in the noir genre. (From [Wikipedia: Sisters in Yellow](https://en.wikipedia.org/wiki/Sisters_in_Yellow), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Mieko Kawakami
 
@@ -1110,13 +1110,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Europa
 
-**Topic:** Tokyo nightlife
-
 **Translation:** from the Japanese by Laurel Taylor and Hitomi Yoshio
 
 [Search Amazon for Sisters in Yellow by Mieko Kawakami](https://www.amazon.com/s?k=Sisters+in+Yellow+Mieko+Kawakami)
 
 ### The Song of Stork and Dromedary {#book-the-song-of-stork-and-dromedary}
+
+Literary obsession.
 
 **Author:** Anjet Daanje
 
@@ -1126,13 +1126,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Topic:** Literary obsession
-
 **Translation:** from the Dutch by David McKay
 
 [Search Amazon for The Song of Stork and Dromedary by Anjet Daanje](https://www.amazon.com/s?k=The+Song+of+Stork+and+Dromedary+Anjet+Daanje)
 
 ### American Han {#book-american-han}
+
+A Korean American family faces the pressures of success and a public scandal in 2001.
 
 **Author:** Lisa Lee
 
@@ -1140,11 +1140,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 205 of 262
 
-**Topic:** A Korean American family faces the pressures of success and a public scandal in 2001
-
 [Search Amazon for American Han by Lisa Lee](https://www.amazon.com/s?k=American+Han+Lisa+Lee)
 
 ### The Calamity Club {#book-the-calamity-club}
+
+The Calamity Club is a historical fiction novel by American author Kathryn Stockett, published by Spiegel & Grau on May 5, 2026. It is Stockett's second novel, appearing seventeen years after her debut The Help (2009). Set in Oxford, Mississippi in 1933 during the Great Depression, the book follows two women and a girl — an orphaned girl, an unmarried bookkeeper, and a resourceful down-on-her-luck woman — whose lives converge amid the poverty, hypocrisy, and constrained freedoms of the Depression-era Deep South. (From [Wikipedia: The Calamity Club](https://en.wikipedia.org/wiki/The_Calamity_Club), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Kathryn Stockett
 
@@ -1152,11 +1152,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 207 of 262
 
-**Topic:** An orphan and a young woman form an unlikely bond in Depression-era Mississippi
-
 [Search Amazon for The Calamity Club by Kathryn Stockett](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett)
 
 ### Eating Ashes {#book-eating-ashes}
+
+A Mexican woman living in Spain grieves her brother and searches for belonging.
 
 **Author:** Brenda Navarro
 
@@ -1164,13 +1164,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 210 of 262
 
-**Topic:** A Mexican woman living in Spain grieves her brother and searches for belonging
-
 **Translation:** from the Spanish by Megan McDowell
 
 [Search Amazon for Eating Ashes by Brenda Navarro](https://www.amazon.com/s?k=Eating+Ashes+Brenda+Navarro)
 
 ### Etna {#book-etna}
+
+Etna is a 2026 novel by Paul Yoon. It received positive reviews upon release. (From [Wikipedia: Etna](https://en.wikipedia.org/wiki/Etna_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Paul Yoon
 
@@ -1178,11 +1178,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 211 of 262
 
-**Topic:** A former military dog seeks home in the aftermath of war
-
 [Search Amazon for Etna by Paul Yoon](https://www.amazon.com/s?k=Etna+Paul+Yoon)
 
 ### Exit Party {#book-exit-party}
+
+Exit Party is a 2026 dystopian novel by Canadian author Emily St. John Mandel, inspired by a shelved adaptation of one of her books, The Glass Hotel (2020). The novel takes place in Los Angeles and Paris in the aftermath of the collapse of the United States, and an alternate reality where the country is an oppressive one-party state. The novel includes characters from other books by Mandel, including The Singer's Gun and The Glass Hotel. (From [Wikipedia: Exit Party](https://en.wikipedia.org/wiki/Exit_Party), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Emily St. John Mandel
 
@@ -1190,11 +1190,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 212 of 262
 
-**Topic:** A disappearance in a near-future Los Angeles fractured by civil war and parallel realities
-
 [Search Amazon for Exit Party by Emily St. John Mandel](https://www.amazon.com/s?k=Exit+Party+Emily+St.+John+Mandel)
 
 ### Fallow {#book-fallow}
+
+A young woman becomes a paid surrogate in a dystopian reproductive industry.
 
 **Author:** Sarah Anderson
 
@@ -1202,11 +1202,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 213 of 262
 
-**Topic:** A young woman becomes a paid surrogate in a dystopian reproductive industry
-
 [Search Amazon for Fallow by Sarah Anderson](https://www.amazon.com/s?k=Fallow+Sarah+Anderson)
 
 ### The Fine Art of Lying {#book-the-fine-art-of-lying}
+
+An art historian’s affair pulls her into a murder and art theft investigation.
 
 **Author:** Alexandra Andrews
 
@@ -1214,11 +1214,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 215 of 262
 
-**Topic:** An art historian’s affair pulls her into a murder and art theft investigation
-
 [Search Amazon for The Fine Art of Lying by Alexandra Andrews](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews)
 
 ### Go Gentle {#book-go-gentle}
+
+Go Gentle is Maria Semple's fourth novel, published by Putnam and Sons in 2026. In the novel, the protagonist, Adora Hazzard has reinvented her life as a Stoic philosophy scholar. She is living in the historically famous Ansonia building in Manhattan. Adora's Stoic ideals are put to the test as her daily routine turns into a "madcap comedy" mystery involving museum bombings, a stolen statue, a strange European broker, and a chaotic trip to Paris. Go Gentle was selected by Oprah Winfrey as an Oprah's Book Club pick. (From [Wikipedia: Go Gentle](https://en.wikipedia.org/wiki/Go_Gentle_(novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Maria Semple
 
@@ -1226,11 +1226,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 217 of 262
 
-**Topic:** A New York philosopher reconsiders her orderly life after a surprising romance
-
 [Search Amazon for Go Gentle by Maria Semple](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple)
 
 ### Hunger and Thirst {#book-hunger-and-thirst}
+
+An acclaimed sculptor confronts a troubling episode from her adolescence.
 
 **Author:** Claire Fuller
 
@@ -1238,11 +1238,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 221 of 262
 
-**Topic:** An acclaimed sculptor confronts a troubling episode from her adolescence
-
 [Search Amazon for Hunger and Thirst by Claire Fuller](https://www.amazon.com/s?k=Hunger+and+Thirst+Claire+Fuller)
 
 ### Land {#book-land}
+
+Land is a 2026 historical novel written by Maggie O'Farrell and was published in June 2026 by Alfred A. Knopf. The narrative follows an Irish family after the devastation that laid waste beginning with the 1840's Great Famine also known as the Irish Potato Famine. The protagonist, an Irish map maker, is commissioned by the British in the aftermath to survey Ireland, taking his family along with him. During his journey, he experiences an epiphany, vowing instead to tell the prehistory and true history of the land. (From [Wikipedia: Land](https://en.wikipedia.org/wiki/Land_(O'Farrell_novel)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Maggie O'Farrell
 
@@ -1250,11 +1250,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 225 of 262
 
-**Topic:** An Irish cartographer and his son explore a landscape changed by famine in 1865
-
 [Search Amazon for Land by Maggie O'Farrell](https://www.amazon.com/s?k=Land+Maggie+O%27Farrell)
 
 ### Last Night in Brooklyn {#book-last-night-in-brooklyn}
+
+Friendship, aspiration and gentrification in early-2000s Brooklyn.
 
 **Author:** Xochitl Gonzalez
 
@@ -1262,11 +1262,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 226 of 262
 
-**Topic:** Friendship, aspiration and gentrification in early-2000s Brooklyn
-
 [Search Amazon for Last Night in Brooklyn by Xochitl Gonzalez](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez)
 
 ### Men Like Ours {#book-men-like-ours}
+
+A New Jersey death exposes tensions in an Indian American community.
 
 **Author:** Bindu Bansinath
 
@@ -1274,11 +1274,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 228 of 262
 
-**Topic:** A New Jersey death exposes tensions in an Indian American community
-
 [Search Amazon for Men Like Ours by Bindu Bansinath](https://www.amazon.com/s?k=Men+Like+Ours+Bindu+Bansinath)
 
 ### Murder Bimbo {#book-murder-bimbo}
+
+Murder Bimbo is a 2026 satirical novel by Rebecca Novack. It was published by Avid Reader Press on February 10, 2026. (From [Wikipedia: Murder Bimbo](https://en.wikipedia.org/wiki/Murder_Bimbo), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Rebecca Novack
 
@@ -1286,11 +1286,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 229 of 262
 
-**Topic:** Political satire and suspense about a woman fleeing the consequences of a killing
-
 [Search Amazon for Murder Bimbo by Rebecca Novack](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack)
 
 ### On the Calculation of Volume (Book V) {#book-on-the-calculation-of-volume-book-v}
+
+A woman and fellow time travelers live through the same date repeatedly.
 
 **Author:** Solvej Balle
 
@@ -1298,13 +1298,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 232 of 262
 
-**Topic:** A woman and fellow time travelers live through the same date repeatedly
-
 **Translation:** from the Danish by Jennifer Russell and Sophia Hersi Smith
 
 [Search Amazon for On the Calculation of Volume (Book V) by Solvej Balle](https://www.amazon.com/s?k=On+the+Calculation+of+Volume+%28Book+V%29+Solvej+Balle)
 
 ### Partita {#book-partita}
+
+A former pianist in Tennessee revisits old passions and conflicting life choices.
 
 **Author:** Barbara Kingsolver
 
@@ -1312,11 +1312,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 235 of 262
 
-**Topic:** A former pianist in Tennessee revisits old passions and conflicting life choices
-
 [Search Amazon for Partita by Barbara Kingsolver](https://www.amazon.com/s?k=Partita+Barbara+Kingsolver)
 
 ### The Renovation {#book-the-renovation}
+
+A Turkish emigrant in Italy discovers a strange connection to a prison in Istanbul.
 
 **Author:** Kenan Orhan
 
@@ -1324,11 +1324,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 238 of 262
 
-**Topic:** A Turkish emigrant in Italy discovers a strange connection to a prison in Istanbul
-
 [Search Amazon for The Renovation by Kenan Orhan](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan)
 
 ### The Shampoo Effect {#book-the-shampoo-effect}
+
+An outsider unsettles a circle of friends in a Massachusetts coastal town.
 
 **Author:** Jenny Jackson
 
@@ -1336,11 +1336,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 240 of 262
 
-**Topic:** An outsider unsettles a circle of friends in a Massachusetts coastal town
-
 [Search Amazon for The Shampoo Effect by Jenny Jackson](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson)
 
 ### Sublimation {#book-sublimation}
+
+A Korean immigrant and her double reconnect across continents after a family death.
 
 **Author:** Isabel J. Kim
 
@@ -1348,11 +1348,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 244 of 262
 
-**Topic:** A Korean immigrant and her double reconnect across continents after a family death
-
 [Search Amazon for Sublimation by Isabel J. Kim](https://www.amazon.com/s?k=Sublimation+Isabel+J.+Kim)
 
 ### Sunrise {#book-sunrise}
+
+Interlocking stories about a Western ghost town, survival and the making of history.
 
 **Author:** Téa Obreht
 
@@ -1360,11 +1360,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 245 of 262
 
-**Topic:** Interlocking stories about a Western ghost town, survival and the making of history
-
 [Search Amazon for Sunrise by Téa Obreht](https://www.amazon.com/s?k=Sunrise+T%C3%A9a+Obreht)
 
 ### Taipei Story {#book-taipei-story}
+
+A university student studies Mandarin in Taiwan and explores her family’s roots.
 
 **Author:** R.F. Kuang
 
@@ -1372,11 +1372,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 246 of 262
 
-**Topic:** A university student studies Mandarin in Taiwan and explores her family’s roots
-
 [Search Amazon for Taipei Story by R.F. Kuang](https://www.amazon.com/s?k=Taipei+Story+R.F.+Kuang)
 
 ### Take What You Can {#book-take-what-you-can}
+
+Two longtime friends approaching motherhood revisit a formative summer abroad.
 
 **Author:** Naima Coster
 
@@ -1384,11 +1384,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 247 of 262
 
-**Topic:** Two longtime friends approaching motherhood revisit a formative summer abroad
-
 [Search Amazon for Take What You Can by Naima Coster](https://www.amazon.com/s?k=Take+What+You+Can+Naima+Coster)
 
 ### The Things We Never Say {#book-the-things-we-never-say}
+
+The Things We Never Say is a 2026 novel by American author Elizabeth Strout. It marks a departure from the interconnected settings and recurring characters of her previous works, instead introducing a new protagonist in a standalone narrative. The novel was published on May 5, 2026, by Random House. (From [Wikipedia: The Things We Never Say](https://en.wikipedia.org/wiki/The_Things_We_Never_Say), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Elizabeth Strout
 
@@ -1396,11 +1396,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 249 of 262
 
-**Topic:** A teacher struggles with private despair, family obligations and political division
-
 [Search Amazon for The Things We Never Say by Elizabeth Strout](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout)
 
 ### This Is Not About Us {#book-this-is-not-about-us}
+
+Interconnected stories about three generations of a Jewish American family after a quarrel.
 
 **Author:** Allegra Goodman
 
@@ -1408,11 +1408,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 250 of 262
 
-**Topic:** Interconnected stories about three generations of a Jewish American family after a quarrel
-
 [Search Amazon for This Is Not About Us by Allegra Goodman](https://www.amazon.com/s?k=This+Is+Not+About+Us+Allegra+Goodman)
 
 ### The True Confessions of First Lady Freeman {#book-the-true-confessions-of-first-lady-freeman}
+
+A megachurch pastor’s wife navigates competition, hypocrisy and scandal.
 
 **Author:** Deesha Philyaw
 
@@ -1420,11 +1420,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 252 of 262
 
-**Topic:** A megachurch pastor’s wife navigates competition, hypocrisy and scandal
-
 [Search Amazon for The True Confessions of First Lady Freeman by Deesha Philyaw](https://www.amazon.com/s?k=The+True+Confessions+of+First+Lady+Freeman+Deesha+Philyaw)
 
 ### The Typing Lady {#book-the-typing-lady}
+
+Short fiction about writing, identity, memory and human connection.
 
 **Author:** Ruth Ozeki
 
@@ -1432,11 +1432,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 253 of 262
 
-**Topic:** Short fiction about writing, identity, memory and human connection
-
 [Search Amazon for The Typing Lady by Ruth Ozeki](https://www.amazon.com/s?k=The+Typing+Lady+Ruth+Ozeki)
 
 ### Under Story {#book-under-story}
+
+A grieving scientist travels to Antarctica, where an anomaly raises questions about alternate realities.
 
 **Author:** Chloe Benjamin
 
@@ -1444,11 +1444,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 255 of 262
 
-**Topic:** A grieving scientist travels to Antarctica, where an anomaly raises questions about alternate realities
-
 [Search Amazon for Under Story by Chloe Benjamin](https://www.amazon.com/s?k=Under+Story+Chloe+Benjamin)
 
 ### Unprecedented Times {#book-unprecedented-times}
+
+A queer first-year university student navigates activism, love and self-discovery during the pandemic.
 
 **Author:** Malavika Kannan
 
@@ -1456,11 +1456,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 257 of 262
 
-**Topic:** A queer first-year university student navigates activism, love and self-discovery during the pandemic
-
 [Search Amazon for Unprecedented Times by Malavika Kannan](https://www.amazon.com/s?k=Unprecedented+Times+Malavika+Kannan)
 
 ### Vigil {#book-vigil}
+
+An oilman’s deathbed and the moral legacy of climate change.
 
 **Author:** George Saunders
 
@@ -1468,11 +1468,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 258 of 262
 
-**Topic:** An oilman’s deathbed and the moral legacy of climate change
-
 [Search Amazon for Vigil by George Saunders](https://www.amazon.com/s?k=Vigil+George+Saunders)
 
 ### Waiting on a Friend {#book-waiting-on-a-friend}
+
+Friendship, grief and the AIDS epidemic in New York City.
 
 **Author:** Natalie Adler
 
@@ -1480,11 +1480,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 259 of 262
 
-**Topic:** Friendship, grief and the AIDS epidemic in New York City
-
 [Search Amazon for Waiting on a Friend by Natalie Adler](https://www.amazon.com/s?k=Waiting+on+a+Friend+Natalie+Adler)
 
 ### Whistler {#book-whistler}
+
+A chance encounter renews a connection from childhood.
 
 **Author:** Ann Patchett
 
@@ -1492,13 +1492,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 262 of 262
 
-**Topic:** A chance encounter renews a connection from childhood
-
 [Search Amazon for Whistler by Ann Patchett](https://www.amazon.com/s?k=Whistler+Ann+Patchett)
 
 ## Lifestyle (5) {#kind-lifestyle}
 
-### 99 Ways to Die {#book-99-ways-to-die}
+### 99 Ways to Die: And How to Avoid Them {#book-99-ways-to-die}
+
+Emergency medicine and prevention.
 
 **Author:** Ashely Alker
 
@@ -1508,13 +1508,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** St. Martin’s
 
-**Subtitle:** And How to Avoid Them
-
-**Topic:** Emergency medicine and prevention
-
 [Search Amazon for 99 Ways to Die by Ashely Alker](https://www.amazon.com/s?k=99+Ways+to+Die+Ashely+Alker)
 
-### Eat (Like) the Rich {#book-eat-like-the-rich}
+### Eat (Like) the Rich: A Cookbook {#book-eat-like-the-rich}
+
+Private chef recipes.
 
 **Author:** Olivia Tiedemann
 
@@ -1524,13 +1522,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Ten Speed
 
-**Subtitle:** A Cookbook
-
-**Topic:** Private chef recipes
-
 [Search Amazon for Eat (Like) the Rich by Olivia Tiedemann](https://www.amazon.com/s?k=Eat+%28Like%29+the+Rich+Olivia+Tiedemann)
 
-### My Jamaican Table {#book-my-jamaican-table}
+### My Jamaican Table: Vibrant Recipes from a Sun-Drenched Island {#book-my-jamaican-table}
+
+Jamaican cooking.
 
 **Author:** Andre Fowles
 
@@ -1540,13 +1536,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Artisan
 
-**Subtitle:** Vibrant Recipes from a Sun-Drenched Island
-
-**Topic:** Jamaican cooking
-
 [Search Amazon for My Jamaican Table by Andre Fowles](https://www.amazon.com/s?k=My+Jamaican+Table+Andre+Fowles)
 
-### Padma’s All American {#book-padma-s-all-american}
+### Padma’s All American: Tales, Travels, and Recipes from Taste the Nation and Beyond {#book-padma-s-all-american}
+
+Regional American food.
 
 **Author:** Padma Lakshmi
 
@@ -1558,13 +1552,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Subtitle:** Tales, Travels, and Recipes from Taste the Nation and Beyond
-
-**Topic:** Regional American food
-
 [Search Amazon for Padma’s All American by Padma Lakshmi](https://www.amazon.com/s?k=Padma%E2%80%99s+All+American+Padma+Lakshmi)
 
-### The Perfect Birth Myth {#book-the-perfect-birth-myth}
+### The Perfect Birth Myth: Pushing Back Against a Broken Industry {#book-the-perfect-birth-myth}
+
+Childbirth and maternity care.
 
 **Author:** Avital Norman Nathman, with Deborah Wage
 
@@ -1574,15 +1566,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Bloomsbury Academic
 
-**Subtitle:** Pushing Back Against a Broken Industry
-
-**Topic:** Childbirth and maternity care
-
 [Search Amazon for The Perfect Birth Myth by Avital Norman Nathman, with Deborah Wage](https://www.amazon.com/s?k=The+Perfect+Birth+Myth+Avital+Norman+Nathman%2C+with+Deborah+Wage)
 
 ## Middle Grade (15) {#kind-middle-grade}
 
 ### The Case of the Pilfered Pearls {#book-the-case-of-the-pilfered-pearls}
+
+Animal detective investigates stolen jewelry.
 
 **Author:** Margi Preus
 
@@ -1592,13 +1582,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Amulet
 
-**Topic:** Animal detective investigates stolen jewelry
-
 **Contributors:** Illustrated by Junyi Wu
 
 [Search Amazon for The Case of the Pilfered Pearls by Margi Preus](https://www.amazon.com/s?k=The+Case+of+the+Pilfered+Pearls+Margi+Preus)
 
 ### Chernobyl, Life, and Other Disasters {#book-chernobyl-life-and-other-disasters}
+
+Graphic memoir of growing up near Chernobyl.
 
 **Author:** Yevgenia Nayberg
 
@@ -1608,11 +1598,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Holiday House/Porter
 
-**Topic:** Graphic memoir of growing up near Chernobyl
-
 [Search Amazon for Chernobyl, Life, and Other Disasters by Yevgenia Nayberg](https://www.amazon.com/s?k=Chernobyl%2C+Life%2C+and+Other+Disasters+Yevgenia+Nayberg)
 
 ### Hometown {#book-hometown}
+
+Graphic fantasy about belonging and independence.
 
 **Author:** Shaun Tan
 
@@ -1622,11 +1612,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Levine Querido
 
-**Topic:** Graphic fantasy about belonging and independence
-
 [Search Amazon for Hometown by Shaun Tan](https://www.amazon.com/s?k=Hometown+Shaun+Tan)
 
-### La Bandera {#book-la-bandera}
+### La Bandera: Poems of Resistance and Pride {#book-la-bandera}
+
+Puerto Rican history and self-determination.
 
 **Author:** Anika Aldamuy Denise
 
@@ -1636,15 +1626,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** HarperCollins
 
-**Subtitle:** Poems of Resistance and Pride
-
-**Topic:** Puerto Rican history and self-determination
-
 **Contributors:** Illustrated by Ericka Lugo
 
 [Search Amazon for La Bandera by Anika Aldamuy Denise](https://www.amazon.com/s?k=La+Bandera+Anika+Aldamuy+Denise)
 
 ### Licorice {#book-licorice}
+
+Adopted cat struggles to find belonging.
 
 **Author:** Kara LaReau
 
@@ -1654,13 +1642,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Scholastic Press
 
-**Topic:** Adopted cat struggles to find belonging
-
 **Contributors:** Illustrated by Kelly Murphy
 
 [Search Amazon for Licorice by Kara LaReau](https://www.amazon.com/s?k=Licorice+Kara+LaReau)
 
 ### Listen to the Girls {#book-listen-to-the-girls}
+
+School harassment and speaking up for survivors.
 
 **Author:** Chrystal D. Giles
 
@@ -1670,11 +1658,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House
 
-**Topic:** School harassment and speaking up for survivors
-
 [Search Amazon for Listen to the Girls by Chrystal D. Giles](https://www.amazon.com/s?k=Listen+to+the+Girls+Chrystal+D.+Giles)
 
 ### Lost in Peach Blossom Paradise {#book-lost-in-peach-blossom-paradise}
+
+Illustrated fantasy rooted in Chinese mythology.
 
 **Author:** Xiong Liang
 
@@ -1684,13 +1672,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Elsewhere
 
-**Topic:** Illustrated fantasy rooted in Chinese mythology
-
 **Translation:** from the Chinese by Chloe Garcia Roberts
 
 [Search Amazon for Lost in Peach Blossom Paradise by Xiong Liang](https://www.amazon.com/s?k=Lost+in+Peach+Blossom+Paradise+Xiong+Liang)
 
 ### The Moon Without Stars {#book-the-moon-without-stars}
+
+The Moon Without Stars is a 2026 novel by Chanel Miller. It is aimed at middle school readers. (From [Wikipedia: The Moon Without Stars](https://en.wikipedia.org/wiki/The_Moon_Without_Stars), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Chanel Miller
 
@@ -1700,11 +1688,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Philomel
 
-**Topic:** Middle school, zines and peer pressure
-
 [Search Amazon for The Moon Without Stars by Chanel Miller](https://www.amazon.com/s?k=The+Moon+Without+Stars+Chanel+Miller)
 
 ### The Queen’s Granddaughter {#book-the-queen-s-granddaughter}
+
+Medieval princess confronts questions of leadership.
 
 **Author:** Diane Zahler
 
@@ -1714,11 +1702,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Roaring Brook
 
-**Topic:** Medieval princess confronts questions of leadership
-
 [Search Amazon for The Queen’s Granddaughter by Diane Zahler](https://www.amazon.com/s?k=The+Queen%E2%80%99s+Granddaughter+Diane+Zahler)
 
 ### Raise the Bar {#book-raise-the-bar}
+
+Graphic novel about a young competitive weight lifter.
 
 **Author:** Fernanda Frick H.
 
@@ -1728,11 +1716,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Dial
 
-**Topic:** Graphic novel about a young competitive weight lifter
-
 [Search Amazon for Raise the Bar by Fernanda Frick H.](https://www.amazon.com/s?k=Raise+the+Bar+Fernanda+Frick+H.)
 
 ### The Second Life of Snap {#book-the-second-life-of-snap}
+
+Dystopian adventure involving young people and a robot.
 
 **Author:** Erin Entrada Kelly
 
@@ -1742,11 +1730,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Greenwillow
 
-**Topic:** Dystopian adventure involving young people and a robot
-
 [Search Amazon for The Second Life of Snap by Erin Entrada Kelly](https://www.amazon.com/s?k=The+Second+Life+of+Snap+Erin+Entrada+Kelly)
 
 ### Sisters Alone {#book-sisters-alone}
+
+Verse novel about siblings surviving a snowstorm.
 
 **Author:** Shifa Saltagi Safadi
 
@@ -1756,11 +1744,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Putnam
 
-**Topic:** Verse novel about siblings surviving a snowstorm
-
 [Search Amazon for Sisters Alone by Shifa Saltagi Safadi](https://www.amazon.com/s?k=Sisters+Alone+Shifa+Saltagi+Safadi)
 
 ### This Is a Door {#book-this-is-a-door}
+
+Fantasy quest of a young orphan.
 
 **Author:** Daniel Nayeri
 
@@ -1770,11 +1758,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Stonefruit
 
-**Topic:** Fantasy quest of a young orphan
-
 [Search Amazon for This Is a Door by Daniel Nayeri](https://www.amazon.com/s?k=This+Is+a+Door+Daniel+Nayeri)
 
 ### Where the Wild Horses Are {#book-where-the-wild-horses-are}
+
+Girl and horse develop trust.
 
 **Author:** Amy Alznauer
 
@@ -1784,11 +1772,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Holiday House/Porter
 
-**Topic:** Girl and horse develop trust
-
 [Search Amazon for Where the Wild Horses Are by Amy Alznauer](https://www.amazon.com/s?k=Where+the+Wild+Horses+Are+Amy+Alznauer)
 
 ### You Are Now Old Enough to Hear This {#book-you-are-now-old-enough-to-hear-this}
+
+An eerie family mystery.
 
 **Author:** Aaron Starmer
 
@@ -1798,8 +1786,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Workshop
 
-**Topic:** An eerie family mystery
-
 **Contributors:** Illustrated by Jaime Zollars
 
 [Search Amazon for You Are Now Old Enough to Hear This by Aaron Starmer](https://www.amazon.com/s?k=You+Are+Now+Old+Enough+to+Hear+This+Aaron+Starmer)
@@ -1807,6 +1793,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 ## Mystery (12) {#kind-mystery}
 
 ### Fruit Fly {#book-fruit-fly}
+
+Psychological suspense.
 
 **Author:** Josh Silver
 
@@ -1816,11 +1804,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Crooked Lane
 
-**Topic:** Psychological suspense
-
 [Search Amazon for Fruit Fly by Josh Silver](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver)
 
 ### The Amateur {#book-the-amateur}
+
+Golf and a fatal accident in 1970s New York.
 
 **Author:** Chris Bohjalian
 
@@ -1830,11 +1818,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Doubleday
 
-**Topic:** Golf and a fatal accident in 1970s New York
-
 [Search Amazon for The Amateur by Chris Bohjalian](https://www.amazon.com/s?k=The+Amateur+Chris+Bohjalian)
 
 ### Backwater {#book-backwater}
+
+A missing police chief.
 
 **Author:** James Sallis
 
@@ -1844,11 +1832,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Soho Crime
 
-**Topic:** A missing police chief
-
 [Search Amazon for Backwater by James Sallis](https://www.amazon.com/s?k=Backwater+James+Sallis)
 
 ### Die Famous {#book-die-famous}
+
+Historical thriller.
 
 **Author:** Michael Koryta
 
@@ -1858,11 +1846,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Little, Brown
 
-**Topic:** Historical thriller
-
 [Search Amazon for Die Famous by Michael Koryta](https://www.amazon.com/s?k=Die+Famous+Michael+Koryta)
 
 ### The Fervent Whites {#book-the-fervent-whites}
+
+Accusations in the Hudson Valley.
 
 **Author:** De’Shawn Charles Winslow
 
@@ -1872,11 +1860,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** One World
 
-**Topic:** Accusations in the Hudson Valley
-
 [Search Amazon for The Fervent Whites by De’Shawn Charles Winslow](https://www.amazon.com/s?k=The+Fervent+Whites+De%E2%80%99Shawn+Charles+Winslow)
 
 ### Furious Violet {#book-furious-violet}
+
+A true crime writer investigates.
 
 **Author:** Sarai Walker
 
@@ -1886,11 +1874,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Harper
 
-**Topic:** A true crime writer investigates
-
 [Search Amazon for Furious Violet by Sarai Walker](https://www.amazon.com/s?k=Furious+Violet+Sarai+Walker)
 
 ### The Midnight Taxi {#book-the-midnight-taxi}
+
+Cozy mystery.
 
 **Author:** Yosha Gunasekera
 
@@ -1900,11 +1888,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Berkley
 
-**Topic:** Cozy mystery
-
 [Search Amazon for The Midnight Taxi by Yosha Gunasekera](https://www.amazon.com/s?k=The+Midnight+Taxi+Yosha+Gunasekera)
 
 ### My Name Was Gerry Sass {#book-my-name-was-gerry-sass}
+
+A radio host and a mystery.
 
 **Author:** Tiffany Hanssen
 
@@ -1914,11 +1902,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Atlantic Crime
 
-**Topic:** A radio host and a mystery
-
 [Search Amazon for My Name Was Gerry Sass by Tiffany Hanssen](https://www.amazon.com/s?k=My+Name+Was+Gerry+Sass+Tiffany+Hanssen)
 
 ### Paper Cut {#book-paper-cut}
+
+Cults and anger.
 
 **Author:** Rachel Taff
 
@@ -1928,11 +1916,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Morrow
 
-**Topic:** Cults and anger
-
 [Search Amazon for Paper Cut by Rachel Taff](https://www.amazon.com/s?k=Paper+Cut+Rachel+Taff)
 
 ### A Past Without Pictures {#book-a-past-without-pictures}
+
+Los Angeles police detective.
 
 **Author:** Jonathan Ames
 
@@ -1942,11 +1930,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Mysterious Press
 
-**Topic:** Los Angeles police detective
-
 [Search Amazon for A Past Without Pictures by Jonathan Ames](https://www.amazon.com/s?k=A+Past+Without+Pictures+Jonathan+Ames)
 
 ### A Violent Masterpiece {#book-a-violent-masterpiece}
+
+Los Angeles noir.
 
 **Author:** Jordan Harper
 
@@ -1956,11 +1944,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Mulholland
 
-**Topic:** Los Angeles noir
-
 [Search Amazon for A Violent Masterpiece by Jordan Harper](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper)
 
 ### The Windowman {#book-the-windowman}
+
+A disappearance and social satire.
 
 **Author:** Christopher Goffard
 
@@ -1970,13 +1958,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Crooked Lane
 
-**Topic:** A disappearance and social satire
-
 [Search Amazon for The Windowman by Christopher Goffard](https://www.amazon.com/s?k=The+Windowman+Christopher+Goffard)
 
 ## Nonfiction (74) {#kind-nonfiction}
 
 ### London Falling {#book-london-falling}
+
+True crime and a death in the Thames.
 
 **Author:** Patrick Radden Keefe
 
@@ -1986,15 +1974,15 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Doubleday
 
-**Topic:** True crime and a death in the Thames
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for London Falling by Patrick Radden Keefe](https://www.penguinrandomhouse.com/books/704979/london-falling-by-patrick-radden-keefe/) (checked 16 December 2026)
 
 [Search Amazon for London Falling by Patrick Radden Keefe](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe)
 
-### Days of Love and Rage {#book-days-of-love-and-rage}
+### Days of Love and Rage: A Story of Ordinary People Forging a Revolution {#book-days-of-love-and-rage}
+
+Days of Love and Rage: A Story of Ordinary People Forging a Revolution is a 2026 non-fiction book by the journalist Anand Gopal. It is his second book, following No Good Men Among the Living (2014), which was a finalist for the Pulitzer Prize and the National Book Award. The book covers six decades of Syrian history, from the rise of the Ba'ath Party to the fall of Bashar al-Assad in December 2024, with the Syrian revolution of 2011 in the city of Manbij as its central narrative. (From [Wikipedia: Days of Love and Rage](https://en.wikipedia.org/wiki/Days_of_Love_and_Rage), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Anand Gopal
 
@@ -2004,10 +1992,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Simon & Schuster
 
-**Subtitle:** A Story of Ordinary People Forging a Revolution
-
-**Topic:** Lives of six Syrians involved in the revolution and experiment in local democracy
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for Days of Love and Rage by Anand Gopal](https://www.simonandschuster.net/books/Days-of-Love-and-Rage/Anand-Gopal/9781668062197) (checked 16 December 2026)
@@ -2015,6 +1999,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for Days of Love and Rage by Anand Gopal](https://www.amazon.com/s?k=Days+of+Love+and+Rage+Anand+Gopal)
 
 ### On Morrison {#book-on-morrison}
+
+Literary criticism of Toni Morrison.
 
 **Author:** Namwali Serpell
 
@@ -2024,15 +2010,15 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Hogarth
 
-**Topic:** Literary criticism of Toni Morrison
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for On Morrison by Namwali Serpell](https://www.penguinrandomhouse.com/books/752344/on-morrison-by-namwali-serpell/) (checked 16 December 2026)
 
 [Search Amazon for On Morrison by Namwali Serpell](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell)
 
-### The Castle {#book-the-castle}
+### The Castle: Adventures in a World of Unraveling Men {#book-the-castle}
+
+A personal investigation of online radicalization and the modern crisis of masculinity.
 
 **Author:** Jon Ronson
 
@@ -2042,10 +2028,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Riverhead
 
-**Subtitle:** Adventures in a World of Unraveling Men
-
-**Topic:** A personal investigation of online radicalization and the modern crisis of masculinity
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for The Castle by Jon Ronson](https://www.penguin.co.uk/books/455289/the-castle-by-ronson-jon/9781405982085) (checked 16 December 2026)
@@ -2053,6 +2035,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for The Castle by Jon Ronson](https://www.amazon.com/s?k=The+Castle+Jon+Ronson)
 
 ### Famesick {#book-famesick}
+
+Famesick: A Memoir is a 2026 memoir written by American writer, director, and actress Lena Dunham. Her second memoir after 2014's Not That Kind of Girl, the book covers Dunham's life in the public eye after rising to fame from her semi-autobiographical television series Girls and her coinciding health issues, particularly with endometriosis, Ehlers–Danlos syndrome, and her addictions to opioids and benzodiazepines. The book also covers Dunham's relationships with other high-profile figures, including her ex-boyfriend Jack Antonoff, her former creative collaborator Jenni Konner, and her Girls co-star Adam Driver. (From [Wikipedia: Famesick](https://en.wikipedia.org/wiki/Famesick), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Lena Dunham
 
@@ -2062,11 +2046,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House
 
-**Topic:** Memoir of celebrity, illness and creative life
-
 [Search Amazon for Famesick by Lena Dunham](https://www.amazon.com/s?k=Famesick+Lena+Dunham)
 
 ### Catch the Devil {#book-catch-the-devil}
+
+Jailhouse informants and wrongful convictions.
 
 **Author:** Pamela Colloff
 
@@ -2076,8 +2060,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** Jailhouse informants and wrongful convictions
-
 **Listed formats:** E-book; audiobook download; large print
 
 [Format evidence for Catch the Devil by Pamela Colloff](https://www.penguinrandomhouse.com/books/665293/catch-the-devil-by-pamela-colloff/) (checked 16 December 2026)
@@ -2085,6 +2067,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 [Search Amazon for Catch the Devil by Pamela Colloff](https://www.amazon.com/s?k=Catch+the+Devil+Pamela+Colloff)
 
 ### The Rise and Fall of the Artificial State {#book-the-rise-and-fall-of-the-artificial-state}
+
+Artificial intelligence and government.
 
 **Author:** Jill Lepore
 
@@ -2094,11 +2078,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Liveright
 
-**Topic:** Artificial intelligence and government
-
 [Search Amazon for The Rise and Fall of the Artificial State by Jill Lepore](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore)
 
-### The Yahoo Boys {#book-the-yahoo-boys}
+### The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers {#book-the-yahoo-boys}
+
+Online romance scams in Nigeria.
 
 **Author:** Carlos Barragán
 
@@ -2108,13 +2092,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Subtitle:** Love, Deception, and the Real Lives of Nigeria’s Romance Scammers
-
-**Topic:** Online romance scams in Nigeria
-
 [Search Amazon for The Yahoo Boys by Carlos Barragán](https://www.amazon.com/s?k=The+Yahoo+Boys+Carlos+Barrag%C3%A1n)
 
-### The Frenchmen {#book-the-frenchmen}
+### The Frenchmen: Or, My Life in Theory {#book-the-frenchmen}
+
+The rise of French philosophy in US academic and intellectual life, seen through the author’s experience.
 
 **Author:** Emily Eakin
 
@@ -2124,17 +2106,15 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Press
 
-**Subtitle:** Or, My Life in Theory
-
-**Topic:** The rise of French philosophy in US academic and intellectual life, seen through the author’s experience
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for The Frenchmen by Emily Eakin](https://www.penguinrandomhouse.com/books/317335/the-frenchmen-by-emily-eakin/) (checked 16 December 2026)
 
 [Search Amazon for The Frenchmen by Emily Eakin](https://www.amazon.com/s?k=The+Frenchmen+Emily+Eakin)
 
-### In Trees {#book-in-trees}
+### In Trees: An Exploration {#book-in-trees}
+
+A personal exploration of trees, their ecology and their role in human lives.
 
 **Author:** Robert Moor
 
@@ -2144,17 +2124,15 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Simon & Schuster
 
-**Subtitle:** An Exploration
-
-**Topic:** A personal exploration of trees, their ecology and their role in human lives
-
 **Listed formats:** E-book; audiobook download
 
 [Format evidence for In Trees by Robert Moor](https://www.simonandschuster.com/books/In-Trees/Robert-Moor/9781476739250/) (checked 16 December 2026)
 
 [Search Amazon for In Trees by Robert Moor](https://www.amazon.com/s?k=In+Trees+Robert+Moor)
 
-### The Rush {#book-the-rush}
+### The Rush: California Gold, the Civil War, and the Making of the Modern World {#book-the-rush}
+
+California gold rush and the Civil War.
 
 **Author:** Nathaniel Philbrick
 
@@ -2164,13 +2142,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Viking
 
-**Subtitle:** California Gold, the Civil War, and the Making of the Modern World
-
-**Topic:** California gold rush and the Civil War
-
 [Search Amazon for The Rush by Nathaniel Philbrick](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick)
 
 ### The Vanishing Family {#book-the-vanishing-family}
+
+Inherited disease and family history.
 
 **Author:** Robert Kolker
 
@@ -2178,11 +2154,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 99.7, from 1 source; place 36 of 262
 
-**Topic:** Inherited disease and family history
-
 [Search Amazon for The Vanishing Family by Robert Kolker](https://www.amazon.com/s?k=The+Vanishing+Family+Robert+Kolker)
 
-### The AGI Chronicles {#book-the-agi-chronicles}
+### The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence {#book-the-agi-chronicles}
+
+Competition among AI companies.
 
 **Author:** Kevin Roose
 
@@ -2192,13 +2168,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Subtitle:** The Inside Story of the Race to Create an Artificial Superintelligence
-
-**Topic:** Competition among AI companies
-
 [Search Amazon for The AGI Chronicles by Kevin Roose](https://www.amazon.com/s?k=The+AGI+Chronicles+Kevin+Roose)
 
-### The Danger to Be Sane {#book-the-danger-to-be-sane}
+### The Danger to Be Sane: Creativity and the Eccentric Mind {#book-the-danger-to-be-sane}
+
+Creativity and mental health.
 
 **Author:** Rosa Montero
 
@@ -2208,15 +2182,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Europa
 
-**Subtitle:** Creativity and the Eccentric Mind
-
-**Topic:** Creativity and mental health
-
 **Translation:** from the Spanish by Lindsey Ford
 
 [Search Amazon for The Danger to Be Sane by Rosa Montero](https://www.amazon.com/s?k=The+Danger+to+Be+Sane+Rosa+Montero)
 
-### This Vast Enterprise {#book-this-vast-enterprise}
+### This Vast Enterprise: A New History of Lewis & Clark {#book-this-vast-enterprise}
+
+Lewis and Clark expedition.
 
 **Author:** Craig Fehrman
 
@@ -2226,13 +2198,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Avid Reader
 
-**Subtitle:** A New History of Lewis & Clark
-
-**Topic:** Lewis and Clark expedition
-
 [Search Amazon for This Vast Enterprise by Craig Fehrman](https://www.amazon.com/s?k=This+Vast+Enterprise+Craig+Fehrman)
 
 ### Keeper of My Kin {#book-keeper-of-my-kin}
+
+Cuban migration and family separation.
 
 **Author:** Ada Ferrer
 
@@ -2240,11 +2210,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 95.7, from 1 source; place 42 of 262
 
-**Topic:** Cuban migration and family separation
-
 [Search Amazon for Keeper of My Kin by Ada Ferrer](https://www.amazon.com/s?k=Keeper+of+My+Kin+Ada+Ferrer)
 
 ### Mother Tongue {#book-mother-tongue}
+
+Deafness and language.
 
 **Author:** Sara Nović
 
@@ -2252,11 +2222,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 93.7, from 1 source; place 44 of 262
 
-**Topic:** Deafness and language
-
 [Search Amazon for Mother Tongue by Sara Nović](https://www.amazon.com/s?k=Mother+Tongue+Sara+Novi%C4%87)
 
 ### American Scoundrel {#book-american-scoundrel}
+
+Roy Cohn biography.
 
 **Author:** Kai Bird with Susan Goldmark
 
@@ -2264,11 +2234,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 92.7, from 1 source; place 46 of 262
 
-**Topic:** Roy Cohn biography
-
 [Search Amazon for American Scoundrel by Kai Bird with Susan Goldmark](https://www.amazon.com/s?k=American+Scoundrel+Kai+Bird+with+Susan+Goldmark)
 
 ### The Savage Mind {#book-the-savage-mind}
+
+A father writes to his children.
 
 **Author:** David Treuer
 
@@ -2276,11 +2246,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 91.7, from 1 source; place 47 of 262
 
-**Topic:** A father writes to his children
-
 [Search Amazon for The Savage Mind by David Treuer](https://www.amazon.com/s?k=The+Savage+Mind+David+Treuer)
 
-### Alone with a Book {#book-alone-with-a-book}
+### Alone with a Book: On Reading, Writing and Looking {#book-alone-with-a-book}
+
+Essays on literature, art and reading.
 
 **Author:** Tessa Hadley
 
@@ -2290,13 +2260,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Jonathan Cape
 
-**Subtitle:** On Reading, Writing and Looking
-
-**Topic:** Essays on literature, art and reading
-
 [Search Amazon for Alone with a Book by Tessa Hadley](https://www.amazon.com/s?k=Alone+with+a+Book+Tessa+Hadley)
 
 ### A Bigger Life {#book-a-bigger-life}
+
+Memoir of starting over after a breakup.
 
 **Author:** Louise O’Neill
 
@@ -2304,11 +2272,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 52 of 262
 
-**Topic:** Memoir of starting over after a breakup
-
 [Search Amazon for A Bigger Life by Louise O’Neill](https://www.amazon.com/s?k=A+Bigger+Life+Louise+O%E2%80%99Neill)
 
 ### Freedom Round the Globe {#book-freedom-round-the-globe}
+
+Eighteenth-century revolutionary movements worldwide.
 
 **Author:** Sarah M. S. Pearsall
 
@@ -2318,11 +2286,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Doubleday
 
-**Topic:** Eighteenth-century revolutionary movements worldwide
-
 [Search Amazon for Freedom Round the Globe by Sarah M. S. Pearsall](https://www.amazon.com/s?k=Freedom+Round+the+Globe+Sarah+M.+S.+Pearsall)
 
-### Frenchman Flat {#book-frenchman-flat}
+### Frenchman Flat: The Rise and Fall of Atomic Bombs {#book-frenchman-flat}
+
+History and human consequences of nuclear testing.
 
 **Author:** Jon Else
 
@@ -2330,13 +2298,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 58 of 262
 
-**Subtitle:** The Rise and Fall of Atomic Bombs
-
-**Topic:** History and human consequences of nuclear testing
-
 [Search Amazon for Frenchman Flat by Jon Else](https://www.amazon.com/s?k=Frenchman+Flat+Jon+Else)
 
 ### The Intangibles {#book-the-intangibles}
+
+Memoir of family and ice hockey.
 
 **Author:** Nick Paumgarten
 
@@ -2346,11 +2312,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin
 
-**Topic:** Memoir of family and ice hockey
-
 [Search Amazon for The Intangibles by Nick Paumgarten](https://www.amazon.com/s?k=The+Intangibles+Nick+Paumgarten)
 
-### Still in a Dream {#book-still-in-a-dream}
+### Still in a Dream: Shoegaze, Slackers and the Reinvention of Rock {#book-still-in-a-dream}
+
+History of alternative rock.
 
 **Author:** Simon Reynolds
 
@@ -2360,13 +2326,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** White Rabbit
 
-**Subtitle:** Shoegaze, Slackers and the Reinvention of Rock
-
-**Topic:** History of alternative rock
-
 [Search Amazon for Still in a Dream by Simon Reynolds](https://www.amazon.com/s?k=Still+in+a+Dream+Simon+Reynolds)
 
 ### The Telephone {#book-the-telephone}
+
+Invention and social history of the telephone.
 
 **Author:** James Gleick
 
@@ -2376,11 +2340,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Topic:** Invention and social history of the telephone
-
 [Search Amazon for The Telephone by James Gleick](https://www.amazon.com/s?k=The+Telephone+James+Gleick)
 
 ### They Stole a City {#book-they-stole-a-city}
+
+They Stole a City: Wilmington’s White Supremacist Coup and the Families Who Live with Its Legacy is a book-length nonfiction historical account that details the 1898 massacre of African American citizens and the overthrow of the multiracial city government of Wilmington, North Carolina. It is a multigenerational account that follows four Wilmington families for 125 years, beginning with the 1898 massacre. The book was written by Lauren Collins, a staff writer for The New Yorker. It was published on July 14, 2026 by Penguin Press. (From [Wikipedia: They Stole a City](https://en.wikipedia.org/wiki/They_Stole_a_City), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Lauren Collins
 
@@ -2390,11 +2354,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Press
 
-**Topic:** The 1898 white supremacist coup in Wilmington, North Carolina
-
 [Search Amazon for They Stole a City by Lauren Collins](https://www.amazon.com/s?k=They+Stole+a+City+Lauren+Collins)
 
-### This Cursed Beautiful Land {#book-this-cursed-beautiful-land}
+### This Cursed Beautiful Land: A Russian-American Story {#book-this-cursed-beautiful-land}
+
+Russia, journalism and imprisonment.
 
 **Author:** Evan Gershkovich
 
@@ -2402,13 +2366,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 74 of 262
 
-**Subtitle:** A Russian-American Story
-
-**Topic:** Russia, journalism and imprisonment
-
 [Search Amazon for This Cursed Beautiful Land by Evan Gershkovich](https://www.amazon.com/s?k=This+Cursed+Beautiful+Land+Evan+Gershkovich)
 
-### Will and Attention {#book-will-and-attention}
+### Will and Attention: A Memoir {#book-will-and-attention}
+
+Memoir of faith, addiction and philosophy.
 
 **Author:** Meghan O’Gieblyn
 
@@ -2416,13 +2378,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 77 of 262
 
-**Subtitle:** A Memoir
-
-**Topic:** Memoir of faith, addiction and philosophy
-
 [Search Amazon for Will and Attention by Meghan O’Gieblyn](https://www.amazon.com/s?k=Will+and+Attention+Meghan+O%E2%80%99Gieblyn)
 
 ### You Won’t Get Free of It {#book-you-won-t-get-free-of-it}
+
+Essays on motherhood and family relationships.
 
 **Author:** Rachel Aviv
 
@@ -2432,11 +2392,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Topic:** Essays on motherhood and family relationships
-
 [Search Amazon for You Won’t Get Free of It by Rachel Aviv](https://www.amazon.com/s?k=You+Won%E2%80%99t+Get+Free+of+It+Rachel+Aviv)
 
-### 1873 {#book-1873}
+### 1873: The Rothschilds, the First Great Depression, and the Making of the Modern World {#book-1873}
+
+Financial panic and banking history.
 
 **Author:** Liaquat Ahamed
 
@@ -2446,13 +2406,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Press
 
-**Subtitle:** The Rothschilds, the First Great Depression, and the Making of the Modern World
-
-**Topic:** Financial panic and banking history
-
 [Search Amazon for 1873 by Liaquat Ahamed](https://www.amazon.com/s?k=1873+Liaquat+Ahamed)
 
-### Country of Lords {#book-country-of-lords}
+### Country of Lords: Neo-Aristocrats, Social Darwinists, Tech Utopians, and the Long Fight Against Equality in America {#book-country-of-lords}
+
+Wealth and political power in America.
 
 **Author:** Kim Phillips-Fein
 
@@ -2462,13 +2420,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Norton
 
-**Subtitle:** Neo-Aristocrats, Social Darwinists, Tech Utopians, and the Long Fight Against Equality in America
-
-**Topic:** Wealth and political power in America
-
 [Search Amazon for Country of Lords by Kim Phillips-Fein](https://www.amazon.com/s?k=Country+of+Lords+Kim+Phillips-Fein)
 
-### End Times Fascism {#book-end-times-fascism}
+### End Times Fascism: And the Fight for the Living World {#book-end-times-fascism}
+
+Right-wing politics and climate.
 
 **Author:** Naomi Klein and Astra Taylor
 
@@ -2478,13 +2434,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Norton
 
-**Subtitle:** And the Fight for the Living World
-
-**Topic:** Right-wing politics and climate
-
 [Search Amazon for End Times Fascism by Naomi Klein and Astra Taylor](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor)
 
-### Here Where We Live Is Our Country {#book-here-where-we-live-is-our-country}
+### Here Where We Live Is Our Country: The Story of the Jewish Bund {#book-here-where-we-live-is-our-country}
+
+Here Where We Live Is Our Country: The Story of the Jewish Bund is a 2026 book by American artist and writer Molly Crabapple in which she narrates the history of The General Jewish Labour Bund, an anti-Zionist socialist party of the Eastern European Jewish working class founded by revolutionaries in Vilna in the Russian Empire in 1897. (From [Wikipedia: Here Where We Live Is Our Country](https://en.wikipedia.org/wiki/Here_Where_We_Live_Is_Our_Country), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Molly Crabapple
 
@@ -2494,13 +2448,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** One World
 
-**Subtitle:** The Story of the Jewish Bund
-
-**Topic:** Jewish labor organizing
-
 [Search Amazon for Here Where We Live Is Our Country by Molly Crabapple](https://www.amazon.com/s?k=Here+Where+We+Live+Is+Our+Country+Molly+Crabapple)
 
-### Holding Lightning {#book-holding-lightning}
+### Holding Lightning: The Life, Loves, and Art of Whitney Houston {#book-holding-lightning}
+
+Whitney Houston biography.
 
 **Author:** Emily Lordi
 
@@ -2510,13 +2462,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Mariner
 
-**Subtitle:** The Life, Loves, and Art of Whitney Houston
-
-**Topic:** Whitney Houston biography
-
 [Search Amazon for Holding Lightning by Emily Lordi](https://www.amazon.com/s?k=Holding+Lightning+Emily+Lordi)
 
-### I Eat the Stars {#book-i-eat-the-stars}
+### I Eat the Stars: How to Live Fully and Beautifully in a Collapsing World {#book-i-eat-the-stars}
+
+Living with the risk of social collapse.
 
 **Author:** Sarah Wilson
 
@@ -2526,13 +2476,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Life
 
-**Subtitle:** How to Live Fully and Beautifully in a Collapsing World
-
-**Topic:** Living with the risk of social collapse
-
 [Search Amazon for I Eat the Stars by Sarah Wilson](https://www.amazon.com/s?k=I+Eat+the+Stars+Sarah+Wilson)
 
-### Kings and Pawns {#book-kings-and-pawns}
+### Kings and Pawns: Jackie Robinson and Paul Robeson in America {#book-kings-and-pawns}
+
+Robinson, Robeson and Cold War politics.
 
 **Author:** Howard Bryant
 
@@ -2542,13 +2490,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Mariner
 
-**Subtitle:** Jackie Robinson and Paul Robeson in America
-
-**Topic:** Robinson, Robeson and Cold War politics
-
 [Search Amazon for Kings and Pawns by Howard Bryant](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant)
 
-### Leaving Home {#book-leaving-home}
+### Leaving Home: A Memoir in Full Colour {#book-leaving-home}
+
+Illustrated memoir.
 
 **Author:** Mark Haddon
 
@@ -2558,13 +2504,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Doubleday
 
-**Subtitle:** A Memoir in Full Colour
-
-**Topic:** Illustrated memoir
-
 [Search Amazon for Leaving Home by Mark Haddon](https://www.amazon.com/s?k=Leaving+Home+Mark+Haddon)
 
-### Man in the Mirror {#book-man-in-the-mirror}
+### Man in the Mirror: Hope, Struggle, and Belonging in an American City {#book-man-in-the-mirror}
+
+Jordan Neely and the New York subway.
 
 **Author:** Anand Giridharadas
 
@@ -2574,13 +2518,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Subtitle:** Hope, Struggle, and Belonging in an American City
-
-**Topic:** Jordan Neely and the New York subway
-
 [Search Amazon for Man in the Mirror by Anand Giridharadas](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas)
 
-### The Mattering Instinct {#book-the-mattering-instinct}
+### The Mattering Instinct: How Our Deepest Longing Drives Us and Divides Us {#book-the-mattering-instinct}
+
+Philosophy of personal significance.
 
 **Author:** Rebecca Newberger Goldstein
 
@@ -2590,13 +2532,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Liveright
 
-**Subtitle:** How Our Deepest Longing Drives Us and Divides Us
-
-**Topic:** Philosophy of personal significance
-
 [Search Amazon for The Mattering Instinct by Rebecca Newberger Goldstein](https://www.amazon.com/s?k=The+Mattering+Instinct+Rebecca+Newberger+Goldstein)
 
-### Metropolitans {#book-metropolitans}
+### Metropolitans: New York Baseball, Class Struggle, and the People’s Team {#book-metropolitans}
+
+Baseball and social class.
 
 **Author:** A.M. Gittlitz
 
@@ -2606,13 +2546,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Astra House
 
-**Subtitle:** New York Baseball, Class Struggle, and the People’s Team
-
-**Topic:** Baseball and social class
-
 [Search Amazon for Metropolitans by A.M. Gittlitz](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz)
 
-### Nothing Random {#book-nothing-random}
+### Nothing Random: Bennett Cerf and the Publishing House He Built {#book-nothing-random}
+
+Bennett Cerf and Random House.
 
 **Author:** Gayle Feldman
 
@@ -2622,13 +2560,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House
 
-**Subtitle:** Bennett Cerf and the Publishing House He Built
-
-**Topic:** Bennett Cerf and Random House
-
 [Search Amazon for Nothing Random by Gayle Feldman](https://www.amazon.com/s?k=Nothing+Random+Gayle+Feldman)
 
-### Our Arab {#book-our-arab}
+### Our Arab: On Longing, Belonging, and Hope {#book-our-arab}
+
+Arab identity and family.
 
 **Author:** Zaina Arafat
 
@@ -2638,13 +2574,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Little, Brown
 
-**Subtitle:** On Longing, Belonging, and Hope
-
-**Topic:** Arab identity and family
-
 [Search Amazon for Our Arab by Zaina Arafat](https://www.amazon.com/s?k=Our+Arab+Zaina+Arafat)
 
-### The Proof in the Code {#book-the-proof-in-the-code}
+### The Proof in the Code: How a Truth Machine Is Transforming Math and AI {#book-the-proof-in-the-code}
+
+Artificial intelligence and mathematical proof.
 
 **Author:** Kevin Hartnett
 
@@ -2654,13 +2588,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Quanta
 
-**Subtitle:** How a Truth Machine Is Transforming Math and AI
-
-**Topic:** Artificial intelligence and mathematical proof
-
 [Search Amazon for The Proof in the Code by Kevin Hartnett](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett)
 
-### Q {#book-q}
+### Q: The Hidden Power of Questions in a World That Wants Answers {#book-q}
+
+The philosophy of asking questions.
 
 **Author:** Lani Watson
 
@@ -2670,13 +2602,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Viking
 
-**Subtitle:** The Hidden Power of Questions in a World That Wants Answers
-
-**Topic:** The philosophy of asking questions
-
 [Search Amazon for Q by Lani Watson](https://www.amazon.com/s?k=Q+Lani+Watson)
 
-### The Score {#book-the-score}
+### The Score: How to Stop Playing Somebody Else’s Game {#book-the-score}
+
+The Score: How to Stop Playing Somebody Else's Game is a book by C. Thi Nguyen. (From [Wikipedia: The Score](https://en.wikipedia.org/wiki/The_Score_(book)), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** C. Thi Nguyen
 
@@ -2686,13 +2616,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Penguin Press
 
-**Subtitle:** How to Stop Playing Somebody Else’s Game
-
-**Topic:** How scores shape behavior
-
 [Search Amazon for The Score by C. Thi Nguyen](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen)
 
-### Small Town Girls {#book-small-town-girls}
+### Small Town Girls: A Writer’s Memoir {#book-small-town-girls}
+
+West Virginia childhood.
 
 **Author:** Jayne Anne Phillips
 
@@ -2702,13 +2630,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Subtitle:** A Writer’s Memoir
-
-**Topic:** West Virginia childhood
-
 [Search Amazon for Small Town Girls by Jayne Anne Phillips](https://www.amazon.com/s?k=Small+Town+Girls+Jayne+Anne+Phillips)
 
-### Spawning Season {#book-spawning-season}
+### Spawning Season: An Experiment in Queer Parenthood {#book-spawning-season}
+
+Biology and queer parenthood.
 
 **Author:** Joseph Osmundson
 
@@ -2718,13 +2644,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Bloomsbury
 
-**Subtitle:** An Experiment in Queer Parenthood
-
-**Topic:** Biology and queer parenthood
-
 [Search Amazon for Spawning Season by Joseph Osmundson](https://www.amazon.com/s?k=Spawning+Season+Joseph+Osmundson)
 
-### When the World Sleeps {#book-when-the-world-sleeps}
+### When the World Sleeps: Stories, Words, and Wounds of Palestine {#book-when-the-world-sleeps}
+
+Palestinian lives.
 
 **Author:** Francesca Albanese
 
@@ -2734,15 +2658,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Other Press
 
-**Subtitle:** Stories, Words, and Wounds of Palestine
-
-**Topic:** Palestinian lives
-
 **Translation:** from the Italian by Gregory Conti
 
 [Search Amazon for When the World Sleeps by Francesca Albanese](https://www.amazon.com/s?k=When+the+World+Sleeps+Francesca+Albanese)
 
-### A Year with Gilbert White {#book-a-year-with-gilbert-white}
+### A Year with Gilbert White: The First Great Nature Writer {#book-a-year-with-gilbert-white}
+
+Biography of a naturalist.
 
 **Author:** Jenny Uglow
 
@@ -2752,13 +2674,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Farrar, Straus and Giroux
 
-**Subtitle:** The First Great Nature Writer
-
-**Topic:** Biography of a naturalist
-
 [Search Amazon for A Year with Gilbert White by Jenny Uglow](https://www.amazon.com/s?k=A+Year+with+Gilbert+White+Jenny+Uglow)
 
-### Backtalker {#book-backtalker}
+### Backtalker: An American Memoir {#book-backtalker}
+
+Backtalker: An American Memoir is a 2026 autobiography by legal scholar Kimberlé Crenshaw. Published by Simon & Schuster on May 5, the book details her early life and personal conceptualization of intersectionality and critical race theory (CRT). It also divulges into her reaction to the 2020s critical race theory controversies, simultaneously serving as a refutation of accusations that her work was a "European import" based on cultural Marxism and "identity politics on steroids". (From [Wikipedia: Backtalker](https://en.wikipedia.org/wiki/Backtalker), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Kimberlé Williams Crenshaw
 
@@ -2766,13 +2686,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 206 of 262
 
-**Subtitle:** An American Memoir
-
-**Topic:** Memoir of a legal scholar and civil rights advocate
-
 [Search Amazon for Backtalker by Kimberlé Williams Crenshaw](https://www.amazon.com/s?k=Backtalker+Kimberl%C3%A9+Williams+Crenshaw)
 
-### Crossing the Wine-Dark Sea {#book-crossing-the-wine-dark-sea}
+### Crossing the Wine-Dark Sea: Journeys Through Ancient Literature {#book-crossing-the-wine-dark-sea}
+
+Reading and interpreting ancient literature.
 
 **Author:** Emily Wilson
 
@@ -2780,13 +2698,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 208 of 262
 
-**Subtitle:** Journeys Through Ancient Literature
-
-**Topic:** Reading and interpreting ancient literature
-
 [Search Amazon for Crossing the Wine-Dark Sea by Emily Wilson](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson)
 
-### Dispatches from Rural America {#book-dispatches-from-rural-america}
+### Dispatches from Rural America: Sixteen Essays {#book-dispatches-from-rural-america}
+
+Essays on rural American life.
 
 **Author:** Wendell Berry
 
@@ -2794,13 +2710,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 209 of 262
 
-**Subtitle:** Sixteen Essays
-
-**Topic:** Essays on rural American life
-
 [Search Amazon for Dispatches from Rural America by Wendell Berry](https://www.amazon.com/s?k=Dispatches+from+Rural+America+Wendell+Berry)
 
 ### Fear and Fury {#book-fear-and-fury}
+
+Fear and Fury: The Reagan Eighties, the Bernie Goetz Shootings, and the Rebirth of White Rage is a nonfiction book by Heather Ann Thompson. The book revisits the 1984 New York City Subway shooting, a significant moment in the history of New York City in which a middle-aged white man, Bernie Goetz, shot four black teenagers when one asked for five dollars on the subway. (From [Wikipedia: Fear and Fury](https://en.wikipedia.org/wiki/Fear_and_Fury), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Heather Ann Thompson
 
@@ -2808,11 +2722,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 214 of 262
 
-**Topic:** Race, politics and media in the 1980s United States
-
 [Search Amazon for Fear and Fury by Heather Ann Thompson](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson)
 
-### How to Look Away {#book-how-to-look-away}
+### How to Look Away: On American Cruelty and the Refusal to Disappear {#book-how-to-look-away}
+
+Social cruelty and public attention.
 
 **Author:** Daniel Peña
 
@@ -2820,13 +2734,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 219 of 262
 
-**Subtitle:** On American Cruelty and the Refusal to Disappear
-
-**Topic:** Social cruelty and public attention
-
 [Search Amazon for How to Look Away by Daniel Peña](https://www.amazon.com/s?k=How+to+Look+Away+Daniel+Pe%C3%B1a)
 
-### How to Rule the World {#book-how-to-rule-the-world}
+### How to Rule the World: An Education in Power at Stanford University {#book-how-to-rule-the-world}
+
+How to Rule the World: An Education in Power at Stanford University is a nonfiction book written by Theo Baker that provides a critical look at the culture of Stanford University from his perspective as a freshman and computer programmer in 2022. As a reporter for The Stanford Daily, a student newspaper, Baker was instrumental in the investigation and subsequent resignation of then Stanford University president Marc Tessier-Lavigne the following year. The book was published by Penguin Press in May 2026. (From [Wikipedia: How to Rule the World](https://en.wikipedia.org/wiki/How_to_Rule_the_World), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Theo Baker
 
@@ -2834,13 +2746,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 220 of 262
 
-**Subtitle:** An Education in Power at Stanford University
-
-**Topic:** Power and student life at Stanford
-
 [Search Amazon for How to Rule the World by Theo Baker](https://www.amazon.com/s?k=How+to+Rule+the+World+Theo+Baker)
 
-### A Hymn to Life {#book-a-hymn-to-life}
+### A Hymn to Life: Shame Has to Change Sides {#book-a-hymn-to-life}
+
+Memoir about survival and challenging shame.
 
 **Author:** Gisèle Pelicot
 
@@ -2848,13 +2758,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 222 of 262
 
-**Subtitle:** Shame Has to Change Sides
-
-**Topic:** Memoir about survival and challenging shame
-
 [Search Amazon for A Hymn to Life by Gisèle Pelicot](https://www.amazon.com/s?k=A+Hymn+to+Life+Gis%C3%A8le+Pelicot)
 
-### I Choose My Beginning {#book-i-choose-my-beginning}
+### I Choose My Beginning: A Story of Courage and Activism {#book-i-choose-my-beginning}
+
+Memoir of survival and human rights advocacy.
 
 **Author:** Nadia Murad with Jenna Krajeski
 
@@ -2864,10 +2772,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Summit Books
 
-**Subtitle:** A Story of Courage and Activism
-
-**Topic:** Memoir of survival and human rights advocacy
-
 **Contributors:** Foreword by Gloria Steinem
 
 **Listed formats:** E-book; audiobook download
@@ -2876,7 +2780,9 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 [Search Amazon for I Choose My Beginning by Nadia Murad with Jenna Krajeski](https://www.amazon.com/s?k=I+Choose+My+Beginning+Nadia+Murad+with+Jenna+Krajeski)
 
-### In the Days of My Youth I Was Told What It Means to Be a Man {#book-in-the-days-of-my-youth-i-was-told-what-it-means-to-be-a-man}
+### In the Days of My Youth I Was Told What It Means to Be a Man: A Memoir {#book-in-the-days-of-my-youth-i-was-told-what-it-means-to-be-a-man}
+
+Memoir of masculinity and growing up.
 
 **Author:** Tom Junod
 
@@ -2884,13 +2790,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 224 of 262
 
-**Subtitle:** A Memoir
-
-**Topic:** Memoir of masculinity and growing up
-
 [Search Amazon for In the Days of My Youth I Was Told What It Means to Be a Man by Tom Junod](https://www.amazon.com/s?k=In+the+Days+of+My+Youth+I+Was+Told+What+It+Means+to+Be+a+Man+Tom+Junod)
 
-### Let the Poets Govern {#book-let-the-poets-govern}
+### Let the Poets Govern: A Declaration of Freedom {#book-let-the-poets-govern}
+
+Freedom and the role of poetry in public life.
 
 **Author:** Camonghne Felix
 
@@ -2898,13 +2802,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 227 of 262
 
-**Subtitle:** A Declaration of Freedom
-
-**Topic:** Freedom and the role of poetry in public life
-
 [Search Amazon for Let the Poets Govern by Camonghne Felix](https://www.amazon.com/s?k=Let+the+Poets+Govern+Camonghne+Felix)
 
-### The Nerd Reich {#book-the-nerd-reich}
+### The Nerd Reich: Silicon Valley Fascism and the War on Democracy {#book-the-nerd-reich}
+
+The Nerd Reich: Silicon Valley Fascism and the War on Democracy is a 2026 non-fiction book by American journalist Gil Durán, who argues that some venture capitalists in Silicon Valley use technologies such as cryptocurrency and artificial intelligence to undermine democracy in the United States in an attempt to establish a new form of governance resembling a corporate dictatorship. To mitigate these threats, Durán suggests banning crypto, identifying network state proposals as anti-government extremism, breaking up tech monopolies, and regulating AI. (From [Wikipedia: The Nerd Reich](https://en.wikipedia.org/wiki/The_Nerd_Reich), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Gil Durán
 
@@ -2912,13 +2814,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 230 of 262
 
-**Subtitle:** Silicon Valley Fascism and the War on Democracy
-
-**Topic:** Technology industry politics and democracy
-
 [Search Amazon for The Nerd Reich by Gil Durán](https://www.amazon.com/s?k=The+Nerd+Reich+Gil+Dur%C3%A1n)
 
-### Never Say Die {#book-never-say-die}
+### Never Say Die: A Memoir {#book-never-say-die}
+
+Memoir by the actor Ke Huy Quan.
 
 **Author:** Ke Huy Quan
 
@@ -2926,13 +2826,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 231 of 262
 
-**Subtitle:** A Memoir
-
-**Topic:** Memoir by the actor Ke Huy Quan
-
 [Search Amazon for Never Say Die by Ke Huy Quan](https://www.amazon.com/s?k=Never+Say+Die+Ke+Huy+Quan)
 
-### On Witness and Respair {#book-on-witness-and-respair}
+### On Witness and Respair: Essays {#book-on-witness-and-respair}
+
+Essays on bearing witness.
 
 **Author:** Jesmyn Ward
 
@@ -2940,13 +2838,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 233 of 262
 
-**Subtitle:** Essays
-
-**Topic:** Essays on bearing witness
-
 [Search Amazon for On Witness and Respair by Jesmyn Ward](https://www.amazon.com/s?k=On+Witness+and+Respair+Jesmyn+Ward)
 
-### The Only Thing There Is to Want {#book-the-only-thing-there-is-to-want}
+### The Only Thing There Is to Want: A Memoir of Three Loves {#book-the-only-thing-there-is-to-want}
+
+Memoir about love and relationships.
 
 **Author:** Sarah Hepola
 
@@ -2954,13 +2850,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 234 of 262
 
-**Subtitle:** A Memoir of Three Loves
-
-**Topic:** Memoir about love and relationships
-
 [Search Amazon for The Only Thing There Is to Want by Sarah Hepola](https://www.amazon.com/s?k=The+Only+Thing+There+Is+to+Want+Sarah+Hepola)
 
 ### Redwood {#book-redwood}
+
+Espionage during the Cold War.
 
 **Author:** Ben Macintyre
 
@@ -2968,11 +2862,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 236 of 262
 
-**Topic:** Espionage during the Cold War
-
 [Search Amazon for Redwood by Ben Macintyre](https://www.amazon.com/s?k=Redwood+Ben+Macintyre)
 
-### The Renoir Girls {#book-the-renoir-girls}
+### The Renoir Girls: A Hidden History of Art, War & Betrayal {#book-the-renoir-girls}
+
+Art, war and family history.
 
 **Author:** Catherine Ostler
 
@@ -2980,13 +2874,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 237 of 262
 
-**Subtitle:** A Hidden History of Art, War & Betrayal
-
-**Topic:** Art, war and family history
-
 [Search Amazon for The Renoir Girls by Catherine Ostler](https://www.amazon.com/s?k=The+Renoir+Girls+Catherine+Ostler)
 
-### Seasons of Fury {#book-seasons-of-fury}
+### Seasons of Fury: Four Families and the Rise of Islamophobia in America {#book-seasons-of-fury}
+
+Seasons of Fury: Four Families and the Rise of Islamophobia in America is a 2026 non-fiction book by the American journalist Rozina Ali, published by Crown. Through the experiences of four families over roughly eight decades, it examines government surveillance and discrimination against Muslim Americans. Ali argues that policies introduced after the September 11 attacks continued an established pattern of suspicion toward Muslim communities. The book was longlisted for the 2026 National Book Award for Nonfiction. (From [Wikipedia: Seasons of Fury](https://en.wikipedia.org/wiki/Seasons_of_Fury), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Rozina Ali
 
@@ -2994,13 +2886,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 239 of 262
 
-**Subtitle:** Four Families and the Rise of Islamophobia in America
-
-**Topic:** Islamophobia in the United States
-
 [Search Amazon for Seasons of Fury by Rozina Ali](https://www.amazon.com/s?k=Seasons+of+Fury+Rozina+Ali)
 
-### Something We Said {#book-something-we-said}
+### Something We Said: Richard Pryor, a Notorious Word, and Me {#book-something-we-said}
+
+Language, race and Richard Pryor.
 
 **Author:** Elizabeth Stordeur Pryor
 
@@ -3008,13 +2898,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 241 of 262
 
-**Subtitle:** Richard Pryor, a Notorious Word, and Me
-
-**Topic:** Language, race and Richard Pryor
-
 [Search Amazon for Something We Said by Elizabeth Stordeur Pryor](https://www.amazon.com/s?k=Something+We+Said+Elizabeth+Stordeur+Pryor)
 
-### Strangers {#book-strangers}
+### Strangers: A Memoir of Marriage {#book-strangers}
+
+A memoir about marriage and its breakdown.
 
 **Author:** Belle Burden
 
@@ -3022,13 +2910,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 243 of 262
 
-**Subtitle:** A Memoir of Marriage
-
-**Topic:** A memoir about marriage and its breakdown
-
 [Search Amazon for Strangers by Belle Burden](https://www.amazon.com/s?k=Strangers+Belle+Burden)
 
-### Ten Lives {#book-ten-lives}
+### Ten Lives: How What We Have Shapes Who We Are {#book-ten-lives}
+
+The relationship of possessions to identity.
 
 **Author:** Mona Chalabi
 
@@ -3036,13 +2922,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 248 of 262
 
-**Subtitle:** How What We Have Shapes Who We Are
-
-**Topic:** The relationship of possessions to identity
-
 [Search Amazon for Ten Lives by Mona Chalabi](https://www.amazon.com/s?k=Ten+Lives+Mona+Chalabi)
 
-### Ugly {#book-ugly}
+### Ugly: A Letter to My Daughter {#book-ugly}
+
+Personal reflections addressed to the author’s daughter.
 
 **Author:** Stephanie Fairyington
 
@@ -3050,13 +2934,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 254 of 262
 
-**Subtitle:** A Letter to My Daughter
-
-**Topic:** Personal reflections addressed to the author’s daughter
-
 [Search Amazon for Ugly by Stephanie Fairyington](https://www.amazon.com/s?k=Ugly+Stephanie+Fairyington)
 
-### An Unexpected Life {#book-an-unexpected-life}
+### An Unexpected Life: A Memoir {#book-an-unexpected-life}
+
+Memoir by the feminist activist Gloria Steinem.
 
 **Author:** Gloria Steinem
 
@@ -3064,13 +2946,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 256 of 262
 
-**Subtitle:** A Memoir
-
-**Topic:** Memoir by the feminist activist Gloria Steinem
-
 [Search Amazon for An Unexpected Life by Gloria Steinem](https://www.amazon.com/s?k=An+Unexpected+Life+Gloria+Steinem)
 
-### The Wall Dancers {#book-the-wall-dancers}
+### The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet {#book-the-wall-dancers}
+
+Online expression and connection in China.
 
 **Author:** Yi-Ling Liu
 
@@ -3078,13 +2958,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 260 of 262
 
-**Subtitle:** Searching for Freedom and Connection on the Chinese Internet
-
-**Topic:** Online expression and connection in China
-
 [Search Amazon for The Wall Dancers by Yi-Ling Liu](https://www.amazon.com/s?k=The+Wall+Dancers+Yi-Ling+Liu)
 
-### When Trees Testify {#book-when-trees-testify}
+### When Trees Testify: Science, Wisdom, History, and America’s Black Botanical Legacy {#book-when-trees-testify}
+
+Botany, history and Black Americans’ knowledge of plants.
 
 **Author:** Beronda L. Montgomery
 
@@ -3092,15 +2970,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 261 of 262
 
-**Subtitle:** Science, Wisdom, History, and America’s Black Botanical Legacy
-
-**Topic:** Botany, history and Black Americans’ knowledge of plants
-
 [Search Amazon for When Trees Testify by Beronda L. Montgomery](https://www.amazon.com/s?k=When+Trees+Testify+Beronda+L.+Montgomery)
 
 ## Picture Books (19) {#kind-picture-books}
 
-### And Then We Saw the Bag... {#book-and-then-we-saw-the-bag}
+### And Then We Saw the Bag...: Trash to Them, Treasure to Us {#book-and-then-we-saw-the-bag}
+
+Children reclaim belongings discarded by parents.
 
 **Author:** Emma AdBåge
 
@@ -3110,15 +2986,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Arctis
 
-**Subtitle:** Trash to Them, Treasure to Us
-
-**Topic:** Children reclaim belongings discarded by parents
-
 **Translation:** from the Swedish by Melissa Bowers
 
 [Search Amazon for And Then We Saw the Bag... by Emma AdBåge](https://www.amazon.com/s?k=And+Then+We+Saw+the+Bag...+Emma+AdB%C3%A5ge)
 
 ### Dad {#book-dad}
+
+Animal fathers and imperfect caregiving.
 
 **Author:** Christian Robinson
 
@@ -3128,11 +3002,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Balzer + Bray
 
-**Topic:** Animal fathers and imperfect caregiving
-
 [Search Amazon for Dad by Christian Robinson](https://www.amazon.com/s?k=Dad+Christian+Robinson)
 
 ### Goodbye, Koi {#book-goodbye-koi}
+
+Moving house and saying goodbye to a pet.
 
 **Author:** Jack Wong
 
@@ -3142,11 +3016,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Orchard
 
-**Topic:** Moving house and saying goodbye to a pet
-
 [Search Amazon for Goodbye, Koi by Jack Wong](https://www.amazon.com/s?k=Goodbye%2C+Koi+Jack+Wong)
 
 ### The House with Nobody in It {#book-the-house-with-nobody-in-it}
+
+Illustrated ghost story.
 
 **Author:** Jon Klassen
 
@@ -3156,11 +3030,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Candlewick
 
-**Topic:** Illustrated ghost story
-
 [Search Amazon for The House with Nobody in It by Jon Klassen](https://www.amazon.com/s?k=The+House+with+Nobody+in+It+Jon+Klassen)
 
 ### I Am Here {#book-i-am-here}
+
+Early language and a child's changing perspective.
 
 **Author:** Kim Hyo-eun
 
@@ -3170,13 +3044,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Scribble US
 
-**Topic:** Early language and a child's changing perspective
-
 **Translation:** from the Korean by Aerin Park
 
 [Search Amazon for I Am Here by Kim Hyo-eun](https://www.amazon.com/s?k=I+Am+Here+Kim+Hyo-eun)
 
 ### I Am the Mountain {#book-i-am-the-mountain}
+
+Nature through seasonal and sensory changes.
 
 **Author:** Steven Weinberg
 
@@ -3186,11 +3060,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Holiday House/Porter
 
-**Topic:** Nature through seasonal and sensory changes
-
 [Search Amazon for I Am the Mountain by Steven Weinberg](https://www.amazon.com/s?k=I+Am+the+Mountain+Steven+Weinberg)
 
 ### I Will Eat You in the End {#book-i-will-eat-you-in-the-end}
+
+Animals, friendship and the life cycle.
 
 **Author:** David Duff
 
@@ -3200,13 +3074,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Holiday House/Porter
 
-**Topic:** Animals, friendship and the life cycle
-
 **Contributors:** Illustrated by Marianna Coppo
 
 [Search Amazon for I Will Eat You in the End by David Duff](https://www.amazon.com/s?k=I+Will+Eat+You+in+the+End+David+Duff)
 
 ### Loops {#book-loops}
+
+Learning to tie shoes and building confidence.
 
 **Author:** Jashar Awan
 
@@ -3216,11 +3090,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Simon & Schuster
 
-**Topic:** Learning to tie shoes and building confidence
-
 [Search Amazon for Loops by Jashar Awan](https://www.amazon.com/s?k=Loops+Jashar+Awan)
 
 ### The Muéganos {#book-the-muéganos}
+
+A rabbit family and a child's growing independence.
 
 **Author:** Jaque Jours
 
@@ -3230,11 +3104,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Transit
 
-**Topic:** A rabbit family and a child's growing independence
-
 [Search Amazon for The Muéganos by Jaque Jours](https://www.amazon.com/s?k=The+Mu%C3%A9ganos+Jaque+Jours)
 
 ### Navigating Night {#book-navigating-night}
+
+Family, migration and finding one's way.
 
 **Author:** Julie Leung
 
@@ -3244,13 +3118,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House/Schwartz
 
-**Topic:** Family, migration and finding one's way
-
 **Contributors:** Illustrated by Angie Kang
 
 [Search Amazon for Navigating Night by Julie Leung](https://www.amazon.com/s?k=Navigating+Night+Julie+Leung)
 
 ### The Ones Who Came Before {#book-the-ones-who-came-before}
+
+Indigenous heritage and family connections.
 
 **Author:** Kevin Maillard
 
@@ -3260,13 +3134,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Roaring Brook
 
-**Topic:** Indigenous heritage and family connections
-
 **Contributors:** Illustrated by Sibu T.P.
 
 [Search Amazon for The Ones Who Came Before by Kevin Maillard](https://www.amazon.com/s?k=The+Ones+Who+Came+Before+Kevin+Maillard)
 
-### Open {#book-open}
+### Open: Every Seed Has Its Moment {#book-open}
+
+A seed's growth and potential.
 
 **Author:** Robert Agis
 
@@ -3276,15 +3150,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Candlewick
 
-**Subtitle:** Every Seed Has Its Moment
-
-**Topic:** A seed's growth and potential
-
 **Contributors:** Illustrated by Sarah Jacoby
 
 [Search Amazon for Open by Robert Agis](https://www.amazon.com/s?k=Open+Robert+Agis)
 
 ### A Riddle of Eels {#book-a-riddle-of-eels}
+
+The mysterious lives of eels.
 
 **Author:** Nicholas Day
 
@@ -3294,13 +3166,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House Studio
 
-**Topic:** The mysterious lives of eels
-
 **Contributors:** Illustrated by Corey R. Tabor
 
 [Search Amazon for A Riddle of Eels by Nicholas Day](https://www.amazon.com/s?k=A+Riddle+of+Eels+Nicholas+Day)
 
 ### Story Rug {#book-story-rug}
+
+Classmates create a shared textile.
 
 **Author:** Sophie Blackall
 
@@ -3310,13 +3182,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Little, Brown
 
-**Topic:** Classmates create a shared textile
-
 **Contributors:** Illustrated by Phoebe Wahl
 
 [Search Amazon for Story Rug by Sophie Blackall](https://www.amazon.com/s?k=Story+Rug+Sophie+Blackall)
 
 ### The Sweetest of Lemons {#book-the-sweetest-of-lemons}
+
+Family road trip and folk storytelling.
 
 **Author:** Daniel Nayeri
 
@@ -3326,13 +3198,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Levine Querido
 
-**Topic:** Family road trip and folk storytelling
-
 **Contributors:** Illustrated by Rahele Jomepour Bell
 
 [Search Amazon for The Sweetest of Lemons by Daniel Nayeri](https://www.amazon.com/s?k=The+Sweetest+of+Lemons+Daniel+Nayeri)
 
-### Troubled Waters {#book-troubled-waters}
+### Troubled Waters: A River’s Journey Toward Justice {#book-troubled-waters}
+
+Alabama River and the history of civil rights.
 
 **Author:** Carole Boston Weatherford
 
@@ -3342,15 +3214,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Bloomsbury
 
-**Subtitle:** A River’s Journey Toward Justice
-
-**Topic:** Alabama River and the history of civil rights
-
 **Contributors:** Illustrated by Bryan Collier
 
 [Search Amazon for Troubled Waters by Carole Boston Weatherford](https://www.amazon.com/s?k=Troubled+Waters+Carole+Boston+Weatherford)
 
 ### A Very Good Parade {#book-a-very-good-parade}
+
+A child brings a community together through celebration.
 
 **Author:** Eleanor Davis
 
@@ -3360,11 +3230,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Abrams
 
-**Topic:** A child brings a community together through celebration
-
 [Search Amazon for A Very Good Parade by Eleanor Davis](https://www.amazon.com/s?k=A+Very+Good+Parade+Eleanor+Davis)
 
 ### While We’re Here {#book-while-we-re-here}
+
+Unexpected pleasures of an unplanned visit.
 
 **Author:** Anne Wynter
 
@@ -3374,13 +3244,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Clarion
 
-**Topic:** Unexpected pleasures of an unplanned visit
-
 **Contributors:** Illustrated by Micha Archer
 
 [Search Amazon for While We’re Here by Anne Wynter](https://www.amazon.com/s?k=While+We%E2%80%99re+Here+Anne+Wynter)
 
 ### The Wise Pickle {#book-the-wise-pickle}
+
+Humorous fable about acceptance.
 
 **Author:** Sarah Howden
 
@@ -3390,8 +3260,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Tundra
 
-**Topic:** Humorous fable about acceptance
-
 **Contributors:** Illustrated by Sabina Hahn
 
 [Search Amazon for The Wise Pickle by Sarah Howden](https://www.amazon.com/s?k=The+Wise+Pickle+Sarah+Howden)
@@ -3399,6 +3267,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 ## Poetry (12) {#kind-poetry}
 
 ### We {#book-we}
+
+Indigenous history, language and resistance.
 
 **Author:** Layli Long Soldier
 
@@ -3408,11 +3278,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Graywolf
 
-**Topic:** Indigenous history, language and resistance
-
 [Search Amazon for We by Layli Long Soldier](https://www.amazon.com/s?k=We+Layli+Long+Soldier)
 
 ### The Channel {#book-the-channel}
+
+Poems on displacement, family and grief.
 
 **Author:** Jana Prikryl
 
@@ -3422,11 +3292,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Norton
 
-**Topic:** Poems on displacement, family and grief
-
 [Search Amazon for The Channel by Jana Prikryl](https://www.amazon.com/s?k=The+Channel+Jana+Prikryl)
 
 ### Killing Spree {#book-killing-spree}
+
+Poems about environmental and social crises.
 
 **Author:** Jorie Graham
 
@@ -3434,11 +3304,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 75.0, from 1 source; place 64 of 262
 
-**Topic:** Poems about environmental and social crises
-
 [Search Amazon for Killing Spree by Jorie Graham](https://www.amazon.com/s?k=Killing+Spree+Jorie+Graham)
 
-### Be Easy {#book-be-easy}
+### Be Easy: New and Selected Poems {#book-be-easy}
+
+New and selected poems on American life.
 
 **Author:** Adrian Matejka
 
@@ -3448,13 +3318,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Liveright
 
-**Subtitle:** New and Selected Poems
-
-**Topic:** New and selected poems on American life
-
 [Search Amazon for Be Easy by Adrian Matejka](https://www.amazon.com/s?k=Be+Easy+Adrian+Matejka)
 
 ### Intifadas {#book-intifadas}
+
+Palestinian diaspora and grief.
 
 **Author:** Edward Salem
 
@@ -3464,11 +3332,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Sarabande
 
-**Topic:** Palestinian diaspora and grief
-
 [Search Amazon for Intifadas by Edward Salem](https://www.amazon.com/s?k=Intifadas+Edward+Salem)
 
-### Still House in the Desert {#book-still-house-in-the-desert}
+### Still House in the Desert: An Eco-Contemplation {#book-still-house-in-the-desert}
+
+Ecology, memory and loss.
 
 **Author:** Brenda Hillman
 
@@ -3478,13 +3346,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Wesleyan University Press
 
-**Subtitle:** An Eco-Contemplation
-
-**Topic:** Ecology, memory and loss
-
 [Search Amazon for Still House in the Desert by Brenda Hillman](https://www.amazon.com/s?k=Still+House+in+the+Desert+Brenda+Hillman)
 
 ### Swirl & Vortex {#book-swirl-vortex}
+
+Collected poems on ordinary lives and imagination.
 
 **Author:** Larry Levis
 
@@ -3494,13 +3360,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Graywolf
 
-**Topic:** Collected poems on ordinary lives and imagination
-
 **Contributors:** Edited by David St. John
 
 [Search Amazon for Swirl & Vortex by Larry Levis](https://www.amazon.com/s?k=Swirl+%26+Vortex+Larry+Levis)
 
 ### America, A Love Story {#book-america-a-love-story}
+
+Poems exploring Black motherhood, US history and national identity.
 
 **Author:** Camille T. Dungy
 
@@ -3508,11 +3374,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 204 of 262
 
-**Topic:** Poems exploring Black motherhood, US history and national identity
-
 [Search Amazon for America, A Love Story by Camille T. Dungy](https://www.amazon.com/s?k=America%2C+A+Love+Story+Camille+T.+Dungy)
 
 ### Freely Frayed {#book-freely-frayed}
+
+Poetry and essays on Korean history, language, empire and translation.
 
 **Author:** Don Mee Choi
 
@@ -3520,11 +3386,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 216 of 262
 
-**Topic:** Poetry and essays on Korean history, language, empire and translation
-
 [Search Amazon for Freely Frayed by Don Mee Choi](https://www.amazon.com/s?k=Freely+Frayed+Don+Mee+Choi)
 
 ### Horses {#book-horses}
+
+Diné poetry on drought, climate change, land and loss.
 
 **Author:** Jake Skeets
 
@@ -3532,11 +3398,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 218 of 262
 
-**Topic:** Diné poetry on drought, climate change, land and loss
-
 [Search Amazon for Horses by Jake Skeets](https://www.amazon.com/s?k=Horses+Jake+Skeets)
 
 ### Staying Still {#book-staying-still}
+
+Poetry about queer desire, hesitation and family history.
 
 **Author:** Hieu Minh Nguyen
 
@@ -3544,11 +3410,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 242 of 262
 
-**Topic:** Poetry about queer desire, hesitation and family history
-
 [Search Amazon for Staying Still by Hieu Minh Nguyen](https://www.amazon.com/s?k=Staying+Still+Hieu+Minh+Nguyen)
 
 ### Tree of Knowledge {#book-tree-of-knowledge}
+
+Poetry connecting personal grief, art, trees and anti-Chinese injustice in California.
 
 **Author:** Victoria Chang
 
@@ -3556,13 +3422,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Points:** 69.9, from 1 source; place 251 of 262
 
-**Topic:** Poetry connecting personal grief, art, trees and anti-Chinese injustice in California
-
 [Search Amazon for Tree of Knowledge by Victoria Chang](https://www.amazon.com/s?k=Tree+of+Knowledge+Victoria+Chang)
 
 ## Religion (4) {#kind-religion}
 
-### Braving the Truth {#book-braving-the-truth}
+### Braving the Truth: Essential Essays for Reckoning with and Reimagining Faith {#book-braving-the-truth}
+
+Essays on Christian faith.
 
 **Author:** Rachel Held Evans
 
@@ -3572,13 +3438,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** HarperOne
 
-**Subtitle:** Essential Essays for Reckoning with and Reimagining Faith
-
-**Topic:** Essays on Christian faith
-
 [Search Amazon for Braving the Truth by Rachel Held Evans](https://www.amazon.com/s?k=Braving+the+Truth+Rachel+Held+Evans)
 
-### The Final Solution to the Jewish Question {#book-the-final-solution-to-the-jewish-question}
+### The Final Solution to the Jewish Question: A Love Story for the Living {#book-the-final-solution-to-the-jewish-question}
+
+The Final Solution to the Jewish Question: A Love Story for the Living is a non-fiction book by American essayist and novelist Dara Horn. It was published on September 1, 2026, by Avid Reader press, an imprint of Simon & Schuster. It is a collection of interconnected essays combining personal reflection, historical analysis and observations spanning the representation of Jewish tradition in public discourse throughout history and the question of how education might more effectively address antisemitism. (From [Wikipedia: The Final Solution to the Jewish Question](https://en.wikipedia.org/wiki/The_Final_Solution_to_the_Jewish_Question), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).)
 
 **Author:** Dara Horn
 
@@ -3588,13 +3452,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Avid Reader
 
-**Subtitle:** A Love Story for the Living
-
-**Topic:** Antisemitism in America
-
 [Search Amazon for The Final Solution to the Jewish Question by Dara Horn](https://www.amazon.com/s?k=The+Final+Solution+to+the+Jewish+Question+Dara+Horn)
 
-### Pretend You Believe {#book-pretend-you-believe}
+### Pretend You Believe: How to Enter Religion {#book-pretend-you-believe}
+
+Jewish practice and belief.
 
 **Author:** Noa Kushner
 
@@ -3604,13 +3466,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Schocken
 
-**Subtitle:** How to Enter Religion
-
-**Topic:** Jewish practice and belief
-
 [Search Amazon for Pretend You Believe by Noa Kushner](https://www.amazon.com/s?k=Pretend+You+Believe+Noa+Kushner)
 
-### We Mend with Gold {#book-we-mend-with-gold}
+### We Mend with Gold: An Immigrant Daughter’s Reckoning with American Christianity {#book-we-mend-with-gold}
+
+Immigration and American Christianity.
 
 **Author:** Kristin T. Lee
 
@@ -3620,15 +3480,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Broadleaf
 
-**Subtitle:** An Immigrant Daughter’s Reckoning with American Christianity
-
-**Topic:** Immigration and American Christianity
-
 [Search Amazon for We Mend with Gold by Kristin T. Lee](https://www.amazon.com/s?k=We+Mend+with+Gold+Kristin+T.+Lee)
 
 ## Romance (6) {#kind-romance}
 
 ### Bad Words {#book-bad-words}
+
+A novelist and a critic.
 
 **Author:** Ríoghnach Robinson
 
@@ -3638,11 +3496,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** St. Martin’s
 
-**Topic:** A novelist and a critic
-
 [Search Amazon for Bad Words by Ríoghnach Robinson](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson)
 
 ### Enemies to Lovers {#book-enemies-to-lovers}
+
+Road trip comedy.
 
 **Author:** Alisha Rai
 
@@ -3652,11 +3510,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Avon
 
-**Topic:** Road trip comedy
-
 [Search Amazon for Enemies to Lovers by Alisha Rai](https://www.amazon.com/s?k=Enemies+to+Lovers+Alisha+Rai)
 
 ### How to Kill a Guy in 10 Dates {#book-how-to-kill-a-guy-in-10-dates}
+
+Dating and danger.
 
 **Author:** Shailee Thompson
 
@@ -3666,11 +3524,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Gallery
 
-**Topic:** Dating and danger
-
 [Search Amazon for How to Kill a Guy in 10 Dates by Shailee Thompson](https://www.amazon.com/s?k=How+to+Kill+a+Guy+in+10+Dates+Shailee+Thompson)
 
 ### The Jezebel List {#book-the-jezebel-list}
+
+Growing up in a strict religious home.
 
 **Author:** Alisa Dean
 
@@ -3680,11 +3538,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Alcove
 
-**Topic:** Growing up in a strict religious home
-
 [Search Amazon for The Jezebel List by Alisa Dean](https://www.amazon.com/s?k=The+Jezebel+List+Alisa+Dean)
 
 ### Score {#book-score}
+
+Contemporary romance.
 
 **Author:** Kennedy Ryan
 
@@ -3694,11 +3552,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Forever
 
-**Topic:** Contemporary romance
-
 [Search Amazon for Score by Kennedy Ryan](https://www.amazon.com/s?k=Score+Kennedy+Ryan)
 
 ### You & Me and You & Me and You & Me {#book-you-me-and-you-me-and-you-me}
+
+A married couple revisits the past through cassette tapes.
 
 **Author:** Josie Lloyd and Emlyn Rees
 
@@ -3708,13 +3566,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Putnam
 
-**Topic:** A married couple revisits the past through cassette tapes
-
 [Search Amazon for You & Me and You & Me and You & Me by Josie Lloyd and Emlyn Rees](https://www.amazon.com/s?k=You+%26+Me+and+You+%26+Me+and+You+%26+Me+Josie+Lloyd+and+Emlyn+Rees)
 
 ## Science Fiction, Fantasy and Horror (8) {#kind-science-fiction-fantasy-and-horror}
 
 ### Mazywood {#book-mazywood}
+
+Black actors and historical horror.
 
 **Author:** Tananarive Due
 
@@ -3724,11 +3582,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Saga
 
-**Topic:** Black actors and historical horror
-
 [Search Amazon for Mazywood by Tananarive Due](https://www.amazon.com/s?k=Mazywood+Tananarive+Due)
 
 ### As You Wake, Break the Shell {#book-as-you-wake-break-the-shell}
+
+Space travel and alien contact.
 
 **Author:** Becky Chambers
 
@@ -3738,11 +3596,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Harper Voyager
 
-**Topic:** Space travel and alien contact
-
 [Search Amazon for As You Wake, Break the Shell by Becky Chambers](https://www.amazon.com/s?k=As+You+Wake%2C+Break+the+Shell+Becky+Chambers)
 
 ### Defy the Dusk {#book-defy-the-dusk}
+
+Postapocalyptic desert fantasy.
 
 **Author:** Danielle L. Jensen
 
@@ -3752,11 +3610,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Del Rey
 
-**Topic:** Postapocalyptic desert fantasy
-
 [Search Amazon for Defy the Dusk by Danielle L. Jensen](https://www.amazon.com/s?k=Defy+the+Dusk+Danielle+L.+Jensen)
 
 ### Honeysuckle {#book-honeysuckle}
+
+Welsh folklore.
 
 **Author:** Bar Fridman-Tell
 
@@ -3766,11 +3624,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Bloomsbury
 
-**Topic:** Welsh folklore
-
 [Search Amazon for Honeysuckle by Bar Fridman-Tell](https://www.amazon.com/s?k=Honeysuckle+Bar+Fridman-Tell)
 
 ### Palaces of the Crow {#book-palaces-of-the-crow}
+
+Speculative survival story.
 
 **Author:** Ray Nayler
 
@@ -3780,11 +3638,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** MCD
 
-**Topic:** Speculative survival story
-
 [Search Amazon for Palaces of the Crow by Ray Nayler](https://www.amazon.com/s?k=Palaces+of+the+Crow+Ray+Nayler)
 
 ### Persona {#book-persona}
+
+Online identity and agoraphobia.
 
 **Author:** Aoife Josie Clements
 
@@ -3794,11 +3652,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Littlepuss
 
-**Topic:** Online identity and agoraphobia
-
 [Search Amazon for Persona by Aoife Josie Clements](https://www.amazon.com/s?k=Persona+Aoife+Josie+Clements)
 
 ### The Poet Empress {#book-the-poet-empress}
+
+Dark fantasy and poetry.
 
 **Author:** Shen Tao
 
@@ -3808,11 +3666,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Bramble
 
-**Topic:** Dark fantasy and poetry
-
 [Search Amazon for The Poet Empress by Shen Tao](https://www.amazon.com/s?k=The+Poet+Empress+Shen+Tao)
 
 ### To Bewitch a Hunter {#book-to-bewitch-a-hunter}
+
+Kidnapping and horror.
 
 **Author:** Luciano Lamberti
 
@@ -3822,8 +3680,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** HarperVia
 
-**Topic:** Kidnapping and horror
-
 **Translation:** from the Spanish by Frank Wynne
 
 [Search Amazon for To Bewitch a Hunter by Luciano Lamberti](https://www.amazon.com/s?k=To+Bewitch+a+Hunter+Luciano+Lamberti)
@@ -3831,6 +3687,8 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 ## Young Adult (15) {#kind-young-adult}
 
 ### As I Dream of You {#book-as-i-dream-of-you}
+
+Graphic novel about grief after a relationship loss.
 
 **Author:** Jennifer Lee
 
@@ -3840,13 +3698,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** First Second
 
-**Topic:** Graphic novel about grief after a relationship loss
-
 **Contributors:** Illustrated by LeUyen Pham
 
 [Search Amazon for As I Dream of You by Jennifer Lee](https://www.amazon.com/s?k=As+I+Dream+of+You+Jennifer+Lee)
 
 ### Beth Is Dead {#book-beth-is-dead}
+
+Modern mystery inspired by Little Women.
 
 **Author:** Katie Bernet
 
@@ -3856,11 +3714,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** S&S/Barley
 
-**Topic:** Modern mystery inspired by Little Women
-
 [Search Amazon for Beth Is Dead by Katie Bernet](https://www.amazon.com/s?k=Beth+Is+Dead+Katie+Bernet)
 
 ### Call of the Dragon {#book-call-of-the-dragon}
+
+African mythology-inspired fantasy about a priestess.
 
 **Author:** Natasha Bowen
 
@@ -3870,11 +3728,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Random House
 
-**Topic:** African mythology-inspired fantasy about a priestess
-
 [Search Amazon for Call of the Dragon by Natasha Bowen](https://www.amazon.com/s?k=Call+of+the+Dragon+Natasha+Bowen)
 
 ### The Celestial Seas {#book-the-celestial-seas}
+
+Space adventure involving a captain's quest for revenge.
 
 **Author:** T.A. Chan
 
@@ -3884,11 +3742,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Viking
 
-**Topic:** Space adventure involving a captain's quest for revenge
-
 [Search Amazon for The Celestial Seas by T.A. Chan](https://www.amazon.com/s?k=The+Celestial+Seas+T.A.+Chan)
 
 ### Children of Owl {#book-children-of-owl}
+
+Lipan Apache mythology and protecting one's home.
 
 **Author:** Darcie Little Badger
 
@@ -3898,13 +3756,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Levine Querido
 
-**Topic:** Lipan Apache mythology and protecting one's home
-
 **Contributors:** Illustrated by Abigail Rajunov
 
 [Search Amazon for Children of Owl by Darcie Little Badger](https://www.amazon.com/s?k=Children+of+Owl+Darcie+Little+Badger)
 
 ### An Expanse of Blue {#book-an-expanse-of-blue}
+
+Verse novel about family and Native Hawaiian identity.
 
 **Author:** Kauakanilehua Māhoe Adams
 
@@ -3914,11 +3772,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Heartdrum
 
-**Topic:** Verse novel about family and Native Hawaiian identity
-
 [Search Amazon for An Expanse of Blue by Kauakanilehua Māhoe Adams](https://www.amazon.com/s?k=An+Expanse+of+Blue+Kauakanilehua+M%C4%81hoe+Adams)
 
 ### Few Blue Skies {#book-few-blue-skies}
+
+Young people challenge corporate environmental harm.
 
 **Author:** Carolina Ixta
 
@@ -3928,11 +3786,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Quill Tree
 
-**Topic:** Young people challenge corporate environmental harm
-
 [Search Amazon for Few Blue Skies by Carolina Ixta](https://www.amazon.com/s?k=Few+Blue+Skies+Carolina+Ixta)
 
-### The Fight of Our Lives {#book-the-fight-of-our-lives}
+### The Fight of Our Lives: AIDS in America {#book-the-fight-of-our-lives}
+
+History of the American AIDS epidemic.
 
 **Author:** Gabriel Duckels and David Levithan
 
@@ -3942,13 +3800,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Knopf
 
-**Subtitle:** AIDS in America
-
-**Topic:** History of the American AIDS epidemic
-
 [Search Amazon for The Fight of Our Lives by Gabriel Duckels and David Levithan](https://www.amazon.com/s?k=The+Fight+of+Our+Lives+Gabriel+Duckels+and+David+Levithan)
 
 ### Queen of Faces {#book-queen-of-faces}
+
+Fantasy of body, identity and war.
 
 **Author:** Petra Lord
 
@@ -3958,11 +3814,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Holt
 
-**Topic:** Fantasy of body, identity and war
-
 [Search Amazon for Queen of Faces by Petra Lord](https://www.amazon.com/s?k=Queen+of+Faces+Petra+Lord)
 
 ### A Scar Like a River {#book-a-scar-like-a-river}
+
+Family abuse, trauma and healing.
 
 **Author:** Lisa Graff
 
@@ -3972,11 +3828,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Little, Brown/Ottaviano
 
-**Topic:** Family abuse, trauma and healing
-
 [Search Amazon for A Scar Like a River by Lisa Graff](https://www.amazon.com/s?k=A+Scar+Like+a+River+Lisa+Graff)
 
 ### Thornbird {#book-thornbird}
+
+Thriller about the family of a convicted killer.
 
 **Author:** E. Kennedy
 
@@ -3986,11 +3842,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Delacorte
 
-**Topic:** Thriller about the family of a convicted killer
-
 [Search Amazon for Thornbird by E. Kennedy](https://www.amazon.com/s?k=Thornbird+E.+Kennedy)
 
 ### Traitors’ Nest {#book-traitors-nest}
+
+Medieval fantasy about a dangerous supernatural contest.
 
 **Author:** Frances Hardinge
 
@@ -4000,11 +3856,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Amulet
 
-**Topic:** Medieval fantasy about a dangerous supernatural contest
-
 [Search Amazon for Traitors’ Nest by Frances Hardinge](https://www.amazon.com/s?k=Traitors%E2%80%99+Nest+Frances+Hardinge)
 
 ### Wake Now in the Fire {#book-wake-now-in-the-fire}
+
+Graphic novel about students resisting book censorship.
 
 **Author:** Jarrett Dapier
 
@@ -4014,13 +3870,13 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Ten Speed Graphic
 
-**Topic:** Graphic novel about students resisting book censorship
-
 **Contributors:** Illustrated by AJ Dungo
 
 [Search Amazon for Wake Now in the Fire by Jarrett Dapier](https://www.amazon.com/s?k=Wake+Now+in+the+Fire+Jarrett+Dapier)
 
 ### Where You’ll Find Us {#book-where-you-ll-find-us}
+
+Queer identity, refuge and magical realism.
 
 **Author:** Jen St. Jude
 
@@ -4030,11 +3886,11 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 
 **Publisher:** Bloomsbury
 
-**Topic:** Queer identity, refuge and magical realism
-
 [Search Amazon for Where You’ll Find Us by Jen St. Jude](https://www.amazon.com/s?k=Where+You%E2%80%99ll+Find+Us+Jen+St.+Jude)
 
 ### Words Spoken True {#book-words-spoken-true}
+
+Historical novel about Cherokee forced removal.
 
 **Author:** Anne Broyles
 
@@ -4043,8 +3899,6 @@ These are the books with dated evidence of an e-book, audiobook or large-print e
 **Points:** 73.3, from 1 source; place 200 of 262
 
 **Publisher:** Scholastic Press
-
-**Topic:** Historical novel about Cherokee forced removal
 
 [Search Amazon for Words Spoken True by Anne Broyles](https://www.amazon.com/s?k=Words+Spoken+True+Anne+Broyles)
 
