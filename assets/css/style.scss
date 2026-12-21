@@ -52,6 +52,9 @@ body { color: $ink; background: $paper; }
     a:hover, a:focus { color: $accent; border-bottom-width: 3px; }
   }
 
+  // A book's cover, in its heading's link, a small picture before the title.
+  h3 a img { height: 5.5em; width: auto; vertical-align: middle; margin: 0 0.8em 0.3em 0; border-radius: 3px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
+
   // The sentences on what the book is about, a little larger than its details.
   h3 + p { font-size: 1.08em; }
 

@@ -29,6 +29,8 @@ Coverage: 292 books from 10 publications across 24 lists.
 
 This directory was published in December 2026. Books are grouped by kind, the kinds in alphabetical order, and ranked within each kind, highest first. Each book's heading is its title and any subtitle, and it links to the book's editions on Amazon. The paragraph under it says what the book is about: two sentences written for this guide when it has them, else what the opening of its English Wikipedia article says about its content, shared under CC BY-SA 4.0, else a short line on its topic. Its details follow in alphabetical order; **Interviews** links to talks with the author about the book, each marked audio, video or text. Illustrated books and comics may rely on pictures. Appendixes list every book by title and every writer by surname; titles ignore a leading "A", "An" or "The", and all sorting ignores case.
 
+Cover pictures, where a book has one, come from [Open Library](https://openlibrary.org/), the Internet Archive's open catalog of books.
+
 Which books the lists chose, and their ranks, are facts about the lists, linked below. This guide's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Table of Contents {#contents}
@@ -257,7 +259,7 @@ Graphic history of a lesbian couple in early Vermont.
 
 ## Fiction (107) {#kind-fiction}
 
-### [The Disappearers](https://www.amazon.com/s?k=The+Disappearers+Marlon+James) {#book-the-disappearers}
+### [![](https://covers.openlibrary.org/b/id/15273668-M.jpg) The Disappearers](https://www.amazon.com/s?k=The+Disappearers+Marlon+James) {#book-the-disappearers}
 
 A novel set in the 1980s, when violence against gay men was common. Eight Black and mixed-race gay men meet in secret to rehearse a play, until the world outside breaks in.
 
@@ -266,7 +268,7 @@ A novel set in the 1980s, when violence against gay men was common. Eight Black 
 **Points:** 550.5 (7 sources)\
 **Publisher:** Riverhead
 
-### [Cool Machine](https://www.amazon.com/s?k=Cool+Machine+Colson+Whitehead) {#book-cool-machine}
+### [![](https://covers.openlibrary.org/b/id/15288702-M.jpg) Cool Machine](https://www.amazon.com/s?k=Cool+Machine+Colson+Whitehead) {#book-cool-machine}
 
 The last novel of Whitehead's Harlem Trilogy. It is a heist story set in New York City in the 1980s.
 
@@ -275,7 +277,7 @@ The last novel of Whitehead's Harlem Trilogy. It is a heist story set in New Yor
 **Points:** 544.8 (7 sources)\
 **Publisher:** Doubleday
 
-### [Kin](https://www.amazon.com/s?k=Kin+Tayari+Jones) {#book-kin}
+### [![](https://covers.openlibrary.org/b/id/15220747-M.jpg) Kin](https://www.amazon.com/s?k=Kin+Tayari+Jones) {#book-kin}
 
 A novel about two best friends raised without mothers in Louisiana whose lives take very different paths. It tests the bonds of the family we choose as well as the one we are born to.
 
@@ -283,7 +285,7 @@ A novel about two best friends raised without mothers in Louisiana whose lives t
 **Interviews:** [NPR Fresh Air (audio)](https://www.npr.org/2026/02/24/nx-s1-5725339/tayari-jones-on-friendship-writing-and-choosing-your-kin); [Chicago Review of Books (text)](https://chireviewofbooks.com/2026/02/24/the-question-of-hope-an-interview-with-tayari-jones-on-kin/)\
 **Points:** 483.8 (6 sources)
 
-### [Transcription](https://www.amazon.com/s?k=Transcription+Ben+Lerner) {#book-transcription}
+### [![](https://covers.openlibrary.org/b/id/15252595-M.jpg) Transcription](https://www.amazon.com/s?k=Transcription+Ben+Lerner) {#book-transcription}
 
 A man in his mid-forties records a long interview with his aging mentor, a famous thinker, shortly before the mentor's death. The novel follows that conversation and what comes after it.
 
@@ -292,7 +294,7 @@ A man in his mid-forties records a long interview with his aging mentor, a famou
 **Points:** 416.2 (5 sources)\
 **Publisher:** Farrar, Straus and Giroux
 
-### [Switzy](https://www.amazon.com/s?k=Switzy+Emma+Cline) {#book-switzy}
+### [![](https://covers.openlibrary.org/b/id/15240354-M.jpg) Switzy](https://www.amazon.com/s?k=Switzy+Emma+Cline) {#book-switzy}
 
 David Hastings, a wealthy retired executive in his seventies whose memory is failing, flies with a young assistant toward a clinic in Switzerland where he plans to end his life. Told from inside his own unreliable mind, the novel weighs what is left of a life once its achievements slip away.
 
@@ -301,7 +303,7 @@ David Hastings, a wealthy retired executive in his seventies whose memory is fai
 **Points:** 369.9 (5 sources)\
 **Publisher:** Random House
 
-### [American Hagwon](https://www.amazon.com/s?k=American+Hagwon+Min+Jin+Lee) {#book-american-hagwon}
+### [![](https://covers.openlibrary.org/b/id/15264441-M.jpg) American Hagwon](https://www.amazon.com/s?k=American+Hagwon+Min+Jin+Lee) {#book-american-hagwon}
 
 A novel that follows one immigrant family across generations. It weighs ambition and sacrifice against the bonds that hold a family together.
 
@@ -310,7 +312,7 @@ A novel that follows one immigrant family across generations. It weighs ambition
 **Points:** 344.7 (4 sources)\
 **Publisher:** Cardinal
 
-### [John of John](https://www.amazon.com/s?k=John+of+John+Douglas+Stuart) {#book-john-of-john}
+### [![](https://covers.openlibrary.org/b/id/15770621-M.jpg) John of John](https://www.amazon.com/s?k=John+of+John+Douglas+Stuart) {#book-john-of-john}
 
 Cal Macleod comes home from art school in Edinburgh, broke and in debt, to his family's croft on the Isle of Harris in the 1990s. Working beside his devout father at the loom that weaves Harris tweed, he finds that both men are keeping secrets.
 
@@ -318,7 +320,7 @@ Cal Macleod comes home from art school in Edinburgh, broke and in debt, to his f
 **Interviews:** [NPR Fresh Air (audio)](https://www.npr.org/2026/05/04/nx-s1-5810185/in-john-of-john-father-and-son-are-gay-and-theyre-keeping-it-from-each-other); [PBS NewsHour (video)](https://www.pbs.org/video/settle-in-1778010982/); [The Rumpus (text)](https://therumpus.net/2026/06/12/the-place-that-keeps-calling-you-back-a-conversation-with-douglas-stuart/)\
 **Points:** 309.3 (4 sources)
 
-### [The Palm House](https://www.amazon.com/s?k=The+Palm+House+Gwendoline+Riley) {#book-the-palm-house}
+### [![](https://covers.openlibrary.org/b/id/15242544-M.jpg) The Palm House](https://www.amazon.com/s?k=The+Palm+House+Gwendoline+Riley) {#book-the-palm-house}
 
 Longtime friendship, grief and work in London’s literary world.
 
@@ -327,7 +329,7 @@ Longtime friendship, grief and work in London’s literary world.
 **Points:** 248.5 (3 sources)\
 **Publisher:** New York Review Books
 
-### [Exit Party](https://www.amazon.com/s?k=Exit+Party+Emily+St.+John+Mandel) {#book-exit-party}
+### [![](https://covers.openlibrary.org/b/id/15259341-M.jpg) Exit Party](https://www.amazon.com/s?k=Exit+Party+Emily+St.+John+Mandel) {#book-exit-party}
 
 Exit Party is a 2026 dystopian novel by Canadian author Emily St. John Mandel, inspired by a shelved adaptation of one of her books, The Glass Hotel (2020). The novel takes place in Los Angeles and Paris in the aftermath of the collapse of the United States, and an alternate reality where the country is an oppressive one-party state. ([Wikipedia](https://en.wikipedia.org/wiki/Exit_Party))
 
@@ -335,7 +337,7 @@ Exit Party is a 2026 dystopian novel by Canadian author Emily St. John Mandel, i
 **Interviews:** [The Dust Jacket (audio)](https://podcasts.apple.com/us/podcast/exit-party-by-emily-st-john-mandel/id1790904479?i=1000805643823)\
 **Points:** 242.3 (3 sources)
 
-### [Public Access Afterworld](https://www.amazon.com/s?k=Public+Access+Afterworld+Jane+Schoenbrun) {#book-public-access-afterworld}
+### [![](https://covers.openlibrary.org/b/id/15768665-M.jpg) Public Access Afterworld](https://www.amazon.com/s?k=Public+Access+Afterworld+Jane+Schoenbrun) {#book-public-access-afterworld}
 
 The mystery of David Sawyer.
 
@@ -344,7 +346,7 @@ The mystery of David Sawyer.
 **Points:** 236.9 (3 sources)\
 **Publisher:** Hogarth
 
-### [The Hill](https://www.amazon.com/s?k=The+Hill+Harriet+Clark) {#book-the-hill}
+### [![](https://covers.openlibrary.org/b/id/744798-M.jpg) The Hill](https://www.amazon.com/s?k=The+Hill+Harriet+Clark) {#book-the-hill}
 
 Childhood, political activism and an imprisoned parent.
 
@@ -362,7 +364,7 @@ Four long stories set in Pakistan, spanning generations. They explore difference
 **Points:** 225.0 (3 sources)\
 **Publisher:** Knopf
 
-### [Lost Lambs](https://www.amazon.com/s?k=Lost+Lambs+Madeline+Cash) {#book-lost-lambs}
+### [![](https://covers.openlibrary.org/b/id/15252591-M.jpg) Lost Lambs](https://www.amazon.com/s?k=Lost+Lambs+Madeline+Cash) {#book-lost-lambs}
 
 Satirical novel about a family in crisis.
 
@@ -370,7 +372,7 @@ Satirical novel about a family in crisis.
 **Interviews:** [Book Squad Goals (audio)](https://podcasts.apple.com/us/podcast/bsg-123-avril-est%C3%A1-morta-lost-lambs-by-madeline-cash/id1230209775?i=1000787428945)\
 **Points:** 219.9 (3 sources)
 
-### [May We Feed the King](https://www.amazon.com/s?k=May+We+Feed+the+King+Rebecca+Perry) {#book-may-we-feed-the-king}
+### [![](https://covers.openlibrary.org/b/id/15243729-M.jpg) May We Feed the King](https://www.amazon.com/s?k=May+We+Feed+the+King+Rebecca+Perry) {#book-may-we-feed-the-king}
 
 A present-day curator who stages lifelike historical scenes in old buildings tries to piece together the life of a medieval king from scraps in the archives. The novel moves between her story and his, asking how much of the past anyone can truly know.
 
@@ -378,7 +380,7 @@ A present-day curator who stages lifelike historical scenes in old buildings tri
 **Interviews:** [Sara & Cariad's Weirdos Book Club (audio)](https://podcasts.apple.com/us/podcast/may-we-feed-the-king-by-rebecca-perry-and-a-bit-more-bookers/id1699406650?i=1000806694808)\
 **Points:** 219.9 (3 sources)
 
-### [The Things We Never Say](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout) {#book-the-things-we-never-say}
+### [![](https://covers.openlibrary.org/b/id/15284917-M.jpg) The Things We Never Say](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout) {#book-the-things-we-never-say}
 
 Artie Dam, a 57-year-old history teacher in a Massachusetts coastal town, seems content with his wife, friends and students but privately struggles with despair. A near drowning and then a family secret make him rethink the relationships he holds dearest.
 
@@ -386,7 +388,7 @@ Artie Dam, a 57-year-old history teacher in a Massachusetts coastal town, seems 
 **Interviews:** [The Women's Podcast (audio)](https://podcasts.apple.com/us/podcast/the-book-club-the-things-we-never-say-by-elizabeth/id1040117877?i=1000807225978)\
 **Points:** 219.9 (3 sources)
 
-### [A Tender Age](https://www.amazon.com/s?k=A+Tender+Age+Chang-rae+Lee) {#book-a-tender-age}
+### [![](https://covers.openlibrary.org/b/id/15245317-M.jpg) A Tender Age](https://www.amazon.com/s?k=A+Tender+Age+Chang-rae+Lee) {#book-a-tender-age}
 
 An eleven-year-old son of Korean immigrants confronts guilt and belonging in the summer of 1976.
 
@@ -403,7 +405,7 @@ Two artists whose lives intersect in Moscow.
 **Interviews:** [The Browne List (audio)](https://podcasts.apple.com/us/podcast/music-against-the-night-by-yiyun-li/id6841675550?i=1000805129347)\
 **Points:** 172.7 (2 sources)
 
-### [Luna, Phoenix, Queen](https://www.amazon.com/s?k=Luna%2C+Phoenix%2C+Queen+Julie+Orringer) {#book-luna-phoenix-queen}
+### [![](https://covers.openlibrary.org/b/id/15270744-M.jpg) Luna, Phoenix, Queen](https://www.amazon.com/s?k=Luna%2C+Phoenix%2C+Queen+Julie+Orringer) {#book-luna-phoenix-queen}
 
 Marriage, literary appropriation, memory and betrayal.
 
@@ -412,7 +414,7 @@ Marriage, literary appropriation, memory and betrayal.
 **Points:** 170.8 (2 sources)\
 **Publisher:** Knopf
 
-### [Land](https://www.amazon.com/s?k=Land+Maggie+O%27Farrell) {#book-land}
+### [![](https://covers.openlibrary.org/b/id/15233559-M.jpg) Land](https://www.amazon.com/s?k=Land+Maggie+O%27Farrell) {#book-land}
 
 The narrative follows an Irish family after the devastation that laid waste beginning with the 1840's Great Famine also known as the Irish Potato Famine. The protagonist, an Irish map maker, is commissioned by the British in the aftermath to survey Ireland, taking his family along with him. ([Wikipedia](https://en.wikipedia.org/wiki/Land_(O'Farrell_novel)))
 
@@ -420,7 +422,7 @@ The narrative follows an Irish family after the devastation that laid waste begi
 **Interviews:** [All Of It with Alison Stewart (audio)](https://podcasts.apple.com/us/podcast/mapping-colonialism-in-maggie-ofarrells-land/id74254710?i=1000779922886)\
 **Points:** 156.8 (2 sources)
 
-### [Yesteryear](https://www.amazon.com/s?k=Yesteryear+Caro+Claire+Burke) {#book-yesteryear}
+### [![](https://covers.openlibrary.org/b/id/15234864-M.jpg) Yesteryear](https://www.amazon.com/s?k=Yesteryear+Caro+Claire+Burke) {#book-yesteryear}
 
 The story follows Natalie Heller Mills, a "tradwife" social media influencer, who wakes up one day in the 19th century, where she must learn how to live without the convenience of modern society. The novel is both satire and suspense. ([Wikipedia](https://en.wikipedia.org/wiki/Yesteryear_(novel)))
 
@@ -428,7 +430,7 @@ The story follows Natalie Heller Mills, a "tradwife" social media influencer, wh
 **Interviews:** [talk lit, get hit (audio)](https://podcasts.apple.com/us/podcast/a-tale-of-tradwives-and-sourdough-yesteryear/id1654369269?i=1000806183026)\
 **Points:** 153.6 (2 sources)
 
-### [The End of Everything](https://www.amazon.com/s?k=The+End+of+Everything+M+John+Harrison) {#book-the-end-of-everything}
+### [![](https://covers.openlibrary.org/b/id/15771528-M.jpg) The End of Everything](https://www.amazon.com/s?k=The+End+of+Everything+M+John+Harrison) {#book-the-end-of-everything}
 
 Years after an unexplained crisis, Phillip Tennent scrapes a living on the English coast, gathering what the Channel washes up while the government barely works and strange creatures fill the sea. When he pulls out an object that keeps changing shape, he must carry it inland.
 
@@ -436,7 +438,7 @@ Years after an unexplained crisis, Phillip Tennent scrapes a living on the Engli
 **Interviews:** [Tom's Book Club (audio)](https://podcasts.apple.com/us/podcast/m-john-harrison-on-the-end-of-everything/id1870523010?i=1000799554071)\
 **Points:** 150.0 (2 sources)
 
-### [Stations](https://www.amazon.com/s?k=Stations+Louise+Kennedy) {#book-stations}
+### [![](https://covers.openlibrary.org/b/id/15246090-M.jpg) Stations](https://www.amazon.com/s?k=Stations+Louise+Kennedy) {#book-stations}
 
 In 1982 two restless Irish teenagers, Róisín and Red, form a bond that shapes the rest of their lives. When Red leaves for England, Róisín follows, and the novel traces how a first love lingers through the years that follow.
 
@@ -445,7 +447,7 @@ In 1982 two restless Irish teenagers, Róisín and Red, form a bond that shapes 
 **Points:** 150.0 (2 sources)\
 **Publisher:** Riverhead Books
 
-### [Brawler](https://www.amazon.com/s?k=Brawler+Lauren+Groff) {#book-brawler}
+### [![](https://covers.openlibrary.org/b/id/15203409-M.jpg) Brawler](https://www.amazon.com/s?k=Brawler+Lauren+Groff) {#book-brawler}
 
 Short stories about conflict and resilience.
 
@@ -453,7 +455,7 @@ Short stories about conflict and resilience.
 **Interviews:** [Trever Jouney (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-brawler-stories-book-by-lauren-groff/id6804905275?i=1000785661063)\
 **Points:** 144.9 (2 sources)
 
-### [Etna](https://www.amazon.com/s?k=Etna+Paul+Yoon) {#book-etna}
+### [![](https://covers.openlibrary.org/b/id/15424998-M.jpg) Etna](https://www.amazon.com/s?k=Etna+Paul+Yoon) {#book-etna}
 
 Etna, a young dog, is taken from his home on a coastal farm and drafted to serve in a war. When the war ends, he slips away from his unit and sets out on the long journey home.
 
@@ -461,7 +463,7 @@ Etna, a young dog, is taken from his home on a coastal farm and drafted to serve
 **Interviews:** [Bryce Blog (audio)](https://podcasts.apple.com/us/podcast/etna-reader-edition-by-paul-yoon/id6830031875?i=1000799542409)\
 **Points:** 144.9 (2 sources)
 
-### [Good People](https://www.amazon.com/s?k=Good+People+Patmeena+Sabit) {#book-good-people}
+### [![](https://covers.openlibrary.org/b/id/15203410-M.jpg) Good People](https://www.amazon.com/s?k=Good+People+Patmeena+Sabit) {#book-good-people}
 
 Published by Crown in the United States and Virago in the United Kingdom, the novel centers on the Sharaf family, Afghan refugees who have achieved the American dream in Northern Virginia, and the suspicious death of their eldest daughter, Zorah. The narrative is told through voices of neighbors, friends, journalists, and investigators assembling a fractured portrait of the family and the tragedy that befalls them. ([Wikipedia](https://en.wikipedia.org/wiki/Good_People_(novel)))
 
@@ -470,7 +472,7 @@ Published by Crown in the United States and Virago in the United Kingdom, the no
 **Points:** 144.9 (2 sources)\
 **Publisher:** Virago
 
-### [Half His Age](https://www.amazon.com/s?k=Half+His+Age+Jennette+McCurdy) {#book-half-his-age}
+### [![](https://covers.openlibrary.org/b/id/15166163-M.jpg) Half His Age](https://www.amazon.com/s?k=Half+His+Age+Jennette+McCurdy) {#book-half-his-age}
 
 Waldo, a lonely seventeen-year-old, sets out to win the attention of her married creative writing teacher, and the two begin an affair. The novel is a frank study of desire, power and class, and of a teenager's hunger to be seen.
 
@@ -479,7 +481,7 @@ Waldo, a lonely seventeen-year-old, sets out to win the attention of her married
 **Points:** 144.9 (2 sources)\
 **Publisher:** Fourth Estate
 
-### [Under Story](https://www.amazon.com/s?k=Under+Story+Chloe+Benjamin) {#book-under-story}
+### [![](https://covers.openlibrary.org/b/id/15266909-M.jpg) Under Story](https://www.amazon.com/s?k=Under+Story+Chloe+Benjamin) {#book-under-story}
 
 A grieving scientist travels to Antarctica, where an anomaly raises questions about alternate realities.
 
@@ -487,7 +489,7 @@ A grieving scientist travels to Antarctica, where an anomaly raises questions ab
 **Interviews:** [The Creative Process · Arts, Culture & Society: Books, Film, Music, TV, Art, Writing, Creativity, Education, Environment, Th (audio)](https://podcasts.apple.com/us/podcast/under-story-author-chloe-benjamin-on-time-consciousness/id1488924067?i=1000808380493)\
 **Points:** 144.9 (2 sources)
 
-### [Dèy](https://www.amazon.com/s?k=D%C3%A8y+Edwidge+Danticat) {#book-dèy}
+### [![](https://covers.openlibrary.org/b/id/15255670-M.jpg) Dèy](https://www.amazon.com/s?k=D%C3%A8y+Edwidge+Danticat) {#book-dèy}
 
 Magnolia and her family.
 
@@ -505,7 +507,7 @@ Interwoven stories.
 **Points:** 143.3 (2 sources)\
 **Publisher:** Riverhead
 
-### [Life of M](https://www.amazon.com/s?k=Life+of+M+Rachel+Cusk) {#book-life-of-m}
+### [![](https://covers.openlibrary.org/b/id/15260621-M.jpg) Life of M](https://www.amazon.com/s?k=Life+of+M+Rachel+Cusk) {#book-life-of-m}
 
 A writer in a slump sets out to tell the life of M, a famous film actress and model who is also her friend. Through scenes in luxury hotels, spas and galleries, the novel studies what fame hides and what it gives away.
 
@@ -532,7 +534,7 @@ Yosoye comes to Lagos dreaming of the big city and settles in Omi City, a gleami
 **Points:** 143.3 (2 sources)\
 **Publisher:** Norton
 
-### [Whidbey](https://www.amazon.com/s?k=Whidbey+T+Kira+Madden) {#book-whidbey}
+### [![](https://covers.openlibrary.org/b/id/15182252-M.jpg) Whidbey](https://www.amazon.com/s?k=Whidbey+T+Kira+Madden) {#book-whidbey}
 
 Three women connected by a man’s murder confront abuse, revenge and justice.
 
@@ -565,7 +567,7 @@ Loss, class and survival in the US Midwest.
 **Points:** 75.0 (1 source)\
 **Publisher:** Semiotext(e)
 
-### [Beginning Middle End](https://www.amazon.com/s?k=Beginning+Middle+End+Valeria+Luiselli) {#book-beginning-middle-end}
+### [![](https://covers.openlibrary.org/b/id/15255674-M.jpg) Beginning Middle End](https://www.amazon.com/s?k=Beginning+Middle+End+Valeria+Luiselli) {#book-beginning-middle-end}
 
 A mother and daughter seek a new start in Sicily.
 
@@ -574,7 +576,7 @@ A mother and daughter seek a new start in Sicily.
 **Points:** 75.0 (1 source)\
 **Publisher:** Knopf
 
-### [Black Bag](https://www.amazon.com/s?k=Black+Bag+Luke+Kennard) {#book-black-bag}
+### [![](https://covers.openlibrary.org/b/id/15243725-M.jpg) Black Bag](https://www.amazon.com/s?k=Black+Bag+Luke+Kennard) {#book-black-bag}
 
 A broke, out-of-work English actor takes a job in a university psychology experiment that requires him to sit through lectures hidden inside a black bag. From that absurd setup grows a comic novel about masculinity, identity and an unlikely love affair.
 
@@ -613,7 +615,7 @@ A novel about the last part of Sylvia Plath's life, when she and Ted Hughes live
 **Points:** 75.0 (1 source)\
 **Publisher:** Bloomsbury
 
-### [Departure(s)](https://www.amazon.com/s?k=Departure%28s%29+Julian+Barnes) {#book-departure-s}
+### [![](https://covers.openlibrary.org/b/id/15169816-M.jpg) Departure(s)](https://www.amazon.com/s?k=Departure%28s%29+Julian+Barnes) {#book-departure-s}
 
 A playful book, part novel and part memoir, narrated by a writer named Julian Barnes who says it will be his last. It weighs memory, love, illness and how writers use the people in their lives.
 
@@ -622,7 +624,7 @@ A playful book, part novel and part memoir, narrated by a writer named Julian Ba
 **Points:** 75.0 (1 source)\
 **Publisher:** Jonathan Cape
 
-### [Dominion](https://www.amazon.com/s?k=Dominion+Addie+E.+Citchens) {#book-dominion}
+### [![](https://covers.openlibrary.org/b/id/15111941-M.jpg) Dominion](https://www.amazon.com/s?k=Dominion+Addie+E.+Citchens) {#book-dominion}
 
 In a small Mississippi town in 2000, a powerful preacher's family is shaken by the sins of a favored son. The story is told by the women around him, his mother and his girlfriend among them.
 
@@ -631,7 +633,7 @@ In a small Mississippi town in 2000, a powerful preacher's family is shaken by t
 **Points:** 75.0 (1 source)\
 **Publisher:** Farrar, Straus and Giroux
 
-### [Doom Painting](https://www.amazon.com/s?k=Doom+Painting+A.+K.+Blakemore) {#book-doom-painting}
+### [![](https://covers.openlibrary.org/b/id/15286507-M.jpg) Doom Painting](https://www.amazon.com/s?k=Doom+Painting+A.+K.+Blakemore) {#book-doom-painting}
 
 A historical novel of the Peasants' Revolt of 1381, told over sixteen days as rebels march on London to confront the boy king, Richard II. It moves between the revolt's leaders and the ordinary people swept up in it.
 
@@ -639,7 +641,7 @@ A historical novel of the Peasants' Revolt of 1381, told over sixteen days as re
 **Points:** 75.0 (1 source)\
 **Publisher:** Granta
 
-### [Gaining Ground](https://www.amazon.com/s?k=Gaining+Ground+Joan+Barfoot) {#book-gaining-ground}
+### [![](https://covers.openlibrary.org/b/id/447952-M.jpg) Gaining Ground](https://www.amazon.com/s?k=Gaining+Ground+Joan+Barfoot) {#book-gaining-ground}
 
 A wife and mother walks away from what looks like a perfect life and goes to live alone in a cabin in the woods. First published in 1978 as Abra, the novel is about living on one's own terms.
 
@@ -672,7 +674,7 @@ Short stories exploring everyday and uncanny experiences.
 **Author:** Nell Stevens\
 **Points:** 75.0 (1 source)
 
-### [Hooked](https://www.amazon.com/s?k=Hooked+Asako+Yuzuki) {#book-hooked}
+### [![](https://covers.openlibrary.org/b/id/15212949-M.jpg) Hooked](https://www.amazon.com/s?k=Hooked+Asako+Yuzuki) {#book-hooked}
 
 Friendship, obsession and social isolation.
 
@@ -713,7 +715,7 @@ Two couples and the strains of long relationships.
 **Interviews:** [A Pair of Bookends (audio)](https://podcasts.apple.com/us/podcast/sarah-gilmartin-author-of-little-vanities-on/id1616736675?i=1000770857894)\
 **Points:** 75.0 (1 source)
 
-### [Meet Me in the Garden](https://www.amazon.com/s?k=Meet+Me+in+the+Garden+Nina+LaCour) {#book-meet-me-in-the-garden}
+### [![](https://covers.openlibrary.org/b/id/15255984-M.jpg) Meet Me in the Garden](https://www.amazon.com/s?k=Meet+Me+in+the+Garden+Nina+LaCour) {#book-meet-me-in-the-garden}
 
 In 1944 New Orleans, Odette, the youngest of three Creole sisters, hides her love for another woman from her close-knit family. The novel follows the sisters for two decades as the family moves to Los Angeles.
 
@@ -738,7 +740,7 @@ Tennyson Bouguereau, born into slavery in Tennessee, sets out into the world aft
 **Points:** 75.0 (1 source)\
 **Publisher:** Faber
 
-### [Nonesuch](https://www.amazon.com/s?k=Nonesuch+Francis+Spufford) {#book-nonesuch}
+### [![](https://covers.openlibrary.org/b/id/15176149-M.jpg) Nonesuch](https://www.amazon.com/s?k=Nonesuch+Francis+Spufford) {#book-nonesuch}
 
 In London on the eve of the Blitz, a young secretary is drawn into a hidden fight against fascists who can travel through time. The novel mixes fantasy with a detailed picture of wartime London.
 
@@ -764,7 +766,7 @@ A collection of stories about trans women living in Chicago. It follows their fr
 **Points:** 75.0 (1 source)\
 **Publisher:** LittlePuss Press
 
-### [Taiwan Travelogue](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90) {#book-taiwan-travelogue}
+### [![](https://covers.openlibrary.org/b/id/14839786-M.jpg) Taiwan Travelogue](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90) {#book-taiwan-travelogue}
 
 In 1938, a Japanese novelist tours Taiwan, then a Japanese colony, with a young Taiwanese interpreter who also becomes her guide to the island's food. Their growing friendship is tested by the gap in power between them.
 
@@ -811,7 +813,7 @@ In 1968 a pregnant teenager is sent away to a home for unwed mothers, where her 
 **Points:** 75.0 (1 source)\
 **Publisher:** The Dial Press
 
-### [Wimmy Road Boyz](https://www.amazon.com/s?k=Wimmy+Road+Boyz+Sufiyaan+Salam) {#book-wimmy-road-boyz}
+### [![](https://covers.openlibrary.org/b/id/15246560-M.jpg) Wimmy Road Boyz](https://www.amazon.com/s?k=Wimmy+Road+Boyz+Sufiyaan+Salam) {#book-wimmy-road-boyz}
 
 Three young British Pakistani men drive down Manchester's Curry Mile on one wild night out. Their adventures expose questions of friendship, love and what it means to be a man.
 
@@ -838,7 +840,7 @@ India and forced begging.
 **Publisher:** Transit\
 **Translation:** from the Tamil by Suchitra Ramachandran
 
-### [Acid Green Velvet](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich) {#book-acid-green-velvet}
+### [![](https://covers.openlibrary.org/b/id/15259346-M.jpg) Acid Green Velvet](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich) {#book-acid-green-velvet}
 
 Gilded Age California.
 
@@ -855,7 +857,7 @@ A priest in Medellín.
 **Publisher:** Archipelago\
 **Translation:** from the Spanish by Anne McLean
 
-### [Country People](https://www.amazon.com/s?k=Country+People+Daniel+Mason) {#book-country-people}
+### [![](https://covers.openlibrary.org/b/id/15240308-M.jpg) Country People](https://www.amazon.com/s?k=Country+People+Daniel+Mason) {#book-country-people}
 
 City dwellers in the countryside.
 
@@ -915,7 +917,7 @@ Crime and psychiatry.
 **Points:** 73.3 (1 source)\
 **Publisher:** Astra House
 
-### [Paradiso 17](https://www.amazon.com/s?k=Paradiso+17+Hannah+Lillith+Assadi) {#book-paradiso-17}
+### [![](https://covers.openlibrary.org/b/id/15255668-M.jpg) Paradiso 17](https://www.amazon.com/s?k=Paradiso+17+Hannah+Lillith+Assadi) {#book-paradiso-17}
 
 A Palestinian man is forced from his home in the Nakba of 1948. The novel follows his long struggle to make a home in one country after another.
 
@@ -933,7 +935,7 @@ Kristian Hadeland, a young Norwegian photography student in 1980s London, longs 
 **Publisher:** Penguin Press\
 **Translation:** from the Norwegian by Martin Aitken
 
-### [Sisters in Yellow](https://www.amazon.com/s?k=Sisters+in+Yellow+Mieko+Kawakami) {#book-sisters-in-yellow}
+### [![](https://covers.openlibrary.org/b/id/15233244-M.jpg) Sisters in Yellow](https://www.amazon.com/s?k=Sisters+in+Yellow+Mieko+Kawakami) {#book-sisters-in-yellow}
 
 In Tokyo in 2020, Hana learns that Kimiko, an older woman she once lived with, has been charged with a crime. The news sends her back to the 1990s, when she, Kimiko and two other young women ran a bar together and slid into crime to stay afloat.
 
@@ -960,7 +962,7 @@ A Korean American family faces the pressures of success and a public scandal in 
 **Author:** Lisa Lee\
 **Points:** 69.9 (1 source)
 
-### [The Calamity Club](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett) {#book-the-calamity-club}
+### [![](https://covers.openlibrary.org/b/id/15236189-M.jpg) The Calamity Club](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett) {#book-the-calamity-club}
 
 In Oxford, Mississippi, in 1933, an eleven-year-old orphan named Meg Lefleur, who has learned to trust no one, crosses paths with a group of underestimated women. Together they fight to get through the Great Depression and take back control of their lives.
 
@@ -976,7 +978,7 @@ A Mexican woman living in Spain grieves her brother and searches for belonging.
 **Points:** 69.9 (1 source)\
 **Translation:** from the Spanish by Megan McDowell
 
-### [Fallow](https://www.amazon.com/s?k=Fallow+Sarah+Anderson) {#book-fallow}
+### [![](https://covers.openlibrary.org/b/id/15256791-M.jpg) Fallow](https://www.amazon.com/s?k=Fallow+Sarah+Anderson) {#book-fallow}
 
 A young woman becomes a paid surrogate in a dystopian reproductive industry.
 
@@ -984,7 +986,7 @@ A young woman becomes a paid surrogate in a dystopian reproductive industry.
 **Interviews:** [New Books in Literature (audio)](https://podcasts.apple.com/us/podcast/fallow-with-sarah-anderson-fsg-2026/id615392417?i=1000805019314)\
 **Points:** 69.9 (1 source)
 
-### [The Fine Art of Lying](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews) {#book-the-fine-art-of-lying}
+### [![](https://covers.openlibrary.org/b/id/15249036-M.jpg) The Fine Art of Lying](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews) {#book-the-fine-art-of-lying}
 
 An art historian’s affair pulls her into a murder and art theft investigation.
 
@@ -992,7 +994,7 @@ An art historian’s affair pulls her into a murder and art theft investigation.
 **Interviews:** [Life Stories with Marc Hoberman (audio)](https://podcasts.apple.com/us/podcast/the-fine-art-of-lying-a-novelists-story-alexandra-andrews/id6837030199?i=1000803029533)\
 **Points:** 69.9 (1 source)
 
-### [Go Gentle](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple) {#book-go-gentle}
+### [![](https://covers.openlibrary.org/b/id/15234969-M.jpg) Go Gentle](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple) {#book-go-gentle}
 
 In the novel, the protagonist, Adora Hazzard has reinvented her life as a Stoic philosophy scholar. She is living in the historically famous Ansonia building in Manhattan. ([Wikipedia](https://en.wikipedia.org/wiki/Go_Gentle_(novel)))
 
@@ -1008,7 +1010,7 @@ An acclaimed sculptor confronts a troubling episode from her adolescence.
 **Interviews:** [Sarina Stories (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-hunger-and-thirst-book-by-claire-fuller/id6805817674?i=1000786240657)\
 **Points:** 69.9 (1 source)
 
-### [Last Night in Brooklyn](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez) {#book-last-night-in-brooklyn}
+### [![](https://covers.openlibrary.org/b/id/15260120-M.jpg) Last Night in Brooklyn](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez) {#book-last-night-in-brooklyn}
 
 Friendship, aspiration and gentrification in early-2000s Brooklyn.
 
@@ -1023,7 +1025,7 @@ A New Jersey death exposes tensions in an Indian American community.
 **Author:** Bindu Bansinath\
 **Points:** 69.9 (1 source)
 
-### [Murder Bimbo](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack) {#book-murder-bimbo}
+### [![](https://covers.openlibrary.org/b/id/15231314-M.jpg) Murder Bimbo](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack) {#book-murder-bimbo}
 
 A 32-year-old New York sex worker writes to a true-crime podcaster about her part in the killing of a powerful political figure. As she tells her story more than once, the reader must decide how much of it to believe.
 
@@ -1047,14 +1049,14 @@ A former pianist in Tennessee revisits old passions and conflicting life choices
 **Interviews:** [bookfare (audio)](https://podcasts.apple.com/us/podcast/partita-by-barbara-kingsolver-bookfare/id1728563087?i=1000806401805)\
 **Points:** 69.9 (1 source)
 
-### [The Renovation](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan) {#book-the-renovation}
+### [![](https://covers.openlibrary.org/b/id/15243728-M.jpg) The Renovation](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan) {#book-the-renovation}
 
 A Turkish emigrant in Italy discovers a strange connection to a prison in Istanbul.
 
 **Author:** Kenan Orhan\
 **Points:** 69.9 (1 source)
 
-### [The Shampoo Effect](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson) {#book-the-shampoo-effect}
+### [![](https://covers.openlibrary.org/b/id/15237196-M.jpg) The Shampoo Effect](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson) {#book-the-shampoo-effect}
 
 An outsider unsettles a circle of friends in a Massachusetts coastal town.
 
@@ -1062,7 +1064,7 @@ An outsider unsettles a circle of friends in a Massachusetts coastal town.
 **Interviews:** [Open Book with Jenna (audio)](https://podcasts.apple.com/us/podcast/jenny-jackson-on-the-shampoo-effect-friendship-why/id1707218732?i=1000779090138)\
 **Points:** 69.9 (1 source)
 
-### [Sublimation](https://www.amazon.com/s?k=Sublimation+Isabel+J.+Kim) {#book-sublimation}
+### [![](https://covers.openlibrary.org/b/id/15162025-M.jpg) Sublimation](https://www.amazon.com/s?k=Sublimation+Isabel+J.+Kim) {#book-sublimation}
 
 A Korean immigrant and her double reconnect across continents after a family death.
 
@@ -1070,7 +1072,7 @@ A Korean immigrant and her double reconnect across continents after a family dea
 **Interviews:** [Books and Boba (audio)](https://podcasts.apple.com/us/podcast/sublimation-by-isabel-j-kim/id1159846166?i=1000805267734)\
 **Points:** 69.9 (1 source)
 
-### [Sunrise](https://www.amazon.com/s?k=Sunrise+T%C3%A9a+Obreht) {#book-sunrise}
+### [![](https://covers.openlibrary.org/b/id/15245324-M.jpg) Sunrise](https://www.amazon.com/s?k=Sunrise+T%C3%A9a+Obreht) {#book-sunrise}
 
 Interlocking stories about a Western ghost town, survival and the making of history.
 
@@ -1078,7 +1080,7 @@ Interlocking stories about a Western ghost town, survival and the making of hist
 **Interviews:** [The Dust Jacket (audio)](https://podcasts.apple.com/us/podcast/sunrise-by-t%C3%A9a-obreht/id1790904479?i=1000803079055)\
 **Points:** 69.9 (1 source)
 
-### [Taipei Story](https://www.amazon.com/s?k=Taipei+Story+R.F.+Kuang) {#book-taipei-story}
+### [![](https://covers.openlibrary.org/b/id/15249914-M.jpg) Taipei Story](https://www.amazon.com/s?k=Taipei+Story+R.F.+Kuang) {#book-taipei-story}
 
 A university student studies Mandarin in Taiwan and explores her family’s roots.
 
@@ -1086,7 +1088,7 @@ A university student studies Mandarin in Taiwan and explores her family’s root
 **Interviews:** [The Taiwan History Podcast: Formosa Files (audio)](https://podcasts.apple.com/us/podcast/taipei-story-r-f-kuangs-novel-about-learning-chinese/id1588477096?i=1000802043596)\
 **Points:** 69.9 (1 source)
 
-### [Take What You Can](https://www.amazon.com/s?k=Take+What+You+Can+Naima+Coster) {#book-take-what-you-can}
+### [![](https://covers.openlibrary.org/b/id/15243378-M.jpg) Take What You Can](https://www.amazon.com/s?k=Take+What+You+Can+Naima+Coster) {#book-take-what-you-can}
 
 Two longtime friends approaching motherhood revisit a formative summer abroad.
 
@@ -1110,7 +1112,7 @@ A megachurch pastor’s wife navigates competition, hypocrisy and scandal.
 **Interviews:** [Happy To Be Here (audio)](https://podcasts.apple.com/us/podcast/gretagram-book-club-deesha-philyaw-on-the-true/id658467561?i=1000800195861)\
 **Points:** 69.9 (1 source)
 
-### [The Typing Lady](https://www.amazon.com/s?k=The+Typing+Lady+Ruth+Ozeki) {#book-the-typing-lady}
+### [![](https://covers.openlibrary.org/b/id/15225408-M.jpg) The Typing Lady](https://www.amazon.com/s?k=The+Typing+Lady+Ruth+Ozeki) {#book-the-typing-lady}
 
 Short fiction about writing, identity, memory and human connection.
 
@@ -1126,7 +1128,7 @@ A queer first-year university student navigates activism, love and self-discover
 **Interviews:** [Writer's Voice with Francesca Rheannon (audio)](https://podcasts.apple.com/us/podcast/malavika-kannan-on-unprecedented-times-and-lauren/id268934105?i=1000793302898)\
 **Points:** 69.9 (1 source)
 
-### [Vigil](https://www.amazon.com/s?k=Vigil+George+Saunders) {#book-vigil}
+### [![](https://covers.openlibrary.org/b/id/15167710-M.jpg) Vigil](https://www.amazon.com/s?k=Vigil+George+Saunders) {#book-vigil}
 
 An oilman’s deathbed and the moral legacy of climate change.
 
@@ -1142,7 +1144,7 @@ Friendship, grief and the AIDS epidemic in New York City.
 **Interviews:** [Behind The Stack (audio)](https://podcasts.apple.com/us/podcast/natalie-adler-waiting-on-a-friend/id1765897553?i=1000770786950)\
 **Points:** 69.9 (1 source)
 
-### [Whistler](https://www.amazon.com/s?k=Whistler+Ann+Patchett) {#book-whistler}
+### [![](https://covers.openlibrary.org/b/id/15230760-M.jpg) Whistler](https://www.amazon.com/s?k=Whistler+Ann+Patchett) {#book-whistler}
 
 A chance encounter renews a connection from childhood.
 
@@ -1278,7 +1280,7 @@ Middle school, zines and peer pressure.
 **Points:** 73.3 (1 source)\
 **Publisher:** Philomel
 
-### [The Queen’s Granddaughter](https://www.amazon.com/s?k=The+Queen%E2%80%99s+Granddaughter+Diane+Zahler) {#book-the-queen-s-granddaughter}
+### [![](https://covers.openlibrary.org/b/id/15772420-M.jpg) The Queen’s Granddaughter](https://www.amazon.com/s?k=The+Queen%E2%80%99s+Granddaughter+Diane+Zahler) {#book-the-queen-s-granddaughter}
 
 Medieval princess confronts questions of leadership.
 
@@ -1340,7 +1342,7 @@ An eerie family mystery.
 
 ## Mystery (12) {#kind-mystery}
 
-### [Fruit Fly](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver) {#book-fruit-fly}
+### [![](https://covers.openlibrary.org/b/id/15286510-M.jpg) Fruit Fly](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver) {#book-fruit-fly}
 
 Psychological suspense.
 
@@ -1349,7 +1351,7 @@ Psychological suspense.
 **Points:** 307.7 (4 sources)\
 **Publisher:** Crooked Lane
 
-### [A Violent Masterpiece](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper) {#book-a-violent-masterpiece}
+### [![](https://covers.openlibrary.org/b/id/15263316-M.jpg) A Violent Masterpiece](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper) {#book-a-violent-masterpiece}
 
 Los Angeles noir.
 
@@ -1447,7 +1449,7 @@ A disappearance and social satire.
 
 ## Nonfiction (80) {#kind-nonfiction}
 
-### [London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe) {#book-london-falling}
+### [![](https://covers.openlibrary.org/b/id/15254324-M.jpg) London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe) {#book-london-falling}
 
 True crime and a death in the Thames.
 
@@ -1465,7 +1467,7 @@ The book covers six decades of Syrian history, from the rise of the Ba'ath Party
 **Points:** 321.7 (4 sources)\
 **Publisher:** Simon & Schuster
 
-### [Famesick](https://www.amazon.com/s?k=Famesick+Lena+Dunham) {#book-famesick}
+### [![](https://covers.openlibrary.org/b/id/15213178-M.jpg) Famesick](https://www.amazon.com/s?k=Famesick+Lena+Dunham) {#book-famesick}
 
 Famesick: A Memoir is a 2026 memoir written by American writer, director, and actress Lena Dunham. Her second memoir after 2014's Not That Kind of Girl, the book covers Dunham's life in the public eye after rising to fame from her semi-autobiographical television series Girls and her coinciding health issues, particularly with endometriosis, Ehlers–Danlos syndrome, and her addictions to opioids and benzodiazepines. ([Wikipedia](https://en.wikipedia.org/wiki/Famesick))
 
@@ -1474,7 +1476,7 @@ Famesick: A Memoir is a 2026 memoir written by American writer, director, and ac
 **Points:** 294.9 (4 sources)\
 **Publisher:** Random House
 
-### [On Morrison](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell) {#book-on-morrison}
+### [![](https://covers.openlibrary.org/b/id/15223064-M.jpg) On Morrison](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell) {#book-on-morrison}
 
 Literary criticism of Toni Morrison.
 
@@ -1483,7 +1485,7 @@ Literary criticism of Toni Morrison.
 **Points:** 246.0 (3 sources)\
 **Publisher:** Hogarth
 
-### [The Castle: Adventures in a World of Unraveling Men](https://www.amazon.com/s?k=The+Castle+Jon+Ronson) {#book-the-castle}
+### [![](https://covers.openlibrary.org/b/id/15255399-M.jpg) The Castle: Adventures in a World of Unraveling Men](https://www.amazon.com/s?k=The+Castle+Jon+Ronson) {#book-the-castle}
 
 A personal investigation of online radicalization and the modern crisis of masculinity.
 
@@ -1501,7 +1503,7 @@ Online romance scams in Nigeria.
 **Points:** 239.0 (3 sources)\
 **Publisher:** Farrar, Straus and Giroux
 
-### [In Trees: An Exploration](https://www.amazon.com/s?k=In+Trees+Robert+Moor) {#book-in-trees}
+### [![](https://covers.openlibrary.org/b/id/15153958-M.jpg) In Trees: An Exploration](https://www.amazon.com/s?k=In+Trees+Robert+Moor) {#book-in-trees}
 
 A personal exploration of trees, their ecology and their role in human lives.
 
@@ -1510,7 +1512,7 @@ A personal exploration of trees, their ecology and their role in human lives.
 **Points:** 223.3 (3 sources)\
 **Publisher:** Simon & Schuster
 
-### [Strangers: A Memoir of Marriage](https://www.amazon.com/s?k=Strangers+Belle+Burden) {#book-strangers}
+### [![](https://covers.openlibrary.org/b/id/15165045-M.jpg) Strangers: A Memoir of Marriage](https://www.amazon.com/s?k=Strangers+Belle+Burden) {#book-strangers}
 
 A memoir about marriage and its breakdown.
 
@@ -1535,7 +1537,7 @@ Jailhouse informants and wrongful convictions.
 **Points:** 169.7 (2 sources)\
 **Publisher:** Knopf
 
-### [The Rise and Fall of the Artificial State](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore) {#book-the-rise-and-fall-of-the-artificial-state}
+### [![](https://covers.openlibrary.org/b/id/15286194-M.jpg) The Rise and Fall of the Artificial State](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore) {#book-the-rise-and-fall-of-the-artificial-state}
 
 Artificial intelligence and government.
 
@@ -1560,7 +1562,7 @@ The rise of French philosophy in US academic and intellectual life, seen through
 **Points:** 148.3 (2 sources)\
 **Publisher:** Penguin Press
 
-### [Fear and Fury](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson) {#book-fear-and-fury}
+### [![](https://covers.openlibrary.org/b/id/15223154-M.jpg) Fear and Fury](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson) {#book-fear-and-fury}
 
 A historian's account of a well-known subway incident and the anger it stirred. Thompson traces how racial rage gained cultural and legal legitimacy, and what that meant for Donald Trump's rise.
 
@@ -1568,7 +1570,7 @@ A historian's account of a well-known subway incident and the anger it stirred. 
 **Interviews:** [Free Library Podcast (audio)](https://podcasts.apple.com/us/podcast/heather-ann-thompson-fear-and-fury/id267898471?i=1000774043683)\
 **Points:** 144.9 (2 sources)
 
-### [The Rush: California Gold, the Civil War, and the Making of the Modern World](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick) {#book-the-rush}
+### [![](https://covers.openlibrary.org/b/id/15285764-M.jpg) The Rush: California Gold, the Civil War, and the Making of the Modern World](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick) {#book-the-rush}
 
 California gold rush and the Civil War.
 
@@ -1577,7 +1579,7 @@ California gold rush and the Civil War.
 **Points:** 143.3 (2 sources)\
 **Publisher:** Viking
 
-### [The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence](https://www.amazon.com/s?k=The+AGI+Chronicles+Kevin+Roose) {#book-the-agi-chronicles}
+### [![](https://covers.openlibrary.org/b/id/15274512-M.jpg) The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence](https://www.amazon.com/s?k=The+AGI+Chronicles+Kevin+Roose) {#book-the-agi-chronicles}
 
 Competition among AI companies.
 
@@ -1652,7 +1654,7 @@ Memoir of starting over after a breakup.
 **Interviews:** [The Last Word with Matt Cooper (audio)](https://podcasts.apple.com/us/podcast/author-louise-oneill-on-her-quest-for-a-bigger-life/id119174408?i=1000792421199)\
 **Points:** 75.0 (1 source)
 
-### [Dangerous, Dirty, Violent, and Young](https://www.amazon.com/s?k=Dangerous%2C+Dirty%2C+Violent%2C+and+Young+Zayd+Ayers+Dohrn) {#book-dangerous-dirty-violent-and-young}
+### [![](https://covers.openlibrary.org/b/id/15222454-M.jpg) Dangerous, Dirty, Violent, and Young](https://www.amazon.com/s?k=Dangerous%2C+Dirty%2C+Violent%2C+and+Young+Zayd+Ayers+Dohrn) {#book-dangerous-dirty-violent-and-young}
 
 A memoir by the son of Bernardine Dohrn and William Ayers, leaders of the radical Weather Underground. He recalls a childhood spent on the run with his parents and traces how their politics changed.
 
@@ -1675,7 +1677,7 @@ The author spends a year with Eva and her husband, the only residents of Stóra 
 **Points:** 75.0 (1 source)\
 **Publisher:** Icon Books
 
-### [Everybody Loses: The Tumultuous Rise of American Sports Gambling](https://www.amazon.com/s?k=Everybody+Loses+Danny+Funt) {#book-everybody-loses}
+### [![](https://covers.openlibrary.org/b/id/15274503-M.jpg) Everybody Loses: The Tumultuous Rise of American Sports Gambling](https://www.amazon.com/s?k=Everybody+Loses+Danny+Funt) {#book-everybody-loses}
 
 An investigation into the rapid rise of legal sports betting in the United States. Drawing on hundreds of interviews, it shows how betting companies profit from their customers' losses.
 
@@ -1727,7 +1729,7 @@ History of alternative rock.
 **Points:** 75.0 (1 source)\
 **Publisher:** White Rabbit
 
-### [The Telephone](https://www.amazon.com/s?k=The+Telephone+James+Gleick) {#book-the-telephone}
+### [![](https://covers.openlibrary.org/b/id/15284021-M.jpg) The Telephone](https://www.amazon.com/s?k=The+Telephone+James+Gleick) {#book-the-telephone}
 
 Invention and social history of the telephone.
 
@@ -1768,7 +1770,7 @@ Essays on motherhood and family relationships.
 **Points:** 75.0 (1 source)\
 **Publisher:** Knopf
 
-### [1873: The Rothschilds, the First Great Depression, and the Making of the Modern World](https://www.amazon.com/s?k=1873+Liaquat+Ahamed) {#book-1873}
+### [![](https://covers.openlibrary.org/b/id/15245333-M.jpg) 1873: The Rothschilds, the First Great Depression, and the Making of the Modern World](https://www.amazon.com/s?k=1873+Liaquat+Ahamed) {#book-1873}
 
 Financial panic and banking history.
 
@@ -1785,7 +1787,7 @@ Wealth and political power in America.
 **Points:** 73.3 (1 source)\
 **Publisher:** Norton
 
-### [End Times Fascism: And the Fight for the Living World](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor) {#book-end-times-fascism}
+### [![](https://covers.openlibrary.org/b/id/15256816-M.jpg) End Times Fascism: And the Fight for the Living World](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor) {#book-end-times-fascism}
 
 Right-wing politics and climate.
 
@@ -1794,7 +1796,7 @@ Right-wing politics and climate.
 **Points:** 73.3 (1 source)\
 **Publisher:** Norton
 
-### [Here Where We Live Is Our Country: The Story of the Jewish Bund](https://www.amazon.com/s?k=Here+Where+We+Live+Is+Our+Country+Molly+Crabapple) {#book-here-where-we-live-is-our-country}
+### [![](https://covers.openlibrary.org/b/id/15211918-M.jpg) Here Where We Live Is Our Country: The Story of the Jewish Bund](https://www.amazon.com/s?k=Here+Where+We+Live+Is+Our+Country+Molly+Crabapple) {#book-here-where-we-live-is-our-country}
 
 Here Where We Live Is Our Country: The Story of the Jewish Bund is a 2026 book by American artist and writer Molly Crabapple in which she narrates the history of The General Jewish Labour Bund, an anti-Zionist socialist party of the Eastern European Jewish working class founded by revolutionaries in Vilna in the Russian Empire in 1897. ([Wikipedia](https://en.wikipedia.org/wiki/Here_Where_We_Live_Is_Our_Country))
 
@@ -1821,7 +1823,7 @@ Living with the risk of social collapse.
 **Points:** 73.3 (1 source)\
 **Publisher:** Penguin Life
 
-### [Kings and Pawns: Jackie Robinson and Paul Robeson in America](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant) {#book-kings-and-pawns}
+### [![](https://covers.openlibrary.org/b/id/15163447-M.jpg) Kings and Pawns: Jackie Robinson and Paul Robeson in America](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant) {#book-kings-and-pawns}
 
 Robinson, Robeson and Cold War politics.
 
@@ -1839,7 +1841,7 @@ Illustrated memoir.
 **Points:** 73.3 (1 source)\
 **Publisher:** Doubleday
 
-### [Man in the Mirror: Hope, Struggle, and Belonging in an American City](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas) {#book-man-in-the-mirror}
+### [![](https://covers.openlibrary.org/b/id/15260863-M.jpg) Man in the Mirror: Hope, Struggle, and Belonging in an American City](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas) {#book-man-in-the-mirror}
 
 Jordan Neely and the New York subway.
 
@@ -1857,7 +1859,7 @@ Philosophy of personal significance.
 **Points:** 73.3 (1 source)\
 **Publisher:** Liveright
 
-### [Metropolitans: New York Baseball, Class Struggle, and the People’s Team](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz) {#book-metropolitans}
+### [![](https://covers.openlibrary.org/b/id/15258736-M.jpg) Metropolitans: New York Baseball, Class Struggle, and the People’s Team](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz) {#book-metropolitans}
 
 Baseball and social class.
 
@@ -1883,7 +1885,7 @@ Arab identity and family.
 **Points:** 73.3 (1 source)\
 **Publisher:** Little, Brown
 
-### [The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett) {#book-the-proof-in-the-code}
+### [![](https://covers.openlibrary.org/b/id/15254302-M.jpg) The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett) {#book-the-proof-in-the-code}
 
 Artificial intelligence and mathematical proof.
 
@@ -1901,7 +1903,7 @@ The philosophy of asking questions.
 **Points:** 73.3 (1 source)\
 **Publisher:** Viking
 
-### [The Score: How to Stop Playing Somebody Else’s Game](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen) {#book-the-score}
+### [![](https://covers.openlibrary.org/b/id/15771143-M.jpg) The Score: How to Stop Playing Somebody Else’s Game](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen) {#book-the-score}
 
 How scores shape behavior.
 
@@ -1954,7 +1956,7 @@ Published by Simon & Schuster on May 5, the book details her early life and pers
 **Interviews:** [Disrupted (audio)](https://podcasts.apple.com/us/podcast/legal-scholar-kimberl%C3%A9-williams-crenshaw-reflects-on/id1534163465?i=1000798897299)\
 **Points:** 69.9 (1 source)
 
-### [Crossing the Wine-Dark Sea: Journeys Through Ancient Literature](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson) {#book-crossing-the-wine-dark-sea}
+### [![](https://covers.openlibrary.org/b/id/15264012-M.jpg) Crossing the Wine-Dark Sea: Journeys Through Ancient Literature](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson) {#book-crossing-the-wine-dark-sea}
 
 Reading and interpreting ancient literature.
 
@@ -1976,7 +1978,7 @@ Social cruelty and public attention.
 **Author:** Daniel Peña\
 **Points:** 69.9 (1 source)
 
-### [How to Rule the World: An Education in Power at Stanford University](https://www.amazon.com/s?k=How+to+Rule+the+World+Theo+Baker) {#book-how-to-rule-the-world}
+### [![](https://covers.openlibrary.org/b/id/15243990-M.jpg) How to Rule the World: An Education in Power at Stanford University](https://www.amazon.com/s?k=How+to+Rule+the+World+Theo+Baker) {#book-how-to-rule-the-world}
 
 How to Rule the World: An Education in Power at Stanford University is a nonfiction book written by Theo Baker that provides a critical look at the culture of Stanford University from his perspective as a freshman and computer programmer in 2022. As a reporter for The Stanford Daily, a student newspaper, Baker was instrumental in the investigation and subsequent resignation of then Stanford University president Marc Tessier-Lavigne the following year. ([Wikipedia](https://en.wikipedia.org/wiki/How_to_Rule_the_World))
 
@@ -2018,7 +2020,7 @@ Freedom and the role of poetry in public life.
 **Interviews:** [Black & Published (audio)](https://podcasts.apple.com/us/podcast/the-power-in-poetics-with-camonghne-felix/id1548371558?i=1000753247963)\
 **Points:** 69.9 (1 source)
 
-### [The Nerd Reich: Silicon Valley Fascism and the War on Democracy](https://www.amazon.com/s?k=The+Nerd+Reich+Gil+Dur%C3%A1n) {#book-the-nerd-reich}
+### [![](https://covers.openlibrary.org/b/id/15256812-M.jpg) The Nerd Reich: Silicon Valley Fascism and the War on Democracy](https://www.amazon.com/s?k=The+Nerd+Reich+Gil+Dur%C3%A1n) {#book-the-nerd-reich}
 
 The Nerd Reich: Silicon Valley Fascism and the War on Democracy is a 2026 non-fiction book by American journalist Gil Durán, who argues that some venture capitalists in Silicon Valley use technologies such as cryptocurrency and artificial intelligence to undermine democracy in the United States in an attempt to establish a new form of governance resembling a corporate dictatorship. To mitigate these threats, Durán suggests banning crypto, identifying network state proposals as anti-government extremism, breaking up tech monopolies, and regulating AI. ([Wikipedia](https://en.wikipedia.org/wiki/The_Nerd_Reich))
 
@@ -2026,7 +2028,7 @@ The Nerd Reich: Silicon Valley Fascism and the War on Democracy is a 2026 non-fi
 **Interviews:** [KPFA - UpFront (audio)](https://podcasts.apple.com/us/podcast/fund-drive-special-gil-duran-on-the-nerd-reich/id563931407?i=1000808235795)\
 **Points:** 69.9 (1 source)
 
-### [Never Say Die: A Memoir](https://www.amazon.com/s?k=Never+Say+Die+Ke+Huy+Quan) {#book-never-say-die}
+### [![](https://covers.openlibrary.org/b/id/15771181-M.jpg) Never Say Die: A Memoir](https://www.amazon.com/s?k=Never+Say+Die+Ke+Huy+Quan) {#book-never-say-die}
 
 Memoir by the actor Ke Huy Quan.
 
@@ -2049,7 +2051,7 @@ Memoir about love and relationships.
 **Interviews:** [Radio Free Mike (audio)](https://podcasts.apple.com/us/podcast/047-sarah-hepola-the-only-thing-there-is-to-want/id1788416382?i=1000808072104)\
 **Points:** 69.9 (1 source)
 
-### [Redwood](https://www.amazon.com/s?k=Redwood+Ben+Macintyre) {#book-redwood}
+### [![](https://covers.openlibrary.org/b/id/15274507-M.jpg) Redwood](https://www.amazon.com/s?k=Redwood+Ben+Macintyre) {#book-redwood}
 
 Espionage during the Cold War.
 
@@ -2065,7 +2067,7 @@ Art, war and family history.
 **Interviews:** [Anissa Book (audio)](https://podcasts.apple.com/us/podcast/the-renoir-girls-a-hidden-history-of-art/id6805408196?i=1000785985699)\
 **Points:** 69.9 (1 source)
 
-### [Seasons of Fury: Four Families and the Rise of Islamophobia in America](https://www.amazon.com/s?k=Seasons+of+Fury+Rozina+Ali) {#book-seasons-of-fury}
+### [![](https://covers.openlibrary.org/b/id/15256678-M.jpg) Seasons of Fury: Four Families and the Rise of Islamophobia in America](https://www.amazon.com/s?k=Seasons+of+Fury+Rozina+Ali) {#book-seasons-of-fury}
 
 Through the experiences of four families over roughly eight decades, it examines government surveillance and discrimination against Muslim Americans. Ali argues that policies introduced after the September 11 attacks continued an established pattern of suspicion toward Muslim communities. ([Wikipedia](https://en.wikipedia.org/wiki/Seasons_of_Fury))
 
@@ -2102,7 +2104,7 @@ Memoir by the feminist activist Gloria Steinem.
 **Interviews:** [Next Question with Katie Couric (audio)](https://podcasts.apple.com/us/podcast/an-unexpected-life-remembering-gloria-steinem/id1134154895?i=1000796454563)\
 **Points:** 69.9 (1 source)
 
-### [The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet](https://www.amazon.com/s?k=The+Wall+Dancers+Yi-Ling+Liu) {#book-the-wall-dancers}
+### [![](https://covers.openlibrary.org/b/id/15251302-M.jpg) The Wall Dancers: Searching for Freedom and Connection on the Chinese Internet](https://www.amazon.com/s?k=The+Wall+Dancers+Yi-Ling+Liu) {#book-the-wall-dancers}
 
 Online expression and connection in China.
 
@@ -2129,7 +2131,7 @@ Children reclaim belongings discarded by parents.
 **Publisher:** Arctis\
 **Translation:** from the Swedish by Melissa Bowers
 
-### [Dad](https://www.amazon.com/s?k=Dad+Christian+Robinson) {#book-dad}
+### [![](https://covers.openlibrary.org/b/id/15231898-M.jpg) Dad](https://www.amazon.com/s?k=Dad+Christian+Robinson) {#book-dad}
 
 Animal fathers and imperfect caregiving.
 
@@ -2196,7 +2198,7 @@ A rabbit family and a child's growing independence.
 **Points:** 73.3 (1 source)\
 **Publisher:** Transit
 
-### [Navigating Night](https://www.amazon.com/s?k=Navigating+Night+Julie+Leung) {#book-navigating-night}
+### [![](https://covers.openlibrary.org/b/id/15225287-M.jpg) Navigating Night](https://www.amazon.com/s?k=Navigating+Night+Julie+Leung) {#book-navigating-night}
 
 Family, migration and finding one's way.
 
@@ -2329,7 +2331,7 @@ Palestinian diaspora and grief.
 **Points:** 73.3 (1 source)\
 **Publisher:** Sarabande
 
-### [Still House in the Desert: An Eco-Contemplation](https://www.amazon.com/s?k=Still+House+in+the+Desert+Brenda+Hillman) {#book-still-house-in-the-desert}
+### [![](https://covers.openlibrary.org/b/id/15339717-M.jpg) Still House in the Desert: An Eco-Contemplation](https://www.amazon.com/s?k=Still+House+in+the+Desert+Brenda+Hillman) {#book-still-house-in-the-desert}
 
 Ecology, memory and loss.
 
@@ -2374,7 +2376,7 @@ Poetry about queer desire, hesitation and family history.
 **Author:** Hieu Minh Nguyen\
 **Points:** 69.9 (1 source)
 
-### [Tree of Knowledge](https://www.amazon.com/s?k=Tree+of+Knowledge+Victoria+Chang) {#book-tree-of-knowledge}
+### [![](https://covers.openlibrary.org/b/id/15340965-M.jpg) Tree of Knowledge](https://www.amazon.com/s?k=Tree+of+Knowledge+Victoria+Chang) {#book-tree-of-knowledge}
 
 Poetry connecting personal grief, art, trees and anti-Chinese injustice in California.
 
@@ -2401,7 +2403,7 @@ Essays on Christian faith.
 **Points:** 73.3 (1 source)\
 **Publisher:** HarperOne
 
-### [Pretend You Believe: How to Enter Religion](https://www.amazon.com/s?k=Pretend+You+Believe+Noa+Kushner) {#book-pretend-you-believe}
+### [![](https://covers.openlibrary.org/b/id/15772658-M.jpg) Pretend You Believe: How to Enter Religion](https://www.amazon.com/s?k=Pretend+You+Believe+Noa+Kushner) {#book-pretend-you-believe}
 
 Jewish practice and belief.
 
@@ -2421,7 +2423,7 @@ Immigration and American Christianity.
 
 ## Romance (8) {#kind-romance}
 
-### [Bad Words](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson) {#book-bad-words}
+### [![](https://covers.openlibrary.org/b/id/15266042-M.jpg) Bad Words](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson) {#book-bad-words}
 
 A novelist and a critic.
 
@@ -2499,7 +2501,7 @@ Black actors and historical horror.
 **Points:** 143.3 (2 sources)\
 **Publisher:** Saga
 
-### [A Parade of Horribles](https://www.amazon.com/s?k=A+Parade+of+Horribles+Matt+Dinniman) {#book-a-parade-of-horribles}
+### [![](https://covers.openlibrary.org/b/id/15769650-M.jpg) A Parade of Horribles](https://www.amazon.com/s?k=A+Parade+of+Horribles+Matt+Dinniman) {#book-a-parade-of-horribles}
 
 The eighth book in the Dungeon Crawler Carl series, in which Carl and the cat Princess Donut fight to survive a deadly game show set in a dungeon. As chaos spreads outside the dungeon, they push deeper into its next floors.
 
@@ -2508,7 +2510,7 @@ The eighth book in the Dungeon Crawler Carl series, in which Carl and the cat Pr
 **Points:** 75.0 (1 source)\
 **Publisher:** Ace
 
-### [As You Wake, Break the Shell](https://www.amazon.com/s?k=As+You+Wake%2C+Break+the+Shell+Becky+Chambers) {#book-as-you-wake-break-the-shell}
+### [![](https://covers.openlibrary.org/b/id/15286527-M.jpg) As You Wake, Break the Shell](https://www.amazon.com/s?k=As+You+Wake%2C+Break+the+Shell+Becky+Chambers) {#book-as-you-wake-break-the-shell}
 
 Space travel and alien contact.
 
@@ -2526,7 +2528,7 @@ Postapocalyptic desert fantasy.
 **Points:** 73.3 (1 source)\
 **Publisher:** Del Rey
 
-### [Honeysuckle](https://www.amazon.com/s?k=Honeysuckle+Bar+Fridman-Tell) {#book-honeysuckle}
+### [![](https://covers.openlibrary.org/b/id/15262566-M.jpg) Honeysuckle](https://www.amazon.com/s?k=Honeysuckle+Bar+Fridman-Tell) {#book-honeysuckle}
 
 Welsh folklore.
 
@@ -2544,7 +2546,7 @@ Speculative survival story.
 **Points:** 73.3 (1 source)\
 **Publisher:** MCD
 
-### [Persona](https://www.amazon.com/s?k=Persona+Aoife+Josie+Clements) {#book-persona}
+### [![](https://covers.openlibrary.org/b/id/15131130-M.jpg) Persona](https://www.amazon.com/s?k=Persona+Aoife+Josie+Clements) {#book-persona}
 
 Online identity and agoraphobia.
 
@@ -2640,7 +2642,7 @@ History of the American AIDS epidemic.
 **Points:** 73.3 (1 source)\
 **Publisher:** Knopf
 
-### [Queen of Faces](https://www.amazon.com/s?k=Queen+of+Faces+Petra+Lord) {#book-queen-of-faces}
+### [![](https://covers.openlibrary.org/b/id/15247166-M.jpg) Queen of Faces](https://www.amazon.com/s?k=Queen+of+Faces+Petra+Lord) {#book-queen-of-faces}
 
 Fantasy of body, identity and war.
 
@@ -2674,7 +2676,7 @@ Medieval fantasy about a dangerous supernatural contest.
 **Points:** 73.3 (1 source)\
 **Publisher:** Amulet
 
-### [Wake Now in the Fire](https://www.amazon.com/s?k=Wake+Now+in+the+Fire+Jarrett+Dapier) {#book-wake-now-in-the-fire}
+### [![](https://covers.openlibrary.org/b/id/15118416-M.jpg) Wake Now in the Fire](https://www.amazon.com/s?k=Wake+Now+in+the+Fire+Jarrett+Dapier) {#book-wake-now-in-the-fire}
 
 Graphic novel about students resisting book censorship.
 
