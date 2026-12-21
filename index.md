@@ -19,15 +19,15 @@ Version 1.10.0, December 2026
 
 ## Introduction {#introduction}
 
-The Best Books of 2026 is an accessible guide to the books chosen by year-end best-books lists of 2026, ranked by an open method. It is prepared by Jamal Mazrui for use with DbDo, a database program made for people who use a screen reader.
+![Four ways to read a book: a print book, a large-print book with big letters, a braille book with raised dots, and an audiobook playing on a phone with headphones.](images/bookFormats.svg)
+
+The Best Books of 2026 is an accessible guide to the books chosen by year-end best-books lists of 2026, ranked by an open method. It is prepared by Jamal Mazrui.
 
 The guide is intended to help you discover books and decide what to read next. Its rankings summarize the included sources, not every book's literary merit or popularity. Coverage is incomplete across all possible publications; the source notes give the coverage of each included publication.
 
 Coverage: 292 books from 10 publications across 24 lists.
 
 This directory was published in December 2026. Books are grouped by kind, the kinds in alphabetical order, and ranked within each kind, highest first. Each book's heading is its title and any subtitle, and it links to the book's editions on Amazon. The paragraph under it says what the book is about: two sentences written for this guide when it has them, else what the opening of its English Wikipedia article says about its content, shared under CC BY-SA 4.0, else a short line on its topic. Its details follow in alphabetical order; **Interviews** links to talks with the author about the book, each marked audio, video or text. Illustrated books and comics may rely on pictures. Appendixes list every book by title and every writer by surname; titles ignore a leading "A", "An" or "The", and all sorting ignores case.
-
-BestBooks2026.db is the companion database for DbDo, distributed through the [BestBooks2026 in the DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/#db-bestbooks2026), for searching, sorting and keeping a reading list.
 
 Which books the lists chose, and their ranks, are facts about the lists, linked below. This guide's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -175,6 +175,8 @@ These publications were weighed by the same criteria. Their books do not count h
 - **The Washington Post:** The Post closed its books section, Book World, in February 2026. A December staff conversation about the year's books was reported, but it could not be read to check whether it is a critics' selection of the best books.
 
 ## The Top Ten in Fiction {#top-fiction}
+
+![A row of colorful books standing on a wooden shelf, one leaning against its neighbor.](images/bookShelf.svg)
 
 1. [The Disappearers](#book-the-disappearers), by Marlon James
 2. [Cool Machine](#book-cool-machine), by Colson Whitehead

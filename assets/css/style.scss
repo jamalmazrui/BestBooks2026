@@ -1,0 +1,81 @@
+---
+---
+
+@import "jekyll-theme-cayman";
+
+// The Best Books of 2026: a warm paper page, a deep blue-to-green banner, and each book set apart by a rule.
+// Every text color here is at least 4.5 to 1 against its background.
+$ink: #1f2328;        // body text, 15 to 1 on the paper
+$muted: #4d5560;      // field labels, 7.5 to 1
+$accent: #0b5d47;     // headings, 7.6 to 1
+$accentSoft: #e7f2ee; // the top-ten panels
+$link: #0a58a8;       // links, 6.6 to 1
+$paper: #fbfaf7;
+$rule: #d8dee4;
+$focus: #f2b705;
+
+body { color: $ink; background: $paper; }
+
+.page-header {
+  background-color: #0b3d6b;
+  background-image: linear-gradient(120deg, #0b3d6b, #0b5d47);
+  .project-name { color: #fff; }
+  .project-tagline { color: #fff; opacity: 1; }
+  .btn { color: #fff; background-color: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.7); }
+  .btn:hover, .btn:focus { background-color: rgba(255, 255, 255, 0.25); color: #fff; }
+}
+
+.main-content {
+  max-width: 52rem;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: $ink;
+
+  a { color: $link; text-decoration: underline; text-underline-offset: 0.15em; }
+  a:focus { outline: 3px solid $focus; outline-offset: 2px; }
+
+  h2 {
+    color: $accent;
+    margin-top: 2.6em;
+    padding-bottom: 0.3em;
+    border-bottom: 3px solid $accentSoft;
+  }
+
+  // Each book: a hairline above, its linked title in dark ink, underlined in the accent color.
+  h3 {
+    color: $ink;
+    margin-top: 2.2em;
+    padding-top: 1.2em;
+    border-top: 1px solid $rule;
+    line-height: 1.35;
+    a { color: $ink; text-decoration: none; border-bottom: 2px solid $accent; }
+    a:hover, a:focus { color: $accent; border-bottom-width: 3px; }
+  }
+
+  // The sentences on what the book is about, a little larger than its details.
+  h3 + p { font-size: 1.08em; }
+
+  // Field labels such as Author and Points, quieter than the values they name.
+  p > strong:first-child, p > br + strong { color: $muted; font-weight: 600; }
+
+  // The two top-ten lists as soft panels.
+  #top-fiction + ol, #top-nonfiction + ol {
+    background: $accentSoft;
+    border-radius: 10px;
+    padding: 1em 1.2em 1em 2.6em;
+    li { margin: 0.4em 0; }
+  }
+
+  // The long indexes in two columns where there is room; the reading order is unchanged.
+  #contents + ul, #appendix-a + ul, #appendix-b + ul { columns: 2; column-gap: 2.5em; }
+  #appendix-a + ul, #appendix-b + ul { font-size: 0.95em; li { break-inside: avoid; } }
+
+  @media (max-width: 42em) {
+    #contents + ul, #appendix-a + ul, #appendix-b + ul { columns: 1; }
+  }
+
+  // The two illustrations, centered, never wider than the page.
+  img { display: block; margin: 1.2em auto 1.8em; max-width: 100%; height: auto; border-radius: 14px; }
+
+  .site-footer { border-top-color: $rule; }
+}
