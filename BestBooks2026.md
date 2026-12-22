@@ -1,10 +1,10 @@
 ---
 title: "The Best Books of 2026"
-subtitle: "A Directory of 292 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method"
+subtitle: "A Directory of 296 Books Chosen by Year-End Lists of 2026, Ranked by an Open Method"
 description: "The books that year-end lists named the best of 2026, each with a two-sentence summary, grouped by kind and indexed by title and writer."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.13.0"
+version: "v1.15.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -15,7 +15,7 @@ keywords:
   - accessible reading guide
 ---
 
-Version 1.13.0, December 2026
+Version 1.15.0, December 2026
 
 ## Introduction {#introduction}
 
@@ -23,11 +23,11 @@ Version 1.13.0, December 2026
 
 The Best Books of 2026 gathers in one place the books that newspapers, magazines and the book trade named the best of 2026, so you can find something worth reading next. It is prepared by Jamal Mazrui.
 
-Coverage: 292 books from 10 publications across 24 lists.
+Coverage: 296 books from 12 publications across 26 lists.
 
 In short, each book earns points from every qualifying year-end list that chose it, and more for a higher place on that list. The full method and every list used are in [How This Guide Was Made](#method), after the books.
 
-Books are grouped by kind and ranked within each kind, highest first, after a top ten each in fiction and nonfiction. Each heading is the book's title, linked to its editions on Amazon. Under it, two sentences say what the book is about, and a few details follow, among them **Interviews** with the author where one was found. Appendixes list every book by title and every writer by surname.
+After a top ten each in fiction and nonfiction come the books chosen by more than one publication, grouped by kind and ranked within each kind, highest first. The books chosen by only one publication follow, under Also Chosen by One Publication, grouped by kind and listed by title. Each heading is the book's title, linked to its editions on Amazon. Under it, two sentences say what the book is about, and a few details follow, among them **Interviews** with the author where one was found. Appendixes list every book by title and every writer by surname.
 
 Cover pictures, where a book has one, come from [Open Library](https://openlibrary.org/), the Internet Archive's open catalog of books. This guide's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -36,18 +36,28 @@ Cover pictures, where a book has one, come from [Open Library](https://openlibra
 - [Introduction](#introduction)
 - [The Top Ten in Fiction](#top-fiction)
 - [The Top Ten in Nonfiction](#top-nonfiction)
-- [Comics (6)](#kind-comics)
-- [Fiction (107)](#kind-fiction)
-- [Lifestyle (5)](#kind-lifestyle)
-- [Middle Grade (15)](#kind-middle-grade)
-- [Mystery (12)](#kind-mystery)
-- [Nonfiction (80)](#kind-nonfiction)
-- [Picture Books (19)](#kind-picture-books)
-- [Poetry (12)](#kind-poetry)
-- [Religion (4)](#kind-religion)
-- [Romance (8)](#kind-romance)
-- [Science Fiction, Fantasy and Horror (9)](#kind-science-fiction-fantasy-and-horror)
-- [Young Adult (15)](#kind-young-adult)
+- Chosen by more than one publication (56)
+  - [Comics (1)](#kind-comics)
+  - [Fiction (32)](#kind-fiction)
+  - [Mystery (2)](#kind-mystery)
+  - [Nonfiction (17)](#kind-nonfiction)
+  - [Poetry (1)](#kind-poetry)
+  - [Religion (1)](#kind-religion)
+  - [Romance (1)](#kind-romance)
+  - [Science Fiction, Fantasy and Horror (1)](#kind-science-fiction-fantasy-and-horror)
+- Also chosen by one publication (240)
+  - [Comics (5)](#kind-comics-one)
+  - [Fiction (77)](#kind-fiction-one)
+  - [Lifestyle (5)](#kind-lifestyle-one)
+  - [Middle Grade (15)](#kind-middle-grade-one)
+  - [Mystery (10)](#kind-mystery-one)
+  - [Nonfiction (65)](#kind-nonfiction-one)
+  - [Picture Books (19)](#kind-picture-books-one)
+  - [Poetry (11)](#kind-poetry-one)
+  - [Religion (3)](#kind-religion-one)
+  - [Romance (7)](#kind-romance-one)
+  - [Science Fiction, Fantasy and Horror (8)](#kind-science-fiction-fantasy-and-horror-one)
+  - [Young Adult (15)](#kind-young-adult-one)
 - [How This Guide Was Made](#method)
   - [The Formula for Ranking Books](#formula)
   - [The sources](#sources)
@@ -58,31 +68,31 @@ Cover pictures, where a book has one, come from [Open Library](https://openlibra
 
 ![A row of colorful books standing on a wooden shelf, one leaning against its neighbor.](images/bookShelf.svg)
 
-1. [The Disappearers](#book-the-disappearers), by Marlon James
-2. [Cool Machine](#book-cool-machine), by Colson Whitehead
-3. [Kin](#book-kin), by Tayari Jones
-4. [Transcription](#book-transcription), by Ben Lerner
+1. [Cool Machine](#book-cool-machine), by Colson Whitehead
+2. [The Disappearers](#book-the-disappearers), by Marlon James
+3. [Transcription](#book-transcription), by Ben Lerner
+4. [Kin](#book-kin), by Tayari Jones
 5. [Switzy](#book-switzy), by Emma Cline
 6. [American Hagwon](#book-american-hagwon), by Min Jin Lee
 7. [John of John](#book-john-of-john), by Douglas Stuart
 8. [Fruit Fly](#book-fruit-fly), by Josh Silver
-9. [The Palm House](#book-the-palm-house), by Gwendoline Riley
-10. [Exit Party](#book-exit-party), by Emily St. John Mandel
+9. [The Things We Never Say](#book-the-things-we-never-say), by Elizabeth Strout
+10. [The Palm House](#book-the-palm-house), by Gwendoline Riley
 
 ## The Top Ten in Nonfiction {#top-nonfiction}
 
 1. [London Falling](#book-london-falling), by Patrick Radden Keefe
 2. [Days of Love and Rage](#book-days-of-love-and-rage), by Anand Gopal
-3. [Famesick](#book-famesick), by Lena Dunham
-4. [On Morrison](#book-on-morrison), by Namwali Serpell
-5. [The Castle](#book-the-castle), by Jon Ronson
-6. [The Yahoo Boys](#book-the-yahoo-boys), by Carlos Barragán
-7. [In Trees](#book-in-trees), by Robert Moor
-8. [Strangers](#book-strangers), by Belle Burden
-9. [The Vanishing Family](#book-the-vanishing-family), by Robert Kolker
+3. [On Morrison](#book-on-morrison), by Namwali Serpell
+4. [Famesick](#book-famesick), by Lena Dunham
+5. [The Vanishing Family](#book-the-vanishing-family), by Robert Kolker
+6. [The Castle](#book-the-castle), by Jon Ronson
+7. [The Yahoo Boys](#book-the-yahoo-boys), by Carlos Barragán
+8. [In Trees](#book-in-trees), by Robert Moor
+9. [Strangers](#book-strangers), by Belle Burden
 10. [Catch the Devil](#book-catch-the-devil), by Pamela Colloff
 
-## Comics (6) {#kind-comics}
+## Comics (1) {#kind-comics}
 
 ### [The Nightingales](https://www.amazon.com/s?k=The+Nightingales+Emil+Wilson) {#book-the-nightingales}
 
@@ -93,58 +103,7 @@ In the Pacific Northwest of the 1980s, a lonely teenage girl befriends a man dyi
 **Points:** 126.0 (2 sources)\
 **Publisher:** Avid Reader
 
-### [Major Taylor: The World's Fastest Man](https://www.amazon.com/s?k=Major+Taylor+Frederick+Noland) {#book-major-taylor}
-
-A graphic biography of Marshall "Major" Taylor, the Black cyclist who became America's first Black world champion around 1900. It shows both his record-breaking races and the racism he faced at home and abroad.
-
-**Author:** Frederick Noland\
-**Points:** 75.0 (1 source)\
-**Publisher:** Drawn & Quarterly
-
-### [The Abyss of Oblivion](https://www.amazon.com/s?k=The+Abyss+of+Oblivion+Paco+Roca+and+Rodrigo+Terrasa) {#book-the-abyss-of-oblivion}
-
-In a small Spanish town, volunteer archivists dig up a mass grave of men shot under Franco. As the dead men's spirits tell of their last days, the living face a town that would rather forget.
-
-**Author:** Paco Roca and Rodrigo Terrasa\
-**Points:** 73.3 (1 source)\
-**Publisher:** Fantagraphics\
-**Translation:** from the Spanish by Andrea Rosenberg
-
-### [Bury Me Already (It’s Nice Down Here): Comics on Pregnancy and Parenting](https://www.amazon.com/s?k=Bury+Me+Already+%28It%E2%80%99s+Nice+Down+Here%29+Julia+Wertz) {#book-bury-me-already-it-s-nice-down-here}
-
-Cartoonist Julia Wertz never expected to want a child, then finds herself pregnant and determined. A frightening birth and her daughter's medical needs during the Covid pandemic test how much one exhausted parent can carry.
-
-**Author:** Julia Wertz\
-**Points:** 73.3 (1 source)\
-**Publisher:** Black Dog & Leventhal
-
-### [The Case of David Zimmerman](https://www.amazon.com/s?k=The+Case+of+David+Zimmerman+Lucas+Harari+and+Arthur+Harari) {#book-the-case-of-david-zimmerman}
-
-A depressed man wakes up in the body of a woman he desires. The longer he stays there, the less he remembers who he was, and the harder it gets to want him back.
-
-**Author:** Lucas Harari and Arthur Harari\
-**Points:** 73.3 (1 source)\
-**Publisher:** Arsenal Pulp\
-**Translation:** from the French by David Homel
-
-### [Charity and Sylvia](https://www.amazon.com/s?k=Charity+and+Sylvia+Tillie+Walden) {#book-charity-and-sylvia}
-
-In Vermont in the early 1800s, two women make a home together as a couple in plain view of their neighbors. Day by day, through work, illness and prayer, they hold onto a life their era has no name for.
-
-**Author:** Tillie Walden\
-**Points:** 73.3 (1 source)\
-**Publisher:** Drawn & Quarterly
-
-## Fiction (107) {#kind-fiction}
-
-### [![](https://covers.openlibrary.org/b/id/15273668-M.jpg) The Disappearers](https://www.amazon.com/s?k=The+Disappearers+Marlon+James) {#book-the-disappearers}
-
-In 1980s Jamaica, where sex between men is a crime, eight Black and mixed-race gay men meet in secret to rehearse a play. A violent attack on gay men shatters their hiding place, and each must weigh safety against being seen.
-
-**Author:** Marlon James\
-**Interviews:** [NPR (audio)](https://www.npr.org/transcripts/nx-s1-5749351); [PBS NewsHour (video)](https://www.pbs.org/newshour/show/marlon-james-explores-how-homophobia-shaped-life-in-jamaica-in-the-disappearers); [Monocle (text)](https://monocle.com/culture/marlon-james-the-disappearers-and-the-booker-prize/)\
-**Points:** 550.5 (7 sources)\
-**Publisher:** Riverhead
+## Fiction (32) {#kind-fiction}
 
 ### [![](https://covers.openlibrary.org/b/id/15288702-M.jpg) Cool Machine](https://www.amazon.com/s?k=Cool+Machine+Colson+Whitehead) {#book-cool-machine}
 
@@ -152,8 +111,26 @@ In 1980s New York, a heist pulls gangsters, hustlers and ordinary families into 
 
 **Author:** Colson Whitehead\
 **Interviews:** [NPR (audio)](https://www.npr.org/2026/07/19/nx-s1-5703595/colson-whitehead-discusses-cool-machine-the-third-book-in-his-harlem-trilogy-series); [Poets & Writers (Today Show) (video)](https://www.pw.org/content/colson_whitehead_cool_machine); [Harvard Gazette (text)](https://news.harvard.edu/gazette/story/2026/07/ray-carneys-been-selling-used-furniture-in-harlem-forever-its-a-useful-front/)\
-**Points:** 544.8 (7 sources)\
+**Points:** 694.8 (9 sources)\
 **Publisher:** Doubleday
+
+### [![](https://covers.openlibrary.org/b/id/15273668-M.jpg) The Disappearers](https://www.amazon.com/s?k=The+Disappearers+Marlon+James) {#book-the-disappearers}
+
+In 1980s Jamaica, where sex between men is a crime, eight Black and mixed-race gay men meet in secret to rehearse a play. A violent attack on gay men shatters their hiding place, and each must weigh safety against being seen.
+
+**Author:** Marlon James\
+**Interviews:** [NPR (audio)](https://www.npr.org/transcripts/nx-s1-5749351); [PBS NewsHour (video)](https://www.pbs.org/newshour/show/marlon-james-explores-how-homophobia-shaped-life-in-jamaica-in-the-disappearers); [Monocle (text)](https://monocle.com/culture/marlon-james-the-disappearers-and-the-booker-prize/)\
+**Points:** 625.5 (8 sources)\
+**Publisher:** Riverhead
+
+### [![](https://covers.openlibrary.org/b/id/15252595-M.jpg) Transcription](https://www.amazon.com/s?k=Transcription+Ben+Lerner) {#book-transcription}
+
+A man records a long interview with his ailing mentor, a famous thinker, then loses the recording. What survives of a person's words, and who gets to tell the story, hangs over the rest of the novel.
+
+**Author:** Ben Lerner\
+**Interviews:** [The Shakespeare and Company Interview (audio)](https://shows.acast.com/sandco/episodes/ben-lerner-on-transcription); [Kinfolk (text)](https://www.kinfolk.com/stories/books-2/)\
+**Points:** 566.2 (7 sources)\
+**Publisher:** Farrar, Straus and Giroux
 
 ### [![](https://covers.openlibrary.org/b/id/15220747-M.jpg) Kin](https://www.amazon.com/s?k=Kin+Tayari+Jones) {#book-kin}
 
@@ -163,22 +140,13 @@ Vernice and Annie, two Black girls raised without mothers in small-town Louisian
 **Interviews:** [NPR Fresh Air (audio)](https://www.npr.org/2026/02/24/nx-s1-5725339/tayari-jones-on-friendship-writing-and-choosing-your-kin); [Chicago Review of Books (text)](https://chireviewofbooks.com/2026/02/24/the-question-of-hope-an-interview-with-tayari-jones-on-kin/)\
 **Points:** 483.8 (6 sources)
 
-### [![](https://covers.openlibrary.org/b/id/15252595-M.jpg) Transcription](https://www.amazon.com/s?k=Transcription+Ben+Lerner) {#book-transcription}
-
-A man records a long interview with his ailing mentor, a famous thinker, then loses the recording. What survives of a person's words, and who gets to tell the story, hangs over the rest of the novel.
-
-**Author:** Ben Lerner\
-**Interviews:** [The Shakespeare and Company Interview (audio)](https://shows.acast.com/sandco/episodes/ben-lerner-on-transcription); [Kinfolk (text)](https://www.kinfolk.com/stories/books-2/)\
-**Points:** 416.2 (5 sources)\
-**Publisher:** Farrar, Straus and Giroux
-
 ### [![](https://covers.openlibrary.org/b/id/15240354-M.jpg) Switzy](https://www.amazon.com/s?k=Switzy+Emma+Cline) {#book-switzy}
 
 David Hastings, a wealthy retired executive in his seventies whose memory is failing, flies with a young assistant toward a clinic in Switzerland where he plans to end his life. Told from inside his own unreliable mind, the novel weighs what is left of a life once its achievements slip away.
 
 **Author:** Emma Cline\
 **Interviews:** [NPR, via WFAE (audio)](https://www.wfae.org/arts-culture/2026-12-05/emma-cline-on-her-novel-switzy-and-reckoning-with-the-past); [The Booker Prizes (text)](https://thebookerprizes.com/the-booker-library/features/emma-cline-interview)\
-**Points:** 369.9 (5 sources)\
+**Points:** 444.9 (6 sources)\
 **Publisher:** Random House
 
 ### [![](https://covers.openlibrary.org/b/id/15264441-M.jpg) American Hagwon](https://www.amazon.com/s?k=American+Hagwon+Min+Jin+Lee) {#book-american-hagwon}
@@ -187,7 +155,7 @@ An immigrant family pins its hopes on education and pushes its children hard to 
 
 **Author:** Min Jin Lee\
 **Interviews:** [NPR Fresh Air, via WFAE (audio)](https://www.wfae.org/npr-arts-life/2026-11-05/min-jin-lee-on-american-hagwon-and-why-it-takes-a-decade-to-write-each-novel); [Monocle (text)](https://monocle.com/culture/books/min-jin-lee-interview/)\
-**Points:** 344.7 (4 sources)\
+**Points:** 419.7 (5 sources)\
 **Publisher:** Cardinal
 
 ### [![](https://covers.openlibrary.org/b/id/15770621-M.jpg) John of John](https://www.amazon.com/s?k=John+of+John+Douglas+Stuart) {#book-john-of-john}
@@ -196,7 +164,15 @@ Cal Macleod comes home from art school in Edinburgh, broke and in debt, to his f
 
 **Author:** Douglas Stuart\
 **Interviews:** [NPR Fresh Air (audio)](https://www.npr.org/2026/05/04/nx-s1-5810185/in-john-of-john-father-and-son-are-gay-and-theyre-keeping-it-from-each-other); [PBS NewsHour (video)](https://www.pbs.org/video/settle-in-1778010982/); [The Rumpus (text)](https://therumpus.net/2026/06/12/the-place-that-keeps-calling-you-back-a-conversation-with-douglas-stuart/)\
-**Points:** 309.3 (4 sources)
+**Points:** 384.3 (5 sources)
+
+### [![](https://covers.openlibrary.org/b/id/15284917-M.jpg) The Things We Never Say](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout) {#book-the-things-we-never-say}
+
+Artie Dam, a 57-year-old history teacher in a Massachusetts coastal town, seems content with his wife, friends and students but privately struggles with despair. A near drowning and then a family secret make him rethink the relationships he holds dearest.
+
+**Author:** Elizabeth Strout\
+**Interviews:** [The Women's Podcast (audio)](https://podcasts.apple.com/us/podcast/the-book-club-the-things-we-never-say-by-elizabeth/id1040117877?i=1000807225978)\
+**Points:** 294.9 (4 sources)
 
 ### [![](https://covers.openlibrary.org/b/id/15242544-M.jpg) The Palm House](https://www.amazon.com/s?k=The+Palm+House+Gwendoline+Riley) {#book-the-palm-house}
 
@@ -242,6 +218,14 @@ Four long stories set in Pakistan, spanning generations. They explore difference
 **Points:** 225.0 (3 sources)\
 **Publisher:** Knopf
 
+### [![](https://covers.openlibrary.org/b/id/15424998-M.jpg) Etna](https://www.amazon.com/s?k=Etna+Paul+Yoon) {#book-etna}
+
+Etna, a young dog, is taken from his home on a coastal farm and drafted to serve in a war. When the war ends, he slips away from his unit and sets out on the long journey home.
+
+**Author:** Paul Yoon\
+**Interviews:** [Bryce Blog (audio)](https://podcasts.apple.com/us/podcast/etna-reader-edition-by-paul-yoon/id6830031875?i=1000799542409)\
+**Points:** 219.9 (3 sources)
+
 ### [![](https://covers.openlibrary.org/b/id/15252591-M.jpg) Lost Lambs](https://www.amazon.com/s?k=Lost+Lambs+Madeline+Cash) {#book-lost-lambs}
 
 Bud and Catherine Flynn, parents of three teenage daughters, agree to open their marriage. The experiment sets off a chain of trouble that pulls in a rich stranger and possibly a terrorist plot.
@@ -256,14 +240,6 @@ A present-day curator who stages lifelike historical scenes in old buildings tri
 
 **Author:** Rebecca Perry\
 **Interviews:** [Sara & Cariad's Weirdos Book Club (audio)](https://podcasts.apple.com/us/podcast/may-we-feed-the-king-by-rebecca-perry-and-a-bit-more-bookers/id1699406650?i=1000806694808)\
-**Points:** 219.9 (3 sources)
-
-### [![](https://covers.openlibrary.org/b/id/15284917-M.jpg) The Things We Never Say](https://www.amazon.com/s?k=The+Things+We+Never+Say+Elizabeth+Strout) {#book-the-things-we-never-say}
-
-Artie Dam, a 57-year-old history teacher in a Massachusetts coastal town, seems content with his wife, friends and students but privately struggles with despair. A near drowning and then a family secret make him rethink the relationships he holds dearest.
-
-**Author:** Elizabeth Strout\
-**Interviews:** [The Women's Podcast (audio)](https://podcasts.apple.com/us/podcast/the-book-club-the-things-we-never-say-by-elizabeth/id1040117877?i=1000807225978)\
 **Points:** 219.9 (3 sources)
 
 ### [![](https://covers.openlibrary.org/b/id/15245317-M.jpg) A Tender Age](https://www.amazon.com/s?k=A+Tender+Age+Chang-rae+Lee) {#book-a-tender-age}
@@ -331,14 +307,6 @@ Nine stories about friends and families, pushed apart or bound together by class
 
 **Author:** Lauren Groff\
 **Interviews:** [Trever Jouney (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-brawler-stories-book-by-lauren-groff/id6804905275?i=1000785661063)\
-**Points:** 144.9 (2 sources)
-
-### [![](https://covers.openlibrary.org/b/id/15424998-M.jpg) Etna](https://www.amazon.com/s?k=Etna+Paul+Yoon) {#book-etna}
-
-Etna, a young dog, is taken from his home on a coastal farm and drafted to serve in a war. When the war ends, he slips away from his unit and sets out on the long journey home.
-
-**Author:** Paul Yoon\
-**Interviews:** [Bryce Blog (audio)](https://podcasts.apple.com/us/podcast/etna-reader-edition-by-paul-yoon/id6830031875?i=1000799542409)\
 **Points:** 144.9 (2 sources)
 
 ### [![](https://covers.openlibrary.org/b/id/15203410-M.jpg) Good People](https://www.amazon.com/s?k=Good+People+Patmeena+Sabit) {#book-good-people}
@@ -412,30 +380,296 @@ Yosoye comes to Lagos dreaming of the big city and settles in Omi City, a gleami
 **Points:** 143.3 (2 sources)\
 **Publisher:** Norton
 
-### [![](https://covers.openlibrary.org/b/id/15182252-M.jpg) Whidbey](https://www.amazon.com/s?k=Whidbey+T+Kira+Madden) {#book-whidbey}
+## Mystery (2) {#kind-mystery}
 
-Birdie Chang flees to Whidbey Island when the man who abused her as a child resurfaces. A former reality star's memoir about the same man drags Birdie's past into the headlines just as she tries to disappear.
+### [![](https://covers.openlibrary.org/b/id/15286510-M.jpg) Fruit Fly](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver) {#book-fruit-fly}
 
-**Author:** T Kira Madden\
-**Interviews:** [Happy To Be Here (audio)](https://podcasts.apple.com/us/podcast/gretagram-book-club-t-kira-madden-on-whidbey/id658467561?i=1000765051452)\
-**Points:** 93.7 (1 source)\
-**Publisher:** Mariner Books
+A famous novelist builds her next book on the life of Leo, a young gay man living on the streets. As she mines his pain for her career, he begins to fight back, in a cat-and-mouse satire of publishing.
 
-### [A Real Animal](https://www.amazon.com/s?k=A+Real+Animal+Emeline+Atwood) {#book-a-real-animal}
+**Author:** Josh Silver\
+**Interviews:** [All Of It with Alison Stewart (audio)](https://podcasts.apple.com/us/podcast/wrapping-up-the-best-books-of-2026-josh-silvers/id74254710?i=1000806233350); [Newsweek (video)](https://www.newsweek.com/videos/fruit-fly-author-josh-silver-can-we-please-call-it-a-gay-story); [Out (text)](https://www.out.com/books/josh-silver-fruit-fly-interview)\
+**Points:** 307.7 (4 sources)\
+**Publisher:** Crooked Lane
 
-After a violent assault, Lucy, a college senior, becomes convinced she has turned into a leopard. Over the next ten years she is torn between the wild freedom she craves and the safety and love she needs.
+### [![](https://covers.openlibrary.org/b/id/15263316-M.jpg) A Violent Masterpiece](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper) {#book-a-violent-masterpiece}
 
-**Author:** Emeline Atwood\
-**Interviews:** [So Many Damn Books (audio)](https://podcasts.apple.com/us/podcast/263-sarah-anderson-fallow-emeline-atwoods-a-real-animal/id931442125?i=1000797476237)\
-**Points:** 90.7 (1 source)
+In present-day Los Angeles, a streamer who films crimes, a defense lawyer and a fixer for the very rich are drawn into a serial-killer case as riots shake the city. Conspiracy theories spread faster than anyone can stop them.
 
-### [Big Little Truths](https://www.amazon.com/s?k=Big+Little+Truths+Liane+Moriarty) {#book-big-little-truths}
+**Author:** Jordan Harper\
+**Interviews:** [Lincoln Book (audio)](https://podcasts.apple.com/us/podcast/top-reading-picks-a-violent-masterpiece-book-by/id6814686832?i=1000791028974)\
+**Points:** 148.3 (2 sources)\
+**Publisher:** Mulholland
 
-Ten years after the deadly school trivia night of Big Little Lies, Madeline, Celeste, Jane and their friends are raising teenagers. When a stranger starts asking questions around the school, the women must face the secrets they have kept from their children.
+## Nonfiction (17) {#kind-nonfiction}
 
-**Author:** Liane Moriarty\
-**Interviews:** [Prime Time with Bec Wilson (audio)](https://podcasts.apple.com/us/podcast/big-little-truths-about-life-love-and-turning-60/id1710995058?i=1000796363728)\
-**Points:** 81.6 (1 source)
+### [![](https://covers.openlibrary.org/b/id/15254324-M.jpg) London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe) {#book-london-falling}
+
+Zac Brettler, nineteen, poses as the son of a Russian oligarch among London criminals, then dies in the Thames. His parents refuse to accept the official story, and Keefe follows their search.
+
+**Author:** Patrick Radden Keefe\
+**Interviews:** [NPR (audio)](https://www.npr.org/2026/04/04/nx-s1-5587886/author-patrick-radden-keefe-talks-about-his-new-book-london-falling); [Interview Magazine (text)](https://www.interviewmagazine.com/literature/patrick-radden-keefe-on-london-falling-and-the-architecture-of-a-lie)\
+**Points:** 557.9 (7 sources)\
+**Publisher:** Doubleday
+
+### [Days of Love and Rage: A Story of Ordinary People Forging a Revolution](https://www.amazon.com/s?k=Days+of+Love+and+Rage+Anand+Gopal) {#book-days-of-love-and-rage}
+
+In the Syrian city of Manbij in 2011, ordinary people rise up and start running their own lives. Gopal follows them through a revolution caught between hope, war and the Assad regime, over six decades of history.
+
+**Author:** Anand Gopal\
+**Interviews:** [Georgetown's Diplomatic Immunity (audio)](https://isd.georgetown.edu/publications/diplomatic-immunity-podcast/three-time-pulitzer-finalist-anand-gopal-on-his-new-book-days-of-love-and-rage/)\
+**Points:** 321.7 (4 sources)\
+**Publisher:** Simon & Schuster
+
+### [![](https://covers.openlibrary.org/b/id/15223064-M.jpg) On Morrison](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell) {#book-on-morrison}
+
+Namwali Serpell reads Toni Morrison's novels closely, after Morrison's death. She sets aside the public legend to look at how the books actually work.
+
+**Author:** Namwali Serpell\
+**Interviews:** [NPR Fresh Air (audio)](https://www.npr.org/transcripts/nx-s1-5780845); [PBS NewsHour (video)](https://www.pbs.org/newshour/show/namwali-serpell-celebrates-toni-morrisons-literary-genius-in-on-morrison); [Lit Hub (text)](https://lithub.com/namwali-serpell-on-approaching-toni-morrisons-work-as-a-reader-and-a-critic)\
+**Points:** 321.0 (4 sources)\
+**Publisher:** Hogarth
+
+### [![](https://covers.openlibrary.org/b/id/15213178-M.jpg) Famesick](https://www.amazon.com/s?k=Famesick+Lena+Dunham) {#book-famesick}
+
+Lena Dunham looks back on the years after Girls made her famous, including a stay in rehab. She asks how fame, and the need to be wanted, nearly cost her everything.
+
+**Author:** Lena Dunham\
+**Interviews:** [NPR Wild Card (audio)](https://www.npr.org/2026/04/23/nx-s1-5795886/lena-dunham-famesick-girls-memoir-adam-driver-pajamas-parents-wild-card); [Ask Polly (text)](https://www.ask-polly.com/p/celebrity-hurts-everyone-not-just)\
+**Points:** 294.9 (4 sources)\
+**Publisher:** Random House
+
+### [The Vanishing Family: Love, Fate, and the Quest to End Dementia](https://www.amazon.com/s?k=The+Vanishing+Family+Robert+Kolker) {#book-the-vanishing-family}
+
+In one Pennsylvania family, children begin to change in personality in midlife, one after another. Their search for the cause leads to a rare gene, and each of them must decide whether to learn if they carry it.
+
+**Author:** Robert Kolker\
+**Interviews:** [NPR, via WWNO (audio)](https://www.wwno.org/2026-09-26/award-winning-journalist-robert-kolker-talks-about-his-book-the-vanishing-family); [Lit Hub (text)](https://lithub.com/robert-kolker-motivates-himself-by-asking-what-if-writing-were-fun/)\
+**Points:** 269.5 (3 sources)
+
+### [![](https://covers.openlibrary.org/b/id/15255399-M.jpg) The Castle: Adventures in a World of Unraveling Men](https://www.amazon.com/s?k=The+Castle+Jon+Ronson) {#book-the-castle}
+
+Jon Ronson starts with a steel heir's plan to set up a harem in a New England castle. From there he asks why certain men's careers collapse in public over sex and gender, and what that says about the rest of us.
+
+**Author:** Jon Ronson\
+**Interviews:** [WHYY (audio)](https://whyy.org/episodes/jon-ronson-101-princesses-and-a-world-of-unraveling-men/); [PBS NewsHour (video)](https://www.pbs.org/video/settle-in-1789681611/); [Cultured (text)](https://culturedmag.com/article/2026/09/02/literature-jon-ronson-the-castle-chris-mark/)\
+**Points:** 243.4 (3 sources)\
+**Publisher:** Riverhead
+
+### [The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers](https://www.amazon.com/s?k=The+Yahoo+Boys+Carlos+Barrag%C3%A1n) {#book-the-yahoo-boys}
+
+When an online romance scam takes his mother in, a Spanish journalist traces it to Nigeria. He sits down with the young scammers to learn why they do it.
+
+**Author:** Carlos Barragán\
+**Interviews:** [Writer's Voice with Francesca Rheannon (audio)](https://podcasts.apple.com/us/podcast/carlos-barrag%C3%A1n-the-yahoo-boys-howard-mansfield/id268934105?i=1000798987774)\
+**Points:** 239.0 (3 sources)\
+**Publisher:** Farrar, Straus and Giroux
+
+### [![](https://covers.openlibrary.org/b/id/15153958-M.jpg) In Trees: An Exploration](https://www.amazon.com/s?k=In+Trees+Robert+Moor) {#book-in-trees}
+
+Robert Moor climbs giant sequoias and studies bonsai, family trees and treehouses. Along the way, he asks how much we owe the trees that shape our lives.
+
+**Author:** Robert Moor\
+**Interviews:** [Secretly Sporty: An Arts & Fitness Podcast (audio)](https://podcasts.apple.com/us/podcast/robert-moor-runs-on-trails-and-climbs-in-trees/id1880384163?i=1000807388891)\
+**Points:** 223.3 (3 sources)\
+**Publisher:** Simon & Schuster
+
+### [![](https://covers.openlibrary.org/b/id/15165045-M.jpg) Strangers: A Memoir of Marriage](https://www.amazon.com/s?k=Strangers+Belle+Burden) {#book-strangers}
+
+During the Covid lockdown, Belle Burden's husband of twenty years leaves their Martha's Vineyard home and their marriage, with no warning. She tries to understand the stranger she had been married to.
+
+**Author:** Belle Burden\
+**Interviews:** [The Dust Jacket (audio)](https://podcasts.apple.com/us/podcast/strangers-by-belle-burden/id1790904479?i=1000801686380)\
+**Points:** 208.1 (3 sources)
+
+### [Catch the Devil: A True Story of Murder, Deception, and Injustice on the Gulf Coast](https://www.amazon.com/s?k=Catch+the+Devil+Pamela+Colloff) {#book-catch-the-devil}
+
+Paul Skalnik, a Gulf Coast con man, marries nine women and becomes a jailhouse informant who trades "confessions" for leniency. When a teenage girl is murdered, he tries the same trick, and Colloff untangles the damage.
+
+**Author:** Pamela Colloff\
+**Interviews:** [NPR (audio)](https://www.npr.org/2026/07/20/nx-s1-5608405/catch-the-devil-shares-how-a-con-man-traded-false-information-for-favors); [Texas Monthly (text)](https://www.texasmonthly.com/arts-entertainment/pamela-colloff-catch-the-devil/)\
+**Points:** 169.7 (2 sources)\
+**Publisher:** Knopf
+
+### [![](https://covers.openlibrary.org/b/id/15286194-M.jpg) The Rise and Fall of the Artificial State](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore) {#book-the-rise-and-fall-of-the-artificial-state}
+
+Jill Lepore warns that government by AI could become a new form of total control. She also argues that automated decision-making is already starting to fail.
+
+**Author:** Jill Lepore\
+**Interviews:** [NPR (audio)](https://www.npr.org/transcripts/nx-s1-5768185); [TechCrunch (text)](https://techcrunch.com/2026/08/09/historian-jill-lepore-says-the-tech-industry-is-led-by-bad-readers-who-are-undermining-democracy/)\
+**Points:** 168.4 (2 sources)\
+**Publisher:** Liveright
+
+### [American Scoundrel: Roy Cohn's Dark Journey from Joe McCarthy to Donald Trump](https://www.amazon.com/s?k=American+Scoundrel+Kai+Bird+with+Susan+Goldmark) {#book-american-scoundrel}
+
+Roy Cohn rises from Joe McCarthy's chief counsel to mentor of the young Donald Trump. Meanwhile he hides the life of a gay man, a secret that shadows him until his death from AIDS.
+
+**Author:** Kai Bird with Susan Goldmark\
+**Interviews:** [America’s Book Club (audio)](https://podcasts.apple.com/us/podcast/kai-bird-on-roy-cohn-american-scoundrel-american-prometheus/id1835731322?i=1000788198148)\
+**Points:** 167.7 (2 sources)
+
+### [This Cursed Beautiful Land: A Russian-American Story](https://www.amazon.com/s?k=This+Cursed+Beautiful+Land+Evan+Gershkovich) {#book-this-cursed-beautiful-land}
+
+Evan Gershkovich, son of Soviet émigrés, moves to Moscow as a reporter and falls for the country. Then the state he loves to cover arrests him and puts him in prison.
+
+**Author:** Evan Gershkovich\
+**Interviews:** [PBS NewsHour (video)](https://www.pbs.org/video/freed-from-russia-1790804794/); [The Free Press (text)](https://www.thefp.com/p/evan-gershkovich-my-time-as-prisoner-journalist-war-ukraine-russia-putin)\
+**Points:** 153.9 (2 sources)
+
+### [Death of an Ordinary Man](https://www.amazon.com/s?k=Death+of+an+Ordinary+Man+Sarah+Perry) {#book-death-of-an-ordinary-man}
+
+A memoir of the days Perry spent at the bedside of her 77-year-old father-in-law as he died at home. It looks closely and tenderly at what dying is like, for the dying and for those who stay with them.
+
+**Author:** Sarah Perry\
+**Points:** 150.0 (2 sources)
+
+### [The Frenchmen: Or, My Life in Theory](https://www.amazon.com/s?k=The+Frenchmen+Emily+Eakin) {#book-the-frenchmen}
+
+Emily Eakin falls under the spell of French thinkers such as Althusser and Foucault. Her memoir weighs what their ideas gave her and what they cost.
+
+**Author:** Emily Eakin\
+**Points:** 148.3 (2 sources)\
+**Publisher:** Penguin Press
+
+### [![](https://covers.openlibrary.org/b/id/15223154-M.jpg) Fear and Fury](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson) {#book-fear-and-fury}
+
+A historian revisits a notorious subway incident and the public rage that followed it. Thompson traces how that anger won cultural and legal approval, and how it helped pave the way for Donald Trump.
+
+**Author:** Heather Ann Thompson\
+**Interviews:** [Free Library Podcast (audio)](https://podcasts.apple.com/us/podcast/heather-ann-thompson-fear-and-fury/id267898471?i=1000774043683)\
+**Points:** 144.9 (2 sources)
+
+### [![](https://covers.openlibrary.org/b/id/15285764-M.jpg) The Rush: California Gold, the Civil War, and the Making of the Modern World](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick) {#book-the-rush}
+
+In 1848, gold turns up in California, and fortune hunters pour in from around the world. Philbrick shows how the rush reshapes American ideas of time, work and technology on the road to the Civil War.
+
+**Author:** Nathaniel Philbrick\
+**Interviews:** [PBS News Hour - Segments (audio)](https://podcasts.apple.com/us/podcast/nathaniel-philbrick-and-geoff-bennett-discuss-the/id78304589?i=1000807058836)\
+**Points:** 143.3 (2 sources)\
+**Publisher:** Viking
+
+## Poetry (1) {#kind-poetry}
+
+### [We](https://www.amazon.com/s?k=We+Layli+Long+Soldier) {#book-we}
+
+Layli Long Soldier's poems, essays and art show how colonial history lives on in schools, institutions and families. She takes apart the language of power and celebrates Native resistance.
+
+**Author:** Layli Long Soldier\
+**Interviews:** [Modern Law Library (audio)](https://podcasts.apple.com/us/podcast/beyond-the-battlefield-the-soldiers-we-lose-without-a-war/id1104472527?i=1000803978543)\
+**Points:** 143.3 (2 sources)\
+**Publisher:** Graywolf
+
+## Religion (1) {#kind-religion}
+
+### [The Final Solution to the Jewish Question: A Love Story for the Living](https://www.amazon.com/s?k=The+Final+Solution+to+the+Jewish+Question+Dara+Horn) {#book-the-final-solution-to-the-jewish-question}
+
+Horn traces how, through the centuries, people seeking power have spread the lie that Jews destroy whatever a society values most. She examines antisemitism since October 7, 2023, and proposes ways, especially through education, to defeat it.
+
+**Author:** Dara Horn\
+**Interviews:** [Being Jewish with Jonah Platt (audio)](https://podcasts.apple.com/us/podcast/shes-back-dara-horn-returns-to-talk-the-big-lie/id1767185986?i=1000793401359)\
+**Points:** 148.3 (2 sources)\
+**Publisher:** Avid Reader
+
+## Romance (1) {#kind-romance}
+
+### [![](https://covers.openlibrary.org/b/id/15266042-M.jpg) Bad Words](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson) {#book-bad-words}
+
+Novelist Parker Navarro and critic Selina Chan, who panned his books, cannot stop sparring in New York's publishing world. The insults get sharper, and so does the attraction.
+
+**Author:** Ríoghnach Robinson\
+**Interviews:** [Plans Are Booked (audio)](https://podcasts.apple.com/us/podcast/chapter-138-bad-words-by-rioghnach-robinson/id1714745762?i=1000807967102)\
+**Points:** 139.1 (2 sources)\
+**Publisher:** St. Martin’s
+
+## Science Fiction, Fantasy and Horror (1) {#kind-science-fiction-fantasy-and-horror}
+
+### [Mazywood](https://www.amazon.com/s?k=Mazywood+Tananarive+Due) {#book-mazywood}
+
+In the 1920s, Mazelle Washington makes a wish to become a Hollywood star. A century later, her grandson's family learns what that wish has cost.
+
+**Author:** Tananarive Due\
+**Interviews:** [The Reading Black Girls Podcast (audio)](https://podcasts.apple.com/us/podcast/mazywood-by-tananarive-due/id1628439178?i=1000801779681)\
+**Points:** 143.3 (2 sources)\
+**Publisher:** Saga
+
+## Comics: Also Chosen by One Publication (5) {#kind-comics-one}
+
+### [The Abyss of Oblivion](https://www.amazon.com/s?k=The+Abyss+of+Oblivion+Paco+Roca+and+Rodrigo+Terrasa) {#book-the-abyss-of-oblivion}
+
+In a small Spanish town, volunteer archivists dig up a mass grave of men shot under Franco. As the dead men's spirits tell of their last days, the living face a town that would rather forget.
+
+**Author:** Paco Roca and Rodrigo Terrasa\
+**Points:** 73.3 (1 source)\
+**Publisher:** Fantagraphics\
+**Translation:** from the Spanish by Andrea Rosenberg
+
+### [Bury Me Already (It’s Nice Down Here): Comics on Pregnancy and Parenting](https://www.amazon.com/s?k=Bury+Me+Already+%28It%E2%80%99s+Nice+Down+Here%29+Julia+Wertz) {#book-bury-me-already-it-s-nice-down-here}
+
+Cartoonist Julia Wertz never expected to want a child, then finds herself pregnant and determined. A frightening birth and her daughter's medical needs during the Covid pandemic test how much one exhausted parent can carry.
+
+**Author:** Julia Wertz\
+**Points:** 73.3 (1 source)\
+**Publisher:** Black Dog & Leventhal
+
+### [The Case of David Zimmerman](https://www.amazon.com/s?k=The+Case+of+David+Zimmerman+Lucas+Harari+and+Arthur+Harari) {#book-the-case-of-david-zimmerman}
+
+A depressed man wakes up in the body of a woman he desires. The longer he stays there, the less he remembers who he was, and the harder it gets to want him back.
+
+**Author:** Lucas Harari and Arthur Harari\
+**Points:** 73.3 (1 source)\
+**Publisher:** Arsenal Pulp\
+**Translation:** from the French by David Homel
+
+### [Charity and Sylvia](https://www.amazon.com/s?k=Charity+and+Sylvia+Tillie+Walden) {#book-charity-and-sylvia}
+
+In Vermont in the early 1800s, two women make a home together as a couple in plain view of their neighbors. Day by day, through work, illness and prayer, they hold onto a life their era has no name for.
+
+**Author:** Tillie Walden\
+**Points:** 73.3 (1 source)\
+**Publisher:** Drawn & Quarterly
+
+### [Major Taylor: The World's Fastest Man](https://www.amazon.com/s?k=Major+Taylor+Frederick+Noland) {#book-major-taylor}
+
+A graphic biography of Marshall "Major" Taylor, the Black cyclist who became America's first Black world champion around 1900. It shows both his record-breaking races and the racism he faced at home and abroad.
+
+**Author:** Frederick Noland\
+**Points:** 75.0 (1 source)\
+**Publisher:** Drawn & Quarterly
+
+## Fiction: Also Chosen by One Publication (77) {#kind-fiction-one}
+
+### [The Abyss](https://www.amazon.com/s?k=The+Abyss+Jeyamohan) {#book-the-abyss}
+
+A man arranges his eldest daughter's marriage while running a business that puts disabled people to work begging on temple steps. His plans for his family rest on the people he exploits.
+
+**Author:** Jeyamohan\
+**Earlier English edition:** 2023\
+**Points:** 73.3 (1 source)\
+**Publisher:** Transit\
+**Translation:** from the Tamil by Suchitra Ramachandran
+
+### [![](https://covers.openlibrary.org/b/id/15259346-M.jpg) Acid Green Velvet](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich) {#book-acid-green-velvet}
+
+In Gilded Age California, a teenage girl named Paulette moves in with the bohemian son of a railroad baron. Then her father turns up with a band of anti-capitalist revolutionaries, and she is caught between two worlds at war.
+
+**Author:** Grace Krilanovich\
+**Points:** 73.3 (1 source)\
+**Publisher:** Two Dollar Radio
+
+### [American Han](https://www.amazon.com/s?k=American+Han+Lisa+Lee) {#book-american-han}
+
+In San Francisco in December 2001, Jane Kim's estranged mother appears at her door, and her brother Kevin is drawn in. Old family wounds reopen just as a violent incident puts the Kims under the public's gaze.
+
+**Author:** Lisa Lee\
+**Points:** 69.9 (1 source)
+
+### [Aside from My Heart, All Is Well](https://www.amazon.com/s?k=Aside+from+My+Heart%2C+All+Is+Well+H%C3%A9ctor+Abad) {#book-aside-from-my-heart-all-is-well}
+
+In Medellín, Luis, fifty, waits for a heart transplant that may not come in time. His oldest friend keeps him company with talk of movies and faith, trying to hold off what neither will name.
+
+**Author:** Héctor Abad\
+**Points:** 73.3 (1 source)\
+**Publisher:** Archipelago\
+**Translation:** from the Spanish by Anne McLean
 
 ### [Bastards](https://www.amazon.com/s?k=Bastards+Nate+Lippens) {#book-bastards}
 
@@ -454,6 +688,14 @@ A newly divorced writer and her daughter take a summer road trip across Sicily, 
 **Points:** 75.0 (1 source)\
 **Publisher:** Knopf
 
+### [Big Little Truths](https://www.amazon.com/s?k=Big+Little+Truths+Liane+Moriarty) {#book-big-little-truths}
+
+Ten years after the deadly school trivia night of Big Little Lies, Madeline, Celeste, Jane and their friends are raising teenagers. When a stranger starts asking questions around the school, the women must face the secrets they have kept from their children.
+
+**Author:** Liane Moriarty\
+**Interviews:** [Prime Time with Bec Wilson (audio)](https://podcasts.apple.com/us/podcast/big-little-truths-about-life-love-and-turning-60/id1710995058?i=1000796363728)\
+**Points:** 81.6 (1 source)
+
 ### [![](https://covers.openlibrary.org/b/id/15243725-M.jpg) Black Bag](https://www.amazon.com/s?k=Black+Bag+Luke+Kennard) {#book-black-bag}
 
 A broke, out-of-work English actor takes a job in a university psychology experiment that requires him to sit through lectures hidden inside a black bag. From that absurd setup grows a comic novel about masculinity, identity and an unlikely love affair.
@@ -462,12 +704,29 @@ A broke, out-of-work English actor takes a job in a university psychology experi
 **Interviews:** [TOI Bookmark (audio)](https://podcasts.apple.com/us/podcast/inside-black-bag-luke-kennard-on-art-performance-and/id1896916918?i=1000802558693)\
 **Points:** 75.0 (1 source)
 
+### [![](https://covers.openlibrary.org/b/id/15236189-M.jpg) The Calamity Club](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett) {#book-the-calamity-club}
+
+In Oxford, Mississippi, in 1933, an eleven-year-old orphan named Meg Lefleur, who has learned to trust no one, crosses paths with a group of underestimated women. Together they fight to get through the Great Depression and take back control of their lives.
+
+**Author:** Kathryn Stockett\
+**Interviews:** [Poured Over (audio)](https://podcasts.apple.com/us/podcast/kathryn-stockett-on-the-calamity-club/id1567969228?i=1000804180175)\
+**Points:** 69.9 (1 source)
+
 ### [Cast Away: or, the Surprising Adventures of Alexander Selkirk](https://www.amazon.com/s?k=Cast+Away+Francesca+de+Tores) {#book-cast-away}
 
 In 1704, his own crew leaves the Scottish sailor Alexander Selkirk on an empty Pacific island, the real story behind Robinson Crusoe. Alone with a goat and a cat, he battles hunger, madness and the memory of what put him there.
 
 **Author:** Francesca de Tores\
 **Points:** 75.0 (1 source)
+
+### [Contrapposto](https://www.amazon.com/s?k=Contrapposto+Dave+Eggers) {#book-contrapposto}
+
+A shy boy from the prairie who can draw meets a bold, brilliant girl, and the two begin a friendship that lasts sixty-five years. As they chase art through schools, galleries and wars, he wants her heart while she wants something he can never quite be.
+
+**Author:** Dave Eggers\
+**Interviews:** [The Radio 2 Book Club (audio)](https://podcasts.apple.com/us/podcast/contrapposto-by-dave-eggers/id1772641691?i=1000797165962)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Knopf
 
 ### [The Copywriter](https://www.amazon.com/s?k=The+Copywriter+Daniel+Poppick) {#book-the-copywriter}
 
@@ -476,6 +735,15 @@ In his journals, D__, a poet in his thirties, records his summer of 2017 writing
 **Author:** Daniel Poppick\
 **Points:** 75.0 (1 source)\
 **Publisher:** Scribner
+
+### [![](https://covers.openlibrary.org/b/id/15240308-M.jpg) Country People](https://www.amazon.com/s?k=Country+People+Daniel+Mason) {#book-country-people}
+
+A California family moves to rural Vermont, hoping for a gentler life. Their neighbors turn out stranger than expected, among them a man who believes the Earth is hollow.
+
+**Author:** Daniel Mason\
+**Interviews:** [We Read That (audio)](https://podcasts.apple.com/us/podcast/daniel-masons-country-people-dark-academia-and-small-towns/id1889887898?i=1000808024525)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Random House
 
 ### [Dad Had a Bad Day](https://www.amazon.com/s?k=Dad+Had+a+Bad+Day+Ashton+Politanoff) {#book-dad-had-a-bad-day}
 
@@ -502,6 +770,14 @@ A narrator named Julian Barnes announces that this book, part novel and part mem
 **Points:** 75.0 (1 source)\
 **Publisher:** Jonathan Cape
 
+### [Desperate Bodies](https://www.amazon.com/s?k=Desperate+Bodies+Lydia+Mathis) {#book-desperate-bodies}
+
+In these debut stories, people push against the rules that hem them in. An abusive family holds its children to a double standard, and a teacher preparing to teach A Christmas Carol confronts her own ghosts.
+
+**Author:** Lydia Mathis\
+**Points:** 73.3 (1 source)\
+**Publisher:** Grove/Gay
+
 ### [![](https://covers.openlibrary.org/b/id/15111941-M.jpg) Dominion](https://www.amazon.com/s?k=Dominion+Addie+E.+Citchens) {#book-dominion}
 
 In a small Mississippi town in 2000, a powerful preacher's family is shaken by the sins of a favored son. The story is told by the women around him, his mother and his girlfriend among them.
@@ -518,6 +794,47 @@ A historical novel of the Peasants' Revolt of 1381, told over sixteen days as re
 **Author:** A. K. Blakemore\
 **Points:** 75.0 (1 source)\
 **Publisher:** Granta
+
+### [Dooneen](https://www.amazon.com/s?k=Dooneen+Keith+Ridgway) {#book-dooneen}
+
+Mew, a writer living in London, goes home to Dublin and falls into a mysterious uprising. A magical turnstile lets her slip between the two cities, but not out of the trouble.
+
+**Author:** Keith Ridgway\
+**Points:** 73.3 (1 source)\
+**Publisher:** New Directions
+
+### [Eating Ashes](https://www.amazon.com/s?k=Eating+Ashes+Brenda+Navarro) {#book-eating-ashes}
+
+In Barcelona, a young Mexican woman works as a caregiver and seamstress and tries to send her teenage brother's ashes home. Each step of the task drags her back through the hard family history that scattered them.
+
+**Author:** Brenda Navarro\
+**Points:** 69.9 (1 source)\
+**Translation:** from the Spanish by Megan McDowell
+
+### [![](https://covers.openlibrary.org/b/id/15256791-M.jpg) Fallow](https://www.amazon.com/s?k=Fallow+Sarah+Anderson) {#book-fallow}
+
+Broke after a call-center job and a big dental bill, Natalie Gallagher signs on with The Company to carry babies for rich couples. The luxuries pile up with each pregnancy, and so does her fear of what she has agreed to.
+
+**Author:** Sarah Anderson\
+**Interviews:** [New Books in Literature (audio)](https://podcasts.apple.com/us/podcast/fallow-with-sarah-anderson-fsg-2026/id615392417?i=1000805019314)\
+**Points:** 69.9 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15249036-M.jpg) The Fine Art of Lying](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews) {#book-the-fine-art-of-lying}
+
+Clare Bast, an art historian bored with her comfortable marriage, begins an affair with an art dealer. When he is killed in his home, the police come calling, and her secret puts her own life in danger.
+
+**Author:** Alexandra Andrews\
+**Interviews:** [Life Stories with Marc Hoberman (audio)](https://podcasts.apple.com/us/podcast/the-fine-art-of-lying-a-novelists-story-alexandra-andrews/id6837030199?i=1000803029533)\
+**Points:** 69.9 (1 source)
+
+### [The Frenzy](https://www.amazon.com/s?k=The+Frenzy+Joyce+Carol+Oates) {#book-the-frenzy}
+
+In these stories, people chase desires they know they should resist. In the title story, a suburban man becomes fixated on a young family friend.
+
+**Author:** Joyce Carol Oates\
+**Interviews:** [Lyman Journal (audio)](https://podcasts.apple.com/us/podcast/read-full-pages-the-frenzy-stories-by-joyce-carol-oates/id1896909300?i=1000772150954)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Hogarth
 
 ### [![](https://covers.openlibrary.org/b/id/447952-M.jpg) Gaining Ground](https://www.amazon.com/s?k=Gaining+Ground+Joan+Barfoot) {#book-gaining-ground}
 
@@ -536,6 +853,14 @@ Two sisters, Petra and Patch, grow up with family stories of past wars and carry
 **Interviews:** [Take Four Books (audio)](https://podcasts.apple.com/us/podcast/ali-smith/id1780528693?i=1000746570121)\
 **Points:** 75.0 (1 source)\
 **Publisher:** Hamish Hamilton
+
+### [![](https://covers.openlibrary.org/b/id/15234969-M.jpg) Go Gentle](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple) {#book-go-gentle}
+
+Adora Hazzard, a scholar of Stoic calm, lives an orderly life with her daughter in Manhattan's Ansonia building. A romance with a stranger draws her into art thefts and mysterious letters that put her philosophy to the test.
+
+**Author:** Maria Semple\
+**Interviews:** [All Of It with Alison Stewart (audio)](https://podcasts.apple.com/us/podcast/maria-semples-new-novel-go-gentle/id74254710?i=1000767800202)\
+**Points:** 69.9 (1 source)
 
 ### [The Golden Hours](https://www.amazon.com/s?k=The+Golden+Hours+Louisa+Young) {#book-the-golden-hours}
 
@@ -559,6 +884,14 @@ Eriko, a rigid, driven professional, strikes up a friendship with Shoko, a laid-
 **Author:** Asako Yuzuki\
 **Points:** 75.0 (1 source)\
 **Translation:** from the Japanese by Polly Barton
+
+### [Hunger and Thirst](https://www.amazon.com/s?k=Hunger+and+Thirst+Claire+Fuller) {#book-hunger-and-thirst}
+
+In Britain in 1987, sixteen-year-old Ursula leaves foster care for a squat and a menial job at an art school. Decades later she is a celebrated sculptor, and a documentary maker is about to expose what happened back then.
+
+**Author:** Claire Fuller\
+**Interviews:** [Sarina Stories (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-hunger-and-thirst-book-by-claire-fuller/id6805817674?i=1000786240657)\
+**Points:** 69.9 (1 source)
 
 ### [I Want You To Be Happy](https://www.amazon.com/s?k=I+Want+You+To+Be+Happy+Jem+Calder) {#book-i-want-you-to-be-happy}
 
@@ -585,6 +918,23 @@ A guide named Maximus leads a tour through a crumbling English Gothic manor abou
 **Interviews:** [Marginalia (audio)](https://podcasts.apple.com/us/podcast/angela-tomaski-on-her-novel-the-infamous-gilberts/id1073011623?i=1000746491266)\
 **Points:** 75.0 (1 source)
 
+### [![](https://covers.openlibrary.org/b/id/15260120-M.jpg) Last Night in Brooklyn](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez) {#book-last-night-in-brooklyn}
+
+In early-2000s Fort Greene, a neighborhood being remade by money, Alicia Canales meets La Garza, a designer famous for her parties. Moving in across the street, Alicia is swept into a world that may not have room for her.
+
+**Author:** Xochitl Gonzalez\
+**Interviews:** [Bryce Blog (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-last-night-in-brooklyn-book-by/id6830031875?i=1000799542413)\
+**Points:** 69.9 (1 source)
+
+### [The Left and the Lucky](https://www.amazon.com/s?k=The+Left+and+the+Lucky+Willy+Vlautin) {#book-the-left-and-the-lucky}
+
+In working-class Portland, Oregon, a bullied eight-year-old boy finds an ally in the housepainter next door. Both are lonely, and their friendship may be the only thing keeping either of them steady.
+
+**Author:** Willy Vlautin\
+**Interviews:** [Just Plane Books Podcast (audio)](https://podcasts.apple.com/us/podcast/the-left-and-the-lucky-by-willy-vlautin/id1868260780?i=1000800640949)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Harper
+
 ### [Little Vanities](https://www.amazon.com/s?k=Little+Vanities+Sarah+Gilmartin) {#book-little-vanities}
 
 Two Dublin couples, friends since college, near forty with secret strains in their marriages. When one husband, a struggling actor, lands a role in Pinter's Betrayal, the play's lies start leaking into their lives.
@@ -592,6 +942,15 @@ Two Dublin couples, friends since college, near forty with secret strains in the
 **Author:** Sarah Gilmartin\
 **Interviews:** [A Pair of Bookends (audio)](https://podcasts.apple.com/us/podcast/sarah-gilmartin-author-of-little-vanities-on/id1616736675?i=1000770857894)\
 **Points:** 75.0 (1 source)
+
+### [Lovers XXX](https://www.amazon.com/s?k=Lovers+XXX+Allie+Rowbottom) {#book-lovers-xxx}
+
+Two teenage girls run away to Los Angeles in the 1980s, and one goes into adult films, which tears them apart. Decades later, the story returns to ask what each of them kept and lost.
+
+**Author:** Allie Rowbottom\
+**Interviews:** [Always Bring a Book (audio)](https://podcasts.apple.com/us/podcast/allie-rowbottom-on-lovers-xxx-los-angeles-and-writing/id1855616510?i=1000770806533)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Soho
 
 ### [![](https://covers.openlibrary.org/b/id/15255984-M.jpg) Meet Me in the Garden](https://www.amazon.com/s?k=Meet+Me+in+the+Garden+Nina+LaCour) {#book-meet-me-in-the-garden}
 
@@ -602,12 +961,35 @@ In 1944 New Orleans, Odette, the youngest of three Creole sisters, hides her lov
 **Points:** 75.0 (1 source)\
 **Publisher:** Flatiron Books
 
+### [Men Like Ours](https://www.amazon.com/s?k=Men+Like+Ours+Bindu+Bansinath) {#book-men-like-ours}
+
+A wealthy man is found dead in his car on a New Jersey highway, and police question the women whose addresses fill his GPS. One of them, a widow, begins to see how close he had grown to her teenage daughter.
+
+**Author:** Bindu Bansinath\
+**Points:** 69.9 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15231314-M.jpg) Murder Bimbo](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack) {#book-murder-bimbo}
+
+A 32-year-old New York sex worker writes to a true-crime podcaster about her part in the killing of a powerful political figure. As she tells her story more than once, the reader must decide how much of it to believe.
+
+**Author:** Rebecca Novack\
+**Interviews:** [Alina Journey (audio)](https://podcasts.apple.com/us/podcast/best-book-collection-murder-bimbo-book-by-rebecca-novack/id6796890295?i=1000779358574)\
+**Points:** 69.9 (1 source)
+
 ### [Natural Disaster](https://www.amazon.com/s?k=Natural+Disaster+Lisa+Owens) {#book-natural-disaster}
 
 Over a single day, a wife and mother is pulled in every direction at once. The small crises keep coming, and she wonders how much more she can hold together.
 
 **Author:** Lisa Owens\
 **Points:** 75.0 (1 source)
+
+### [Nebraska](https://www.amazon.com/s?k=Nebraska+Monica+Datta) {#book-nebraska}
+
+An Indian family breaks apart after a mother kills her child. Years later, from a Christian commune in Nebraska, she searches for a way to live with what she has done.
+
+**Author:** Monica Datta\
+**Points:** 73.3 (1 source)\
+**Publisher:** Astra House
 
 ### [The Newer World](https://www.amazon.com/s?k=The+Newer+World+Sebastian+Barry) {#book-the-newer-world}
 
@@ -617,6 +999,13 @@ Tennyson Bouguereau, born into slavery in Tennessee, sets out into the world aft
 **Interviews:** [Politics and Prose Presents (audio)](https://podcasts.apple.com/us/podcast/sebastian-barry-the-newer-world-with-marie-arana/id1876049592?i=1000793654788)\
 **Points:** 75.0 (1 source)\
 **Publisher:** Faber
+
+### [Night Objects](https://www.amazon.com/s?k=Night+Objects+Eli+Raphael) {#book-night-objects}
+
+A debut novel set at an elite boarding school on the windswept coast of Washington State, where a grieving girl seeks a place to belong. It is both a mystery about the school's secrets and a coming-of-age story about mourning a mother.
+
+**Author:** Eli Raphael\
+**Points:** 50.0 (1 source)
 
 ### [![](https://covers.openlibrary.org/b/id/15176149-M.jpg) Nonesuch](https://www.amazon.com/s?k=Nonesuch+Francis+Spufford) {#book-nonesuch}
 
@@ -636,164 +1025,22 @@ In 1836, Apache raiders carry off a widow from her ranch near today's U.S.-Mexic
 **Publisher:** Riverhead\
 **Translation:** from the Spanish by Natasha Wimmer
 
-### [Shut Up, I Love You, I'll Call You Tomorrow](https://www.amazon.com/s?k=Shut+Up%2C+I+Love+You%2C+I%27ll+Call+You+Tomorrow+Sloane+Murphy) {#book-shut-up-i-love-you-i-ll-call-you-tomorrow}
+### [O Now!](https://www.amazon.com/s?k=O+Now%21+Niall+Williams) {#book-o-now}
 
-A collection of stories about trans women living in Chicago. It follows their friendships, drinking and daily struggles with humor and care.
+Four nights a week, Bat reads the newspaper aloud to his old friend Ganga, and the two wait to see which of them will die first. When one night ends their routine, a whole Irish village gathers, and Bat searches for an answer to the question he never got to ask.
 
-**Author:** Sloane Murphy\
+**Author:** Niall Williams\
+**Interviews:** [The Roundtable (audio)](https://podcasts.apple.com/us/podcast/niall-williams-new-book-o-now-explores-lifes-biggest/id1124477585?i=1000807459335)\
 **Points:** 75.0 (1 source)\
-**Publisher:** LittlePuss Press
+**Publisher:** Bloomsbury
 
-### [![](https://covers.openlibrary.org/b/id/14839786-M.jpg) Taiwan Travelogue](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90) {#book-taiwan-travelogue}
+### [On the Calculation of Volume (Book V)](https://www.amazon.com/s?k=On+the+Calculation+of+Volume+%28Book+V%29+Solvej+Balle) {#book-on-the-calculation-of-volume-book-v}
 
-In 1938, a Japanese novelist tours Taiwan, then a Japanese colony, with a young Taiwanese interpreter who also becomes her guide to the island's food. Their growing friendship is tested by the gap in power between them.
+Tara Selter is stuck living November 18 over and over, along with a few others caught in time. Now in Belgium, grieving her companion, she joins the others in trying to make a life inside a day that never ends.
 
-**Author:** Yáng Shuāng-zǐ\
-**Earlier English edition:** 2024-11-12\
-**Interviews:** [bookfare (audio)](https://podcasts.apple.com/us/podcast/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin/id1728563087?i=1000771359923)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Scribe\
-**Translation:** from the Mandarin Chinese by Lin King
-
-### [The Ten Year Affair](https://www.amazon.com/s?k=The+Ten+Year+Affair+Erin+Somers) {#book-the-ten-year-affair}
-
-Cora, happily married with a baby, meets Sam at a parents' group and feels a pull she did not expect. Two timelines play out side by side: one where she resists, and one where she does not.
-
-**Author:** Erin Somers\
-**Earlier English edition:** 2025-10-21\
-**Interviews:** [So Many Damn Books (audio)](https://www.somanydamnbooks.com/episodes/episode-249)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Canongate
-
-### [A Thought Without Collision](https://www.amazon.com/s?k=A+Thought+Without+Collision+Adrian+Duncan) {#book-a-thought-without-collision}
-
-In two timelines, the novel follows Catherine Carolan from a farm childhood in 1920s Ireland, where her gift for mathematics shows early, to Oxford in 1951. There she is called to the bedside of a dying philosopher she has long loved.
-
-**Author:** Adrian Duncan\
-**Interviews:** [The National Library of Ireland (audio)](https://podcasts.apple.com/us/podcast/podcaster-in-residence-episode-7-the-natural-history/id1073599973?i=1000753394048)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Tuskar Rock
-
-### [When I Am Sixty-Four](https://www.amazon.com/s?k=When+I+Am+Sixty-Four+Debra+Adelaide) {#book-when-i-am-sixty-four}
-
-Two women share a friendship from their teens into later life, through one friend's long fight with depression. The narrator wonders whether love and loyalty can be enough.
-
-**Author:** Debra Adelaide\
-**Points:** 75.0 (1 source)\
-**Publisher:** UQP
-
-### [Where the Girls Were](https://www.amazon.com/s?k=Where+the+Girls+Were+Kate+Schatz) {#book-where-the-girls-were}
-
-In 1968 a pregnant teenager is sent away to a home for unwed mothers, where her family expects her to stay silent. Among the other girls there, she finds friendship and her own voice.
-
-**Author:** Kate Schatz\
-**Interviews:** [Casper Stories (audio)](https://podcasts.apple.com/us/podcast/where-the-girls-were-complete-edition-by-kate-schatz/id6806175627?i=1000786450148)\
-**Points:** 75.0 (1 source)\
-**Publisher:** The Dial Press
-
-### [![](https://covers.openlibrary.org/b/id/15246560-M.jpg) Wimmy Road Boyz](https://www.amazon.com/s?k=Wimmy+Road+Boyz+Sufiyaan+Salam) {#book-wimmy-road-boyz}
-
-Three young British Pakistani men drive down Manchester's Curry Mile on one wild night out. Their adventures expose questions of friendship, love and what it means to be a man.
-
-**Author:** Sufiyaan Salam\
-**Interviews:** [Urban Radar (audio)](https://podcasts.apple.com/us/podcast/36-3-writing-the-city-a-conversation-with-sufiyaan/id1796866679?i=1000799560432)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Merky Books
-
-### [Whale Harbor](https://www.amazon.com/s?k=Whale+Harbor+Mary+Beth+Keane) {#book-whale-harbor}
-
-In the 1960s, eleven brothers grow up poor in a remote corner of Connemara, and after their mother dies many scatter to England, New York and Montana. Decades on, one of them aches for a brother he lost touch with.
-
-**Author:** Mary Beth Keane\
-**Interviews:** [Poured Over (audio)](https://podcasts.apple.com/us/podcast/mary-beth-keane-on-whale-harbor/id1567969228?i=1000801515367)\
-**Points:** 73.7 (1 source)
-
-### [The Abyss](https://www.amazon.com/s?k=The+Abyss+Jeyamohan) {#book-the-abyss}
-
-A man arranges his eldest daughter's marriage while running a business that puts disabled people to work begging on temple steps. His plans for his family rest on the people he exploits.
-
-**Author:** Jeyamohan\
-**Earlier English edition:** 2023\
-**Points:** 73.3 (1 source)\
-**Publisher:** Transit\
-**Translation:** from the Tamil by Suchitra Ramachandran
-
-### [![](https://covers.openlibrary.org/b/id/15259346-M.jpg) Acid Green Velvet](https://www.amazon.com/s?k=Acid+Green+Velvet+Grace+Krilanovich) {#book-acid-green-velvet}
-
-In Gilded Age California, a teenage girl named Paulette moves in with the bohemian son of a railroad baron. Then her father turns up with a band of anti-capitalist revolutionaries, and she is caught between two worlds at war.
-
-**Author:** Grace Krilanovich\
-**Points:** 73.3 (1 source)\
-**Publisher:** Two Dollar Radio
-
-### [Aside from My Heart, All Is Well](https://www.amazon.com/s?k=Aside+from+My+Heart%2C+All+Is+Well+H%C3%A9ctor+Abad) {#book-aside-from-my-heart-all-is-well}
-
-In Medellín, Luis, fifty, waits for a heart transplant that may not come in time. His oldest friend keeps him company with talk of movies and faith, trying to hold off what neither will name.
-
-**Author:** Héctor Abad\
-**Points:** 73.3 (1 source)\
-**Publisher:** Archipelago\
-**Translation:** from the Spanish by Anne McLean
-
-### [![](https://covers.openlibrary.org/b/id/15240308-M.jpg) Country People](https://www.amazon.com/s?k=Country+People+Daniel+Mason) {#book-country-people}
-
-A California family moves to rural Vermont, hoping for a gentler life. Their neighbors turn out stranger than expected, among them a man who believes the Earth is hollow.
-
-**Author:** Daniel Mason\
-**Interviews:** [We Read That (audio)](https://podcasts.apple.com/us/podcast/daniel-masons-country-people-dark-academia-and-small-towns/id1889887898?i=1000808024525)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Random House
-
-### [Desperate Bodies](https://www.amazon.com/s?k=Desperate+Bodies+Lydia+Mathis) {#book-desperate-bodies}
-
-In these debut stories, people push against the rules that hem them in. An abusive family holds its children to a double standard, and a teacher preparing to teach A Christmas Carol confronts her own ghosts.
-
-**Author:** Lydia Mathis\
-**Points:** 73.3 (1 source)\
-**Publisher:** Grove/Gay
-
-### [Dooneen](https://www.amazon.com/s?k=Dooneen+Keith+Ridgway) {#book-dooneen}
-
-Mew, a writer living in London, goes home to Dublin and falls into a mysterious uprising. A magical turnstile lets her slip between the two cities, but not out of the trouble.
-
-**Author:** Keith Ridgway\
-**Points:** 73.3 (1 source)\
-**Publisher:** New Directions
-
-### [The Frenzy](https://www.amazon.com/s?k=The+Frenzy+Joyce+Carol+Oates) {#book-the-frenzy}
-
-In these stories, people chase desires they know they should resist. In the title story, a suburban man becomes fixated on a young family friend.
-
-**Author:** Joyce Carol Oates\
-**Interviews:** [Lyman Journal (audio)](https://podcasts.apple.com/us/podcast/read-full-pages-the-frenzy-stories-by-joyce-carol-oates/id1896909300?i=1000772150954)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Hogarth
-
-### [The Left and the Lucky](https://www.amazon.com/s?k=The+Left+and+the+Lucky+Willy+Vlautin) {#book-the-left-and-the-lucky}
-
-In working-class Portland, Oregon, a bullied eight-year-old boy finds an ally in the housepainter next door. Both are lonely, and their friendship may be the only thing keeping either of them steady.
-
-**Author:** Willy Vlautin\
-**Interviews:** [Just Plane Books Podcast (audio)](https://podcasts.apple.com/us/podcast/the-left-and-the-lucky-by-willy-vlautin/id1868260780?i=1000800640949)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Harper
-
-### [Lovers XXX](https://www.amazon.com/s?k=Lovers+XXX+Allie+Rowbottom) {#book-lovers-xxx}
-
-Two teenage girls run away to Los Angeles in the 1980s, and one goes into adult films, which tears them apart. Decades later, the story returns to ask what each of them kept and lost.
-
-**Author:** Allie Rowbottom\
-**Interviews:** [Always Bring a Book (audio)](https://podcasts.apple.com/us/podcast/allie-rowbottom-on-lovers-xxx-los-angeles-and-writing/id1855616510?i=1000770806533)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Soho
-
-### [Nebraska](https://www.amazon.com/s?k=Nebraska+Monica+Datta) {#book-nebraska}
-
-An Indian family breaks apart after a mother kills her child. Years later, from a Christian commune in Nebraska, she searches for a way to live with what she has done.
-
-**Author:** Monica Datta\
-**Points:** 73.3 (1 source)\
-**Publisher:** Astra House
+**Author:** Solvej Balle\
+**Points:** 69.9 (1 source)\
+**Translation:** from the Danish by Jennifer Russell and Sophia Hersi Smith
 
 ### [![](https://covers.openlibrary.org/b/id/15255668-M.jpg) Paradiso 17](https://www.amazon.com/s?k=Paradiso+17+Hannah+Lillith+Assadi) {#book-paradiso-17}
 
@@ -802,6 +1049,29 @@ A Palestinian man is forced from his home in the Nakba of 1948. The novel follow
 **Author:** Hannah Lillith Assadi\
 **Points:** 73.3 (1 source)\
 **Publisher:** Knopf
+
+### [Partita](https://www.amazon.com/s?k=Partita+Barbara+Kingsolver) {#book-partita}
+
+Livia gave up a promising piano career after a hand injury and built a quiet life with a kind farmer in East Tennessee. When her old lover, a Marxist intellectual, calls from Nashville, the passion she buried starts to stir.
+
+**Author:** Barbara Kingsolver\
+**Interviews:** [bookfare (audio)](https://podcasts.apple.com/us/podcast/partita-by-barbara-kingsolver-bookfare/id1728563087?i=1000806401805)\
+**Points:** 69.9 (1 source)
+
+### [A Real Animal](https://www.amazon.com/s?k=A+Real+Animal+Emeline+Atwood) {#book-a-real-animal}
+
+After a violent assault, Lucy, a college senior, becomes convinced she has turned into a leopard. Over the next ten years she is torn between the wild freedom she craves and the safety and love she needs.
+
+**Author:** Emeline Atwood\
+**Interviews:** [So Many Damn Books (audio)](https://podcasts.apple.com/us/podcast/263-sarah-anderson-fallow-emeline-atwoods-a-real-animal/id931442125?i=1000797476237)\
+**Points:** 90.7 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15243728-M.jpg) The Renovation](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan) {#book-the-renovation}
+
+Dilara, a Turkish woman living in Italy, oversees a bathroom remodel while caring for her husband and her father, who has dementia. A strange force keeps pulling her through doorways into other realities, and she cannot be sure which one is home.
+
+**Author:** Kenan Orhan\
+**Points:** 69.9 (1 source)
 
 ### [The School of Night](https://www.amazon.com/s?k=The+School+of+Night+Karl+Ove+Knausg%C3%A5rd) {#book-the-school-of-night}
 
@@ -812,6 +1082,22 @@ Kristian Hadeland, a young Norwegian photography student in 1980s London, longs 
 **Points:** 73.3 (1 source)\
 **Publisher:** Penguin Press\
 **Translation:** from the Norwegian by Martin Aitken
+
+### [![](https://covers.openlibrary.org/b/id/15237196-M.jpg) The Shampoo Effect](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson) {#book-the-shampoo-effect}
+
+In the seaside town of Greenhead, Massachusetts, a close circle of friends lets a newcomer in. The outsider shakes loose secrets and rivalries the group had long kept quiet.
+
+**Author:** Jenny Jackson\
+**Interviews:** [Open Book with Jenna (audio)](https://podcasts.apple.com/us/podcast/jenny-jackson-on-the-shampoo-effect-friendship-why/id1707218732?i=1000779090138)\
+**Points:** 69.9 (1 source)
+
+### [Shut Up, I Love You, I'll Call You Tomorrow](https://www.amazon.com/s?k=Shut+Up%2C+I+Love+You%2C+I%27ll+Call+You+Tomorrow+Sloane+Murphy) {#book-shut-up-i-love-you-i-ll-call-you-tomorrow}
+
+A collection of stories about trans women living in Chicago. It follows their friendships, drinking and daily struggles with humor and care.
+
+**Author:** Sloane Murphy\
+**Points:** 75.0 (1 source)\
+**Publisher:** LittlePuss Press
 
 ### [![](https://covers.openlibrary.org/b/id/15233244-M.jpg) Sisters in Yellow](https://www.amazon.com/s?k=Sisters+in+Yellow+Mieko+Kawakami) {#book-sisters-in-yellow}
 
@@ -832,115 +1118,6 @@ A Victorian novel by Eliza May Drayden haunts the readers who discover it. Acros
 **Points:** 73.3 (1 source)\
 **Publisher:** Farrar, Straus and Giroux\
 **Translation:** from the Dutch by David McKay
-
-### [American Han](https://www.amazon.com/s?k=American+Han+Lisa+Lee) {#book-american-han}
-
-In San Francisco in December 2001, Jane Kim's estranged mother appears at her door, and her brother Kevin is drawn in. Old family wounds reopen just as a violent incident puts the Kims under the public's gaze.
-
-**Author:** Lisa Lee\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15236189-M.jpg) The Calamity Club](https://www.amazon.com/s?k=The+Calamity+Club+Kathryn+Stockett) {#book-the-calamity-club}
-
-In Oxford, Mississippi, in 1933, an eleven-year-old orphan named Meg Lefleur, who has learned to trust no one, crosses paths with a group of underestimated women. Together they fight to get through the Great Depression and take back control of their lives.
-
-**Author:** Kathryn Stockett\
-**Interviews:** [Poured Over (audio)](https://podcasts.apple.com/us/podcast/kathryn-stockett-on-the-calamity-club/id1567969228?i=1000804180175)\
-**Points:** 69.9 (1 source)
-
-### [Eating Ashes](https://www.amazon.com/s?k=Eating+Ashes+Brenda+Navarro) {#book-eating-ashes}
-
-In Barcelona, a young Mexican woman works as a caregiver and seamstress and tries to send her teenage brother's ashes home. Each step of the task drags her back through the hard family history that scattered them.
-
-**Author:** Brenda Navarro\
-**Points:** 69.9 (1 source)\
-**Translation:** from the Spanish by Megan McDowell
-
-### [![](https://covers.openlibrary.org/b/id/15256791-M.jpg) Fallow](https://www.amazon.com/s?k=Fallow+Sarah+Anderson) {#book-fallow}
-
-Broke after a call-center job and a big dental bill, Natalie Gallagher signs on with The Company to carry babies for rich couples. The luxuries pile up with each pregnancy, and so does her fear of what she has agreed to.
-
-**Author:** Sarah Anderson\
-**Interviews:** [New Books in Literature (audio)](https://podcasts.apple.com/us/podcast/fallow-with-sarah-anderson-fsg-2026/id615392417?i=1000805019314)\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15249036-M.jpg) The Fine Art of Lying](https://www.amazon.com/s?k=The+Fine+Art+of+Lying+Alexandra+Andrews) {#book-the-fine-art-of-lying}
-
-Clare Bast, an art historian bored with her comfortable marriage, begins an affair with an art dealer. When he is killed in his home, the police come calling, and her secret puts her own life in danger.
-
-**Author:** Alexandra Andrews\
-**Interviews:** [Life Stories with Marc Hoberman (audio)](https://podcasts.apple.com/us/podcast/the-fine-art-of-lying-a-novelists-story-alexandra-andrews/id6837030199?i=1000803029533)\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15234969-M.jpg) Go Gentle](https://www.amazon.com/s?k=Go+Gentle+Maria+Semple) {#book-go-gentle}
-
-Adora Hazzard, a scholar of Stoic calm, lives an orderly life with her daughter in Manhattan's Ansonia building. A romance with a stranger draws her into art thefts and mysterious letters that put her philosophy to the test.
-
-**Author:** Maria Semple\
-**Interviews:** [All Of It with Alison Stewart (audio)](https://podcasts.apple.com/us/podcast/maria-semples-new-novel-go-gentle/id74254710?i=1000767800202)\
-**Points:** 69.9 (1 source)
-
-### [Hunger and Thirst](https://www.amazon.com/s?k=Hunger+and+Thirst+Claire+Fuller) {#book-hunger-and-thirst}
-
-In Britain in 1987, sixteen-year-old Ursula leaves foster care for a squat and a menial job at an art school. Decades later she is a celebrated sculptor, and a documentary maker is about to expose what happened back then.
-
-**Author:** Claire Fuller\
-**Interviews:** [Sarina Stories (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-hunger-and-thirst-book-by-claire-fuller/id6805817674?i=1000786240657)\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15260120-M.jpg) Last Night in Brooklyn](https://www.amazon.com/s?k=Last+Night+in+Brooklyn+Xochitl+Gonzalez) {#book-last-night-in-brooklyn}
-
-In early-2000s Fort Greene, a neighborhood being remade by money, Alicia Canales meets La Garza, a designer famous for her parties. Moving in across the street, Alicia is swept into a world that may not have room for her.
-
-**Author:** Xochitl Gonzalez\
-**Interviews:** [Bryce Blog (audio)](https://podcasts.apple.com/us/podcast/online-library-pick-last-night-in-brooklyn-book-by/id6830031875?i=1000799542413)\
-**Points:** 69.9 (1 source)
-
-### [Men Like Ours](https://www.amazon.com/s?k=Men+Like+Ours+Bindu+Bansinath) {#book-men-like-ours}
-
-A wealthy man is found dead in his car on a New Jersey highway, and police question the women whose addresses fill his GPS. One of them, a widow, begins to see how close he had grown to her teenage daughter.
-
-**Author:** Bindu Bansinath\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15231314-M.jpg) Murder Bimbo](https://www.amazon.com/s?k=Murder+Bimbo+Rebecca+Novack) {#book-murder-bimbo}
-
-A 32-year-old New York sex worker writes to a true-crime podcaster about her part in the killing of a powerful political figure. As she tells her story more than once, the reader must decide how much of it to believe.
-
-**Author:** Rebecca Novack\
-**Interviews:** [Alina Journey (audio)](https://podcasts.apple.com/us/podcast/best-book-collection-murder-bimbo-book-by-rebecca-novack/id6796890295?i=1000779358574)\
-**Points:** 69.9 (1 source)
-
-### [On the Calculation of Volume (Book V)](https://www.amazon.com/s?k=On+the+Calculation+of+Volume+%28Book+V%29+Solvej+Balle) {#book-on-the-calculation-of-volume-book-v}
-
-Tara Selter is stuck living November 18 over and over, along with a few others caught in time. Now in Belgium, grieving her companion, she joins the others in trying to make a life inside a day that never ends.
-
-**Author:** Solvej Balle\
-**Points:** 69.9 (1 source)\
-**Translation:** from the Danish by Jennifer Russell and Sophia Hersi Smith
-
-### [Partita](https://www.amazon.com/s?k=Partita+Barbara+Kingsolver) {#book-partita}
-
-Livia gave up a promising piano career after a hand injury and built a quiet life with a kind farmer in East Tennessee. When her old lover, a Marxist intellectual, calls from Nashville, the passion she buried starts to stir.
-
-**Author:** Barbara Kingsolver\
-**Interviews:** [bookfare (audio)](https://podcasts.apple.com/us/podcast/partita-by-barbara-kingsolver-bookfare/id1728563087?i=1000806401805)\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15243728-M.jpg) The Renovation](https://www.amazon.com/s?k=The+Renovation+Kenan+Orhan) {#book-the-renovation}
-
-Dilara, a Turkish woman living in Italy, oversees a bathroom remodel while caring for her husband and her father, who has dementia. A strange force keeps pulling her through doorways into other realities, and she cannot be sure which one is home.
-
-**Author:** Kenan Orhan\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15237196-M.jpg) The Shampoo Effect](https://www.amazon.com/s?k=The+Shampoo+Effect+Jenny+Jackson) {#book-the-shampoo-effect}
-
-In the seaside town of Greenhead, Massachusetts, a close circle of friends lets a newcomer in. The outsider shakes loose secrets and rivalries the group had long kept quiet.
-
-**Author:** Jenny Jackson\
-**Interviews:** [Open Book with Jenna (audio)](https://podcasts.apple.com/us/podcast/jenny-jackson-on-the-shampoo-effect-friendship-why/id1707218732?i=1000779090138)\
-**Points:** 69.9 (1 source)
 
 ### [![](https://covers.openlibrary.org/b/id/15162025-M.jpg) Sublimation](https://www.amazon.com/s?k=Sublimation+Isabel+J.+Kim) {#book-sublimation}
 
@@ -966,6 +1143,17 @@ Lily Chen, a Yale student, spends a summer in Taiwan learning Mandarin and traci
 **Interviews:** [The Taiwan History Podcast: Formosa Files (audio)](https://podcasts.apple.com/us/podcast/taipei-story-r-f-kuangs-novel-about-learning-chinese/id1588477096?i=1000802043596)\
 **Points:** 69.9 (1 source)
 
+### [![](https://covers.openlibrary.org/b/id/14839786-M.jpg) Taiwan Travelogue](https://www.amazon.com/s?k=Taiwan+Travelogue+Y%C3%A1ng+Shu%C4%81ng-z%C7%90) {#book-taiwan-travelogue}
+
+In 1938, a Japanese novelist tours Taiwan, then a Japanese colony, with a young Taiwanese interpreter who also becomes her guide to the island's food. Their growing friendship is tested by the gap in power between them.
+
+**Author:** Yáng Shuāng-zǐ\
+**Earlier English edition:** 2024-11-12\
+**Interviews:** [bookfare (audio)](https://podcasts.apple.com/us/podcast/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin/id1728563087?i=1000771359923)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Scribe\
+**Translation:** from the Mandarin Chinese by Lin King
+
 ### [![](https://covers.openlibrary.org/b/id/15243378-M.jpg) Take What You Can](https://www.amazon.com/s?k=Take+What+You+Can+Naima+Coster) {#book-take-what-you-can}
 
 Longtime friends Val and Milly are both expecting their first babies, yet they are drifting apart. Flashbacks to a summer in Paris in 2004 hint at what came between them, and at what it takes to mother when you were never mothered.
@@ -974,6 +1162,16 @@ Longtime friends Val and Milly are both expecting their first babies, yet they a
 **Interviews:** [In Collaboration With... (audio)](https://podcasts.apple.com/us/podcast/naima-coster-on-take-what-you-can/id6791627116?i=1000802909638)\
 **Points:** 69.9 (1 source)
 
+### [The Ten Year Affair](https://www.amazon.com/s?k=The+Ten+Year+Affair+Erin+Somers) {#book-the-ten-year-affair}
+
+Cora, happily married with a baby, meets Sam at a parents' group and feels a pull she did not expect. Two timelines play out side by side: one where she resists, and one where she does not.
+
+**Author:** Erin Somers\
+**Earlier English edition:** 2025-10-21\
+**Interviews:** [So Many Damn Books (audio)](https://www.somanydamnbooks.com/episodes/episode-249)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Canongate
+
 ### [This Is Not About Us](https://www.amazon.com/s?k=This+Is+Not+About+Us+Allegra+Goodman) {#book-this-is-not-about-us}
 
 At a funeral, a fight over apple cake leaves two sisters refusing to speak. Over the next ten years, in seventeen linked stories, three generations of the Rubinstein family test how long a feud can last.
@@ -981,6 +1179,15 @@ At a funeral, a fight over apple cake leaves two sisters refusing to speak. Over
 **Author:** Allegra Goodman\
 **Interviews:** [Elena Meets the Author (audio)](https://podcasts.apple.com/us/podcast/ep-45-allegra-goodman-on-this-is-not-about-us-apple/id1737827466?i=1000760202466)\
 **Points:** 69.9 (1 source)
+
+### [A Thought Without Collision](https://www.amazon.com/s?k=A+Thought+Without+Collision+Adrian+Duncan) {#book-a-thought-without-collision}
+
+In two timelines, the novel follows Catherine Carolan from a farm childhood in 1920s Ireland, where her gift for mathematics shows early, to Oxford in 1951. There she is called to the bedside of a dying philosopher she has long loved.
+
+**Author:** Adrian Duncan\
+**Interviews:** [The National Library of Ireland (audio)](https://podcasts.apple.com/us/podcast/podcaster-in-residence-episode-7-the-natural-history/id1073599973?i=1000753394048)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Tuskar Rock
 
 ### [The True Confessions of First Lady Freeman](https://www.amazon.com/s?k=The+True+Confessions+of+First+Lady+Freeman+Deesha+Philyaw) {#book-the-true-confessions-of-first-lady-freeman}
 
@@ -1022,6 +1229,40 @@ In New York's East Village in 1984, Renata, a young lesbian who can see ghosts, 
 **Interviews:** [Behind The Stack (audio)](https://podcasts.apple.com/us/podcast/natalie-adler-waiting-on-a-friend/id1765897553?i=1000770786950)\
 **Points:** 69.9 (1 source)
 
+### [Whale Harbor](https://www.amazon.com/s?k=Whale+Harbor+Mary+Beth+Keane) {#book-whale-harbor}
+
+In the 1960s, eleven brothers grow up poor in a remote corner of Connemara, and after their mother dies many scatter to England, New York and Montana. Decades on, one of them aches for a brother he lost touch with.
+
+**Author:** Mary Beth Keane\
+**Interviews:** [Poured Over (audio)](https://podcasts.apple.com/us/podcast/mary-beth-keane-on-whale-harbor/id1567969228?i=1000801515367)\
+**Points:** 73.7 (1 source)
+
+### [When I Am Sixty-Four](https://www.amazon.com/s?k=When+I+Am+Sixty-Four+Debra+Adelaide) {#book-when-i-am-sixty-four}
+
+Two women share a friendship from their teens into later life, through one friend's long fight with depression. The narrator wonders whether love and loyalty can be enough.
+
+**Author:** Debra Adelaide\
+**Points:** 75.0 (1 source)\
+**Publisher:** UQP
+
+### [Where the Girls Were](https://www.amazon.com/s?k=Where+the+Girls+Were+Kate+Schatz) {#book-where-the-girls-were}
+
+In 1968 a pregnant teenager is sent away to a home for unwed mothers, where her family expects her to stay silent. Among the other girls there, she finds friendship and her own voice.
+
+**Author:** Kate Schatz\
+**Interviews:** [Casper Stories (audio)](https://podcasts.apple.com/us/podcast/where-the-girls-were-complete-edition-by-kate-schatz/id6806175627?i=1000786450148)\
+**Points:** 75.0 (1 source)\
+**Publisher:** The Dial Press
+
+### [![](https://covers.openlibrary.org/b/id/15182252-M.jpg) Whidbey](https://www.amazon.com/s?k=Whidbey+T+Kira+Madden) {#book-whidbey}
+
+Birdie Chang flees to Whidbey Island when the man who abused her as a child resurfaces. A former reality star's memoir about the same man drags Birdie's past into the headlines just as she tries to disappear.
+
+**Author:** T Kira Madden\
+**Interviews:** [Happy To Be Here (audio)](https://podcasts.apple.com/us/podcast/gretagram-book-club-t-kira-madden-on-whidbey/id658467561?i=1000765051452)\
+**Points:** 93.7 (1 source)\
+**Publisher:** Mariner Books
+
 ### [![](https://covers.openlibrary.org/b/id/15230760-M.jpg) Whistler](https://www.amazon.com/s?k=Whistler+Ann+Patchett) {#book-whistler}
 
 Daphne Fuller, a middle-aged teacher, bumps into her former stepfather, the editor Eddie Triplett, at the Metropolitan Museum. As they grow close again, a half-remembered tragedy from her childhood comes back into view.
@@ -1030,14 +1271,16 @@ Daphne Fuller, a middle-aged teacher, bumps into her former stepfather, the edit
 **Interviews:** [Totally Booked with Zibby (audio)](https://podcasts.apple.com/us/podcast/ann-patchett-on-whistler-blended-family-narratives/id1366633318?i=1000801695920)\
 **Points:** 69.9 (1 source)
 
-### [Night Objects](https://www.amazon.com/s?k=Night+Objects+Eli+Raphael) {#book-night-objects}
+### [![](https://covers.openlibrary.org/b/id/15246560-M.jpg) Wimmy Road Boyz](https://www.amazon.com/s?k=Wimmy+Road+Boyz+Sufiyaan+Salam) {#book-wimmy-road-boyz}
 
-A debut novel set at an elite boarding school on the windswept coast of Washington State, where a grieving girl seeks a place to belong. It is both a mystery about the school's secrets and a coming-of-age story about mourning a mother.
+Three young British Pakistani men drive down Manchester's Curry Mile on one wild night out. Their adventures expose questions of friendship, love and what it means to be a man.
 
-**Author:** Eli Raphael\
-**Points:** 50.0 (1 source)
+**Author:** Sufiyaan Salam\
+**Interviews:** [Urban Radar (audio)](https://podcasts.apple.com/us/podcast/36-3-writing-the-city-a-conversation-with-sufiyaan/id1796866679?i=1000799560432)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Merky Books
 
-## Lifestyle (5) {#kind-lifestyle}
+## Lifestyle: Also Chosen by One Publication (5) {#kind-lifestyle-one}
 
 ### [99 Ways to Die: And How to Avoid Them](https://www.amazon.com/s?k=99+Ways+to+Die+Ashely+Alker) {#book-99-ways-to-die}
 
@@ -1083,7 +1326,7 @@ A journalist and a nurse practitioner argue that profit, racism and abortion ban
 **Points:** 73.3 (1 source)\
 **Publisher:** Bloomsbury Academic
 
-## Middle Grade (15) {#kind-middle-grade}
+## Middle Grade: Also Chosen by One Publication (15) {#kind-middle-grade-one}
 
 ### [The Case of the Pilfered Pearls](https://www.amazon.com/s?k=The+Case+of+the+Pilfered+Pearls+Margi+Preus) {#book-the-case-of-the-pilfered-pearls}
 
@@ -1218,25 +1461,7 @@ A boy's questions about his family lead him on a creepy journey involving his gr
 **Points:** 73.3 (1 source)\
 **Publisher:** Penguin Workshop
 
-## Mystery (12) {#kind-mystery}
-
-### [![](https://covers.openlibrary.org/b/id/15286510-M.jpg) Fruit Fly](https://www.amazon.com/s?k=Fruit+Fly+Josh+Silver) {#book-fruit-fly}
-
-A famous novelist builds her next book on the life of Leo, a young gay man living on the streets. As she mines his pain for her career, he begins to fight back, in a cat-and-mouse satire of publishing.
-
-**Author:** Josh Silver\
-**Interviews:** [All Of It with Alison Stewart (audio)](https://podcasts.apple.com/us/podcast/wrapping-up-the-best-books-of-2026-josh-silvers/id74254710?i=1000806233350); [Newsweek (video)](https://www.newsweek.com/videos/fruit-fly-author-josh-silver-can-we-please-call-it-a-gay-story); [Out (text)](https://www.out.com/books/josh-silver-fruit-fly-interview)\
-**Points:** 307.7 (4 sources)\
-**Publisher:** Crooked Lane
-
-### [![](https://covers.openlibrary.org/b/id/15263316-M.jpg) A Violent Masterpiece](https://www.amazon.com/s?k=A+Violent+Masterpiece+Jordan+Harper) {#book-a-violent-masterpiece}
-
-In present-day Los Angeles, a streamer who films crimes, a defense lawyer and a fixer for the very rich are drawn into a serial-killer case as riots shake the city. Conspiracy theories spread faster than anyone can stop them.
-
-**Author:** Jordan Harper\
-**Interviews:** [Lincoln Book (audio)](https://podcasts.apple.com/us/podcast/top-reading-picks-a-violent-masterpiece-book-by/id6814686832?i=1000791028974)\
-**Points:** 148.3 (2 sources)\
-**Publisher:** Mulholland
+## Mystery: Also Chosen by One Publication (10) {#kind-mystery-one}
 
 ### [The Amateur](https://www.amazon.com/s?k=The+Amateur+Chris+Bohjalian) {#book-the-amateur}
 
@@ -1325,137 +1550,16 @@ Acquitted of a string of murders, Damon Midnight vanishes. His wife, the prosecu
 **Points:** 73.3 (1 source)\
 **Publisher:** Crooked Lane
 
-## Nonfiction (80) {#kind-nonfiction}
+## Nonfiction: Also Chosen by One Publication (65) {#kind-nonfiction-one}
 
-### [![](https://covers.openlibrary.org/b/id/15254324-M.jpg) London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth](https://www.amazon.com/s?k=London+Falling+Patrick+Radden+Keefe) {#book-london-falling}
+### [![](https://covers.openlibrary.org/b/id/15245333-M.jpg) 1873: The Rothschilds, the First Great Depression, and the Making of the Modern World](https://www.amazon.com/s?k=1873+Liaquat+Ahamed) {#book-1873}
 
-Zac Brettler, nineteen, poses as the son of a Russian oligarch among London criminals, then dies in the Thames. His parents refuse to accept the official story, and Keefe follows their search.
+In 1873 a stock market crash triggers a worldwide depression. Ahamed shows how the slump ends Reconstruction, feeds antisemitism and reshapes the modern world.
 
-**Author:** Patrick Radden Keefe\
-**Interviews:** [NPR (audio)](https://www.npr.org/2026/04/04/nx-s1-5587886/author-patrick-radden-keefe-talks-about-his-new-book-london-falling); [Interview Magazine (text)](https://www.interviewmagazine.com/literature/patrick-radden-keefe-on-london-falling-and-the-architecture-of-a-lie)\
-**Points:** 407.9 (5 sources)\
-**Publisher:** Doubleday
-
-### [Days of Love and Rage: A Story of Ordinary People Forging a Revolution](https://www.amazon.com/s?k=Days+of+Love+and+Rage+Anand+Gopal) {#book-days-of-love-and-rage}
-
-In the Syrian city of Manbij in 2011, ordinary people rise up and start running their own lives. Gopal follows them through a revolution caught between hope, war and the Assad regime, over six decades of history.
-
-**Author:** Anand Gopal\
-**Interviews:** [Georgetown's Diplomatic Immunity (audio)](https://isd.georgetown.edu/publications/diplomatic-immunity-podcast/three-time-pulitzer-finalist-anand-gopal-on-his-new-book-days-of-love-and-rage/)\
-**Points:** 321.7 (4 sources)\
-**Publisher:** Simon & Schuster
-
-### [![](https://covers.openlibrary.org/b/id/15213178-M.jpg) Famesick](https://www.amazon.com/s?k=Famesick+Lena+Dunham) {#book-famesick}
-
-Lena Dunham looks back on the years after Girls made her famous, including a stay in rehab. She asks how fame, and the need to be wanted, nearly cost her everything.
-
-**Author:** Lena Dunham\
-**Interviews:** [NPR Wild Card (audio)](https://www.npr.org/2026/04/23/nx-s1-5795886/lena-dunham-famesick-girls-memoir-adam-driver-pajamas-parents-wild-card); [Ask Polly (text)](https://www.ask-polly.com/p/celebrity-hurts-everyone-not-just)\
-**Points:** 294.9 (4 sources)\
-**Publisher:** Random House
-
-### [![](https://covers.openlibrary.org/b/id/15223064-M.jpg) On Morrison](https://www.amazon.com/s?k=On+Morrison+Namwali+Serpell) {#book-on-morrison}
-
-Namwali Serpell reads Toni Morrison's novels closely, after Morrison's death. She sets aside the public legend to look at how the books actually work.
-
-**Author:** Namwali Serpell\
-**Interviews:** [NPR Fresh Air (audio)](https://www.npr.org/transcripts/nx-s1-5780845); [PBS NewsHour (video)](https://www.pbs.org/newshour/show/namwali-serpell-celebrates-toni-morrisons-literary-genius-in-on-morrison); [Lit Hub (text)](https://lithub.com/namwali-serpell-on-approaching-toni-morrisons-work-as-a-reader-and-a-critic)\
-**Points:** 246.0 (3 sources)\
-**Publisher:** Hogarth
-
-### [![](https://covers.openlibrary.org/b/id/15255399-M.jpg) The Castle: Adventures in a World of Unraveling Men](https://www.amazon.com/s?k=The+Castle+Jon+Ronson) {#book-the-castle}
-
-Jon Ronson starts with a steel heir's plan to set up a harem in a New England castle. From there he asks why certain men's careers collapse in public over sex and gender, and what that says about the rest of us.
-
-**Author:** Jon Ronson\
-**Interviews:** [WHYY (audio)](https://whyy.org/episodes/jon-ronson-101-princesses-and-a-world-of-unraveling-men/); [PBS NewsHour (video)](https://www.pbs.org/video/settle-in-1789681611/); [Cultured (text)](https://culturedmag.com/article/2026/09/02/literature-jon-ronson-the-castle-chris-mark/)\
-**Points:** 243.4 (3 sources)\
-**Publisher:** Riverhead
-
-### [The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria’s Romance Scammers](https://www.amazon.com/s?k=The+Yahoo+Boys+Carlos+Barrag%C3%A1n) {#book-the-yahoo-boys}
-
-When an online romance scam takes his mother in, a Spanish journalist traces it to Nigeria. He sits down with the young scammers to learn why they do it.
-
-**Author:** Carlos Barragán\
-**Interviews:** [Writer's Voice with Francesca Rheannon (audio)](https://podcasts.apple.com/us/podcast/carlos-barrag%C3%A1n-the-yahoo-boys-howard-mansfield/id268934105?i=1000798987774)\
-**Points:** 239.0 (3 sources)\
-**Publisher:** Farrar, Straus and Giroux
-
-### [![](https://covers.openlibrary.org/b/id/15153958-M.jpg) In Trees: An Exploration](https://www.amazon.com/s?k=In+Trees+Robert+Moor) {#book-in-trees}
-
-Robert Moor climbs giant sequoias and studies bonsai, family trees and treehouses. Along the way, he asks how much we owe the trees that shape our lives.
-
-**Author:** Robert Moor\
-**Interviews:** [Secretly Sporty: An Arts & Fitness Podcast (audio)](https://podcasts.apple.com/us/podcast/robert-moor-runs-on-trails-and-climbs-in-trees/id1880384163?i=1000807388891)\
-**Points:** 223.3 (3 sources)\
-**Publisher:** Simon & Schuster
-
-### [![](https://covers.openlibrary.org/b/id/15165045-M.jpg) Strangers: A Memoir of Marriage](https://www.amazon.com/s?k=Strangers+Belle+Burden) {#book-strangers}
-
-During the Covid lockdown, Belle Burden's husband of twenty years leaves their Martha's Vineyard home and their marriage, with no warning. She tries to understand the stranger she had been married to.
-
-**Author:** Belle Burden\
-**Interviews:** [The Dust Jacket (audio)](https://podcasts.apple.com/us/podcast/strangers-by-belle-burden/id1790904479?i=1000801686380)\
-**Points:** 208.1 (3 sources)
-
-### [The Vanishing Family: Love, Fate, and the Quest to End Dementia](https://www.amazon.com/s?k=The+Vanishing+Family+Robert+Kolker) {#book-the-vanishing-family}
-
-In one Pennsylvania family, children begin to change in personality in midlife, one after another. Their search for the cause leads to a rare gene, and each of them must decide whether to learn if they carry it.
-
-**Author:** Robert Kolker\
-**Interviews:** [NPR, via WWNO (audio)](https://www.wwno.org/2026-09-26/award-winning-journalist-robert-kolker-talks-about-his-book-the-vanishing-family); [Lit Hub (text)](https://lithub.com/robert-kolker-motivates-himself-by-asking-what-if-writing-were-fun/)\
-**Points:** 194.5 (2 sources)
-
-### [Catch the Devil: A True Story of Murder, Deception, and Injustice on the Gulf Coast](https://www.amazon.com/s?k=Catch+the+Devil+Pamela+Colloff) {#book-catch-the-devil}
-
-Paul Skalnik, a Gulf Coast con man, marries nine women and becomes a jailhouse informant who trades "confessions" for leniency. When a teenage girl is murdered, he tries the same trick, and Colloff untangles the damage.
-
-**Author:** Pamela Colloff\
-**Interviews:** [NPR (audio)](https://www.npr.org/2026/07/20/nx-s1-5608405/catch-the-devil-shares-how-a-con-man-traded-false-information-for-favors); [Texas Monthly (text)](https://www.texasmonthly.com/arts-entertainment/pamela-colloff-catch-the-devil/)\
-**Points:** 169.7 (2 sources)\
-**Publisher:** Knopf
-
-### [![](https://covers.openlibrary.org/b/id/15286194-M.jpg) The Rise and Fall of the Artificial State](https://www.amazon.com/s?k=The+Rise+and+Fall+of+the+Artificial+State+Jill+Lepore) {#book-the-rise-and-fall-of-the-artificial-state}
-
-Jill Lepore warns that government by AI could become a new form of total control. She also argues that automated decision-making is already starting to fail.
-
-**Author:** Jill Lepore\
-**Interviews:** [NPR (audio)](https://www.npr.org/transcripts/nx-s1-5768185); [TechCrunch (text)](https://techcrunch.com/2026/08/09/historian-jill-lepore-says-the-tech-industry-is-led-by-bad-readers-who-are-undermining-democracy/)\
-**Points:** 168.4 (2 sources)\
-**Publisher:** Liveright
-
-### [This Cursed Beautiful Land: A Russian-American Story](https://www.amazon.com/s?k=This+Cursed+Beautiful+Land+Evan+Gershkovich) {#book-this-cursed-beautiful-land}
-
-Evan Gershkovich, son of Soviet émigrés, moves to Moscow as a reporter and falls for the country. Then the state he loves to cover arrests him and puts him in prison.
-
-**Author:** Evan Gershkovich\
-**Interviews:** [PBS NewsHour (video)](https://www.pbs.org/video/freed-from-russia-1790804794/); [The Free Press (text)](https://www.thefp.com/p/evan-gershkovich-my-time-as-prisoner-journalist-war-ukraine-russia-putin)\
-**Points:** 153.9 (2 sources)
-
-### [The Frenchmen: Or, My Life in Theory](https://www.amazon.com/s?k=The+Frenchmen+Emily+Eakin) {#book-the-frenchmen}
-
-Emily Eakin falls under the spell of French thinkers such as Althusser and Foucault. Her memoir weighs what their ideas gave her and what they cost.
-
-**Author:** Emily Eakin\
-**Points:** 148.3 (2 sources)\
+**Author:** Liaquat Ahamed\
+**Interviews:** [Prof G Markets (audio)](https://podcasts.apple.com/us/podcast/will-the-ai-boom-end-like-the-railroad-crash-of/id1744631325?i=1000796623894)\
+**Points:** 73.3 (1 source)\
 **Publisher:** Penguin Press
-
-### [![](https://covers.openlibrary.org/b/id/15223154-M.jpg) Fear and Fury](https://www.amazon.com/s?k=Fear+and+Fury+Heather+Ann+Thompson) {#book-fear-and-fury}
-
-A historian revisits a notorious subway incident and the public rage that followed it. Thompson traces how that anger won cultural and legal approval, and how it helped pave the way for Donald Trump.
-
-**Author:** Heather Ann Thompson\
-**Interviews:** [Free Library Podcast (audio)](https://podcasts.apple.com/us/podcast/heather-ann-thompson-fear-and-fury/id267898471?i=1000774043683)\
-**Points:** 144.9 (2 sources)
-
-### [![](https://covers.openlibrary.org/b/id/15285764-M.jpg) The Rush: California Gold, the Civil War, and the Making of the Modern World](https://www.amazon.com/s?k=The+Rush+Nathaniel+Philbrick) {#book-the-rush}
-
-In 1848, gold turns up in California, and fortune hunters pour in from around the world. Philbrick shows how the rush reshapes American ideas of time, work and technology on the road to the Civil War.
-
-**Author:** Nathaniel Philbrick\
-**Interviews:** [PBS News Hour - Segments (audio)](https://podcasts.apple.com/us/podcast/nathaniel-philbrick-and-geoff-bennett-discuss-the/id78304589?i=1000807058836)\
-**Points:** 143.3 (2 sources)\
-**Publisher:** Viking
 
 ### [![](https://covers.openlibrary.org/b/id/15274512-M.jpg) The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence](https://www.amazon.com/s?k=The+AGI+Chronicles+Kevin+Roose) {#book-the-agi-chronicles}
 
@@ -1466,55 +1570,6 @@ Inside the leading AI companies, people race to build machines that can outthink
 **Points:** 98.5 (1 source)\
 **Publisher:** Farrar, Straus and Giroux
 
-### [The Danger to Be Sane: Creativity and the Eccentric Mind](https://www.amazon.com/s?k=The+Danger+to+Be+Sane+Rosa+Montero) {#book-the-danger-to-be-sane}
-
-Rosa Montero explores the link between writing and madness. She also hunts for a person who pretended to be her for years while she worked as a journalist in Madrid.
-
-**Author:** Rosa Montero\
-**Points:** 98.5 (1 source)\
-**Publisher:** Europa\
-**Translation:** from the Spanish by Lindsey Ford
-
-### [This Vast Enterprise: A New History of Lewis & Clark](https://www.amazon.com/s?k=This+Vast+Enterprise+Craig+Fehrman) {#book-this-vast-enterprise}
-
-Fehrman retells the Lewis and Clark expedition with the parts usually left out. He brings forward Sacagawea, the enslaved man Clark brings along, and Lewis's later troubles.
-
-**Author:** Craig Fehrman\
-**Interviews:** [Poured Over (audio)](https://podcasts.apple.com/us/podcast/craig-fehrman-on-this-vast-enterprise/id1567969228?i=1000801910676)\
-**Points:** 98.5 (1 source)\
-**Publisher:** Avid Reader
-
-### [Keeper of My Kin](https://www.amazon.com/s?k=Keeper+of+My+Kin+Ada+Ferrer) {#book-keeper-of-my-kin}
-
-When Ada Ferrer's mother leaves Cuba in 1963, she has to leave her nine-year-old son, Poly, behind. Ferrer follows her own life and her brother's after he arrives in New Jersey in 1980, and what that early parting costs them.
-
-**Author:** Ada Ferrer\
-**Interviews:** [NPR's Book of the Day (audio)](https://podcasts.apple.com/us/podcast/in-keeper-of-my-kin-ada-ferrer-struggles-with-being/id1587369865?i=1000771973797)\
-**Points:** 95.7 (1 source)
-
-### [Mother Tongue](https://www.amazon.com/s?k=Mother+Tongue+Sara+Novi%C4%87) {#book-mother-tongue}
-
-Sara Nović, who lost most of her hearing as a teen, raises two sons, one born to her and one adopted. She weighs what her children will inherit, and how sign language and Deaf history shape her family.
-
-**Author:** Sara Nović\
-**Interviews:** [NPR's Book of the Day (audio)](https://podcasts.apple.com/us/podcast/in-mother-tongue-author-sara-novi%C4%87-examines-deaf-history/id1587369865?i=1000770622856)\
-**Points:** 93.7 (1 source)
-
-### [American Scoundrel: Roy Cohn's Dark Journey from Joe McCarthy to Donald Trump](https://www.amazon.com/s?k=American+Scoundrel+Kai+Bird+with+Susan+Goldmark) {#book-american-scoundrel}
-
-Roy Cohn rises from Joe McCarthy's chief counsel to mentor of the young Donald Trump. Meanwhile he hides the life of a gay man, a secret that shadows him until his death from AIDS.
-
-**Author:** Kai Bird with Susan Goldmark\
-**Interviews:** [America’s Book Club (audio)](https://podcasts.apple.com/us/podcast/kai-bird-on-roy-cohn-american-scoundrel-american-prometheus/id1835731322?i=1000788198148)\
-**Points:** 92.7 (1 source)
-
-### [The Savage Mind: An American Legacy](https://www.amazon.com/s?k=The+Savage+Mind+David+Treuer) {#book-the-savage-mind}
-
-Writing to his three children, David Treuer traces American violence from the nation's founding to today. He begins with his own boyhood on the Leech Lake Reservation in Minnesota.
-
-**Author:** David Treuer\
-**Points:** 91.7 (1 source)
-
 ### [Alone with a Book: On Reading, Writing and Looking](https://www.amazon.com/s?k=Alone+with+a+Book+Tessa+Hadley) {#book-alone-with-a-book}
 
 The novelist Tessa Hadley looks back on a lifetime of reading, from childhood to her own writing life. Her essays ask what happens between a reader and a book when no one else is in the room.
@@ -1524,6 +1579,14 @@ The novelist Tessa Hadley looks back on a lifetime of reading, from childhood to
 **Points:** 75.0 (1 source)\
 **Publisher:** Jonathan Cape
 
+### [Backtalker: An American Memoir](https://www.amazon.com/s?k=Backtalker+Kimberl%C3%A9+Williams+Crenshaw) {#book-backtalker}
+
+Kimberlé Williams Crenshaw, who coined the term intersectionality, tells how her ideas took shape. She also answers the political campaign that has turned her work into a target.
+
+**Author:** Kimberlé Williams Crenshaw\
+**Interviews:** [Disrupted (audio)](https://podcasts.apple.com/us/podcast/legal-scholar-kimberl%C3%A9-williams-crenshaw-reflects-on/id1534163465?i=1000798897299)\
+**Points:** 69.9 (1 source)
+
 ### [A Bigger Life](https://www.amazon.com/s?k=A+Bigger+Life+Louise+O%E2%80%99Neill) {#book-a-bigger-life}
 
 At thirty-seven, Louise O'Neill sees her five-year relationship end and the future she planned disappear. Part memoir and part manifesto, her book tests whether the rules women are taught about love and age deserve to be broken.
@@ -1531,6 +1594,40 @@ At thirty-seven, Louise O'Neill sees her five-year relationship end and the futu
 **Author:** Louise O’Neill\
 **Interviews:** [The Last Word with Matt Cooper (audio)](https://podcasts.apple.com/us/podcast/author-louise-oneill-on-her-quest-for-a-bigger-life/id119174408?i=1000792421199)\
 **Points:** 75.0 (1 source)
+
+### [The Boundless Deep: Young Tennyson, Science, and the Crisis of Belief](https://www.amazon.com/s?k=The+Boundless+Deep+Richard+Holmes) {#book-the-boundless-deep}
+
+Young Alfred Tennyson reads the new science of his day, from deep time to a vast and cold universe, just as grief over his closest friend shakes his faith. Can a poet keep his belief in meaning while the evidence keeps pulling it apart?
+
+**Author:** Richard Holmes\
+**Interviews:** [Baillie Gifford Prize (audio)](https://podcasts.apple.com/us/podcast/the-2025-shortlist-richard-holmes/id1458104933?i=1000733147490)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Pantheon
+
+### [Country of Lords: Neo-Aristocrats, Social Darwinists, Tech Utopians, and the Long Fight Against Equality in America](https://www.amazon.com/s?k=Country+of+Lords+Kim+Phillips-Fein) {#book-country-of-lords}
+
+From the founding onward, some American thinkers argue that a few should rule over the many. Phillips-Fein traces how that idea survives, and how it shapes the right's rise under Donald Trump.
+
+**Author:** Kim Phillips-Fein\
+**Points:** 73.3 (1 source)\
+**Publisher:** Norton
+
+### [![](https://covers.openlibrary.org/b/id/15264012-M.jpg) Crossing the Wine-Dark Sea: Journeys Through Ancient Literature](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson) {#book-crossing-the-wine-dark-sea}
+
+A classicist and translator asks what ancient Greek and Roman writers can still teach us. Her essays range from the choices women make in Homer to the poet Catullus and the translators who shaped her work.
+
+**Author:** Emily Wilson\
+**Interviews:** [The Culture Show Podcast (audio)](https://podcasts.apple.com/us/podcast/october-15-2026-emily-wilson-on-crossing-the-wine/id1715303091?i=1000796536818)\
+**Points:** 69.9 (1 source)
+
+### [The Danger to Be Sane: Creativity and the Eccentric Mind](https://www.amazon.com/s?k=The+Danger+to+Be+Sane+Rosa+Montero) {#book-the-danger-to-be-sane}
+
+Rosa Montero explores the link between writing and madness. She also hunts for a person who pretended to be her for years while she worked as a journalist in Madrid.
+
+**Author:** Rosa Montero\
+**Points:** 98.5 (1 source)\
+**Publisher:** Europa\
+**Translation:** from the Spanish by Lindsey Ford
 
 ### [![](https://covers.openlibrary.org/b/id/15222454-M.jpg) Dangerous, Dirty, Violent, and Young](https://www.amazon.com/s?k=Dangerous%2C+Dirty%2C+Violent%2C+and+Young+Zayd+Ayers+Dohrn) {#book-dangerous-dirty-violent-and-young}
 
@@ -1540,12 +1637,30 @@ A memoir by the son of Bernardine Dohrn and William Ayers, leaders of the radica
 **Interviews:** [Q&A (audio)](https://podcasts.apple.com/us/podcast/zayd-ayers-dohrn-dangerous-dirty-violent-and-young/id77205482?i=1000791930029)\
 **Points:** 75.0 (1 source)
 
-### [Death of an Ordinary Man](https://www.amazon.com/s?k=Death+of+an+Ordinary+Man+Sarah+Perry) {#book-death-of-an-ordinary-man}
+### [Darkness Becomes Bright: On the Brief Life and Immortal Art of Edgar Allan Poe](https://www.amazon.com/s?k=Darkness+Becomes+Bright+Emily+Ogden) {#book-darkness-becomes-bright}
 
-A memoir of the days Perry spent at the bedside of her 77-year-old father-in-law as he died at home. It looks closely and tenderly at what dying is like, for the dying and for those who stay with them.
+A scholar who teaches Poe at his old university follows his short, troubled life and the translators, artists and readers who still fall under his spell. Why do people keep walking into the darkness he left behind, and what do they hope to find there?
 
-**Author:** Sarah Perry\
-**Points:** 75.0 (1 source)
+**Author:** Emily Ogden\
+**Interviews:** [Politics and Prose Presents (audio)](https://podcasts.apple.com/us/podcast/emily-ogden-darkness-becomes-bright-on-the-brief-life/id1876049592?i=1000799679029)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Viking
+
+### [Dispatches from Rural America: Sixteen Essays](https://www.amazon.com/s?k=Dispatches+from+Rural+America+Wendell+Berry) {#book-dispatches-from-rural-america}
+
+In sixteen essays, Wendell Berry defends small farms and rural towns against the forces emptying them out. He writes about farming, politics, horses and the gap between city and country.
+
+**Author:** Wendell Berry\
+**Points:** 69.9 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15256816-M.jpg) End Times Fascism: And the Fight for the Living World](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor) {#book-end-times-fascism}
+
+Parts of the American right, the authors argue, have embraced the belief that the world is ending. Against fears of AI, white replacement theory and prophecy, they argue that hope is still possible.
+
+**Author:** Naomi Klein and Astra Taylor\
+**Interviews:** [Computer Says Maybe (audio)](https://podcasts.apple.com/us/podcast/apocalypse-no-end-times-fascism-w-naomi-klein-and/id1726369564?i=1000808136248)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Norton
 
 ### [Eva and the Island: Life at the Loneliest Farmhouse in the World](https://www.amazon.com/s?k=Eva+and+the+Island+Tim+Ecott) {#book-eva-and-the-island}
 
@@ -1580,100 +1695,6 @@ In 1957, the United States sets off a nuclear test in the Nevada desert. A docum
 **Author:** Jon Else\
 **Points:** 75.0 (1 source)
 
-### [The Intangibles](https://www.amazon.com/s?k=The+Intangibles+Nick+Paumgarten) {#book-the-intangibles}
-
-Nick Paumgarten has played amateur hockey since he was a boy in New York City. Between injuries and beer-league games, he asks why he keeps playing a sport that keeps hurting him.
-
-**Author:** Nick Paumgarten\
-**Interviews:** [Hot Mics with Billy Bush (audio)](https://podcasts.apple.com/us/podcast/hot-mics-book-club-nick-paumgartens-the-intangibles/id1789827802?i=1000806247074)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Penguin
-
-### [Said the Dead](https://www.amazon.com/s?k=Said+the+Dead+Doireann+N%C3%AD+Ghr%C3%ADofa) {#book-said-the-dead}
-
-Near Cork, Doireann Ní Ghríofa explores an abandoned asylum. Mixing memoir, history and imagined scenes, she recovers the women doctors and patients the records almost lost.
-
-**Author:** Doireann Ní Ghríofa\
-**Interviews:** [Across the Pond (audio)](https://podcasts.apple.com/us/podcast/147-doireann-n%C3%AD-ghr%C3%ADofa-said-the-dead/id1557842312?i=1000792141603)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Faber
-
-### [Still in a Dream: Shoegaze, Slackers and the Reinvention of Rock](https://www.amazon.com/s?k=Still+in+a+Dream+Simon+Reynolds) {#book-still-in-a-dream}
-
-Alternative rock reinvents itself over one decade, from R.E.M. and the Smiths to Nirvana and the shoegaze bands. Simon Reynolds was there as a music writer, and he tells how the underground breaks through.
-
-**Author:** Simon Reynolds\
-**Interviews:** [C86 Show - Indie Pop (audio)](https://podcasts.apple.com/us/podcast/simon-reynolds-still-in-a-dream-shoegaze-slackers/id1441965399?i=1000774761717)\
-**Points:** 75.0 (1 source)\
-**Publisher:** White Rabbit
-
-### [![](https://covers.openlibrary.org/b/id/15284021-M.jpg) The Telephone](https://www.amazon.com/s?k=The+Telephone+James+Gleick) {#book-the-telephone}
-
-The telephone begins as a crude device of wire and membrane and becomes the phone in every pocket. Gleick tells how it is invented, fought over in court and turned into a monopoly that changes social life.
-
-**Author:** James Gleick\
-**Interviews:** [NPR's Book of the Day (audio)](https://podcasts.apple.com/us/podcast/historian-james-gleick-on-the-telephone-and/id1587369865?i=1000807576040)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Farrar, Straus and Giroux
-
-### [They Stole a City](https://www.amazon.com/s?k=They+Stole+a+City+Lauren+Collins) {#book-they-stole-a-city}
-
-In 1898, armed white supremacists in Wilmington, North Carolina, kill Black residents and overthrow the elected government. Collins follows four families over 125 years as they live with what was stolen.
-
-**Author:** Lauren Collins\
-**Points:** 75.0 (1 source)\
-**Publisher:** Penguin Press
-
-### [The Traveler: One Man's Quest for Humanity from the South Seas to Revolutionary Paris](https://www.amazon.com/s?k=The+Traveler+Andrea+Wulf) {#book-the-traveler}
-
-A biography of George Forster, who sailed on Captain Cook's second voyage at seventeen and became a celebrated writer and thinker. Wulf follows him from the South Seas to revolutionary Paris and his belief in a shared humanity.
-
-**Author:** Andrea Wulf\
-**Points:** 75.0 (1 source)
-
-### [Will and Attention: A Memoir](https://www.amazon.com/s?k=Will+and+Attention+Meghan+O%E2%80%99Gieblyn) {#book-will-and-attention}
-
-Meghan O'Gieblyn quits Christianity and drinking in her twenties, then finds herself drawn back to both. She asks whether willpower or attention can truly change a person.
-
-**Author:** Meghan O’Gieblyn\
-**Interviews:** [Jung in the World (audio)](https://podcasts.apple.com/us/podcast/jung-in-the-world-will-and-attention-meghan-ogieblyn/id1810729067?i=1000805480467)\
-**Points:** 75.0 (1 source)
-
-### [You Won’t Get Free of It](https://www.amazon.com/s?k=You+Won%E2%80%99t+Get+Free+of+It+Rachel+Aviv) {#book-you-won-t-get-free-of-it}
-
-Rachel Aviv reports on mothers and daughters facing medical and moral crises, from missing children to hidden abuse. The bond between them can rescue them or trap them.
-
-**Author:** Rachel Aviv\
-**Interviews:** [New Books in Psychology (audio)](https://podcasts.apple.com/us/podcast/rachel-aviv-you-wont-get-free-of-it-stories-of/id436024959?i=1000791424046)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Knopf
-
-### [![](https://covers.openlibrary.org/b/id/15245333-M.jpg) 1873: The Rothschilds, the First Great Depression, and the Making of the Modern World](https://www.amazon.com/s?k=1873+Liaquat+Ahamed) {#book-1873}
-
-In 1873 a stock market crash triggers a worldwide depression. Ahamed shows how the slump ends Reconstruction, feeds antisemitism and reshapes the modern world.
-
-**Author:** Liaquat Ahamed\
-**Interviews:** [Prof G Markets (audio)](https://podcasts.apple.com/us/podcast/will-the-ai-boom-end-like-the-railroad-crash-of/id1744631325?i=1000796623894)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Penguin Press
-
-### [Country of Lords: Neo-Aristocrats, Social Darwinists, Tech Utopians, and the Long Fight Against Equality in America](https://www.amazon.com/s?k=Country+of+Lords+Kim+Phillips-Fein) {#book-country-of-lords}
-
-From the founding onward, some American thinkers argue that a few should rule over the many. Phillips-Fein traces how that idea survives, and how it shapes the right's rise under Donald Trump.
-
-**Author:** Kim Phillips-Fein\
-**Points:** 73.3 (1 source)\
-**Publisher:** Norton
-
-### [![](https://covers.openlibrary.org/b/id/15256816-M.jpg) End Times Fascism: And the Fight for the Living World](https://www.amazon.com/s?k=End+Times+Fascism+Naomi+Klein+and+Astra+Taylor) {#book-end-times-fascism}
-
-Parts of the American right, the authors argue, have embraced the belief that the world is ending. Against fears of AI, white replacement theory and prophecy, they argue that hope is still possible.
-
-**Author:** Naomi Klein and Astra Taylor\
-**Interviews:** [Computer Says Maybe (audio)](https://podcasts.apple.com/us/podcast/apocalypse-no-end-times-fascism-w-naomi-klein-and/id1726369564?i=1000808136248)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Norton
-
 ### [![](https://covers.openlibrary.org/b/id/15211918-M.jpg) Here Where We Live Is Our Country: The Story of the Jewish Bund](https://www.amazon.com/s?k=Here+Where+We+Live+Is+Our+Country+Molly+Crabapple) {#book-here-where-we-live-is-our-country}
 
 The Bund, a Jewish workers' party in Eastern Europe, fights for its people where they live instead of seeking a homeland elsewhere. Crabapple, drawing on her own family, follows it through the Nazis and the Soviets.
@@ -1691,163 +1712,6 @@ Whitney Houston becomes one of the world's biggest pop stars. Lordi listens clos
 **Interviews:** [Pop Pantheon (audio)](https://podcasts.apple.com/us/podcast/whitney-houston-part-1-with-emily-lordi/id1556457357?i=1000750433434)\
 **Points:** 73.3 (1 source)\
 **Publisher:** Mariner
-
-### [I Eat the Stars: How to Live Fully and Beautifully in a Collapsing World](https://www.amazon.com/s?k=I+Eat+the+Stars+Sarah+Wilson) {#book-i-eat-the-stars}
-
-Sarah Wilson asks what happens if modern society collapses. She looks for ways to live fully and beautifully even if it does.
-
-**Author:** Sarah Wilson\
-**Interviews:** [First Read (audio)](https://podcasts.apple.com/us/podcast/sarah-wilson-on-writing-her-most-dangerous-book-yet/id6792980673?i=1000778766907)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Penguin Life
-
-### [![](https://covers.openlibrary.org/b/id/15163447-M.jpg) Kings and Pawns: Jackie Robinson and Paul Robeson in America](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant) {#book-kings-and-pawns}
-
-During the anti-communist years after World War II, officials hold up Jackie Robinson as the loyal patriot and Paul Robeson as the dangerous rebel. Bryant shows how both men are used, and what each risks by speaking out.
-
-**Author:** Howard Bryant\
-**Interviews:** [The Black Athlete (audio)](https://podcasts.apple.com/us/podcast/howard-bryant-kings-and-pawns-jackie-robinson-and/id1454162935?i=1000751756499)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Mariner
-
-### [Leaving Home: A Memoir in Full Colour](https://www.amazon.com/s?k=Leaving+Home+Mark+Haddon) {#book-leaving-home}
-
-Mark Haddon tells his life in drawings, photographs and short pieces, from boyhood to his writing career. Fears, memories and family duty keep tugging him back toward home.
-
-**Author:** Mark Haddon\
-**Interviews:** [Writers on Writing (audio)](https://podcasts.apple.com/us/podcast/mark-haddon-author-of-leaving-home-a-memoir-in-full-colour/id1637665605?i=1000749890727)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Doubleday
-
-### [![](https://covers.openlibrary.org/b/id/15260863-M.jpg) Man in the Mirror: Hope, Struggle, and Belonging in an American City](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas) {#book-man-in-the-mirror}
-
-In 2023, Jordan Neely is killed on a New York subway, and Daniel Penny is later acquitted. Giridharadas traces the lives that met in that subway car and the city divided between rich and poor.
-
-**Author:** Anand Giridharadas\
-**Interviews:** [Why Are You Like This? with Megan Rapinoe (audio)](https://podcasts.apple.com/us/podcast/author-anand-giridharadas-on-going-against-the-grain/id1510142364?i=1000806741574)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Knopf
-
-### [The Mattering Instinct: How Our Deepest Longing Drives Us and Divides Us](https://www.amazon.com/s?k=The+Mattering+Instinct+Rebecca+Newberger+Goldstein) {#book-the-mattering-instinct}
-
-We all want to matter, Rebecca Newberger Goldstein argues. That longing can give a life meaning, and it can also drive people apart.
-
-**Author:** Rebecca Newberger Goldstein\
-**Interviews:** [The Podcast For Inquiry (audio)](https://podcasts.apple.com/us/podcast/rebecca-newberger-goldstein-claims-we-all-have-a/id1600815518?i=1000801186359)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Liveright
-
-### [![](https://covers.openlibrary.org/b/id/15258736-M.jpg) Metropolitans: New York Baseball, Class Struggle, and the People’s Team](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz) {#book-metropolitans}
-
-The New York Mets are born as the people's team in a city split by class. Gittlitz argues that baseball has always been a field where workers and owners fight.
-
-**Author:** A.M. Gittlitz\
-**Points:** 73.3 (1 source)\
-**Publisher:** Astra House
-
-### [Nothing Random: Bennett Cerf and the Publishing House He Built](https://www.amazon.com/s?k=Nothing+Random+Gayle+Feldman) {#book-nothing-random}
-
-Bennett Cerf founds Random House and helps build American publishing in the mid-20th century. Feldman shows how he gambles on books and writers that shape the culture.
-
-**Author:** Gayle Feldman\
-**Interviews:** [Open Book with David Steinberger (audio)](https://podcasts.apple.com/us/podcast/nothing-random-with-gayle-feldman/id1757702562?i=1000776120934)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Random House
-
-### [Our Arab: On Longing, Belonging, and Hope](https://www.amazon.com/s?k=Our+Arab+Zaina+Arafat) {#book-our-arab}
-
-Zaina Arafat writes about growing up in the Palestinian diaspora in America. She asks how to belong in a country that looks away from Palestine.
-
-**Author:** Zaina Arafat\
-**Interviews:** [Politics and Prose Presents (audio)](https://podcasts.apple.com/us/podcast/zaina-arafat-our-arab-on-longing-belonging-and-hope/id1876049592?i=1000806775347)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Little, Brown
-
-### [![](https://covers.openlibrary.org/b/id/15254302-M.jpg) The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett) {#book-the-proof-in-the-code}
-
-A software tool called Lean can check whether a mathematical proof is truly correct. Hartnett tells how it is built and why mathematicians and AI researchers are racing to use it.
-
-**Author:** Kevin Hartnett\
-**Interviews:** [Breaking Math Podcast (audio)](https://podcasts.apple.com/us/podcast/the-proof-in-the-code-how-lean-is-quietly-rewriting/id1201114838?i=1000774046471)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Quanta
-
-### [Q: The Hidden Power of Questions in a World That Wants Answers](https://www.amazon.com/s?k=Q+Lani+Watson) {#book-q}
-
-Lani Watson traces our urge to ask questions, from animals hunting for food to people asking why they exist. In a world that rewards quick answers, she argues that better questions matter more.
-
-**Author:** Lani Watson\
-**Interviews:** [Locked On NFL – Daily Podcast On The National Football League (audio)](https://podcasts.apple.com/us/podcast/shedeur-sanders-takes-over-as-cleveland-browns-qb-deshaun/id1139967050?i=1000805115296)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Viking
-
-### [![](https://covers.openlibrary.org/b/id/15771143-M.jpg) The Score: How to Stop Playing Somebody Else’s Game](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen) {#book-the-score}
-
-Rankings and scores, from college lists to fitness apps, tell us what counts. C. Thi Nguyen argues we lose something when we play by their rules, and shows how to stop.
-
-**Author:** C. Thi Nguyen\
-**Interviews:** [Rule Breaker Investing (audio)](https://podcasts.apple.com/us/podcast/authors-in-august-thi-nguyens-the-score/id1017325738?i=1000780083446)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Penguin Press
-
-### [Small Town Girls: A Writer’s Memoir](https://www.amazon.com/s?k=Small+Town+Girls+Jayne+Anne+Phillips) {#book-small-town-girls}
-
-Jayne Anne Phillips remembers growing up in a mid-century West Virginia mining town. The place both confines her and gives her everything she needs to become a writer.
-
-**Author:** Jayne Anne Phillips\
-**Interviews:** [Adriana Trigiani's You Are What You Read (audio)](https://podcasts.apple.com/us/podcast/jayne-anne-phillips-small-town-girls/id1707901821?i=1000779831132)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Knopf
-
-### [Spawning Season: An Experiment in Queer Parenthood](https://www.amazon.com/s?k=Spawning+Season+Joseph+Osmundson) {#book-spawning-season}
-
-Joseph Osmundson studies salmon fighting upstream to spawn as he tries to father a child with two lesbian friends. Climate change, money worries and hope all pull on the family they want to build.
-
-**Author:** Joseph Osmundson\
-**Interviews:** [In Collaboration With... (audio)](https://podcasts.apple.com/us/podcast/joseph-osmundson-on-spawning-season-an-experiment-in/id6791627116?i=1000783127706)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Bloomsbury
-
-### [When the World Sleeps: Stories, Words, and Wounds of Palestine](https://www.amazon.com/s?k=When+the+World+Sleeps+Francesca+Albanese) {#book-when-the-world-sleeps}
-
-Francesca Albanese, the UN's special rapporteur for the Palestinian territories, is sanctioned by the United States. She tells of the pressure to silence voices that speak for Palestinians.
-
-**Author:** Francesca Albanese\
-**Interviews:** [The New Arab Book Club (audio)](https://podcasts.apple.com/us/podcast/when-the-world-sleeps-by-francesca-albanese/id6838355341?i=1000803611187)\
-**Points:** 73.3 (1 source)\
-**Publisher:** Other Press\
-**Translation:** from the Italian by Gregory Conti
-
-### [A Year with Gilbert White: The First Great Nature Writer](https://www.amazon.com/s?k=A+Year+with+Gilbert+White+Jenny+Uglow) {#book-a-year-with-gilbert-white}
-
-Using his daily journals, Uglow rebuilds one year in the life of the 18th-century naturalist Gilbert White. In an English village, he watches birds, weather and seasons with an attention that founds a new kind of writing.
-
-**Author:** Jenny Uglow\
-**Points:** 73.3 (1 source)\
-**Publisher:** Farrar, Straus and Giroux
-
-### [Backtalker: An American Memoir](https://www.amazon.com/s?k=Backtalker+Kimberl%C3%A9+Williams+Crenshaw) {#book-backtalker}
-
-Kimberlé Williams Crenshaw, who coined the term intersectionality, tells how her ideas took shape. She also answers the political campaign that has turned her work into a target.
-
-**Author:** Kimberlé Williams Crenshaw\
-**Interviews:** [Disrupted (audio)](https://podcasts.apple.com/us/podcast/legal-scholar-kimberl%C3%A9-williams-crenshaw-reflects-on/id1534163465?i=1000798897299)\
-**Points:** 69.9 (1 source)
-
-### [![](https://covers.openlibrary.org/b/id/15264012-M.jpg) Crossing the Wine-Dark Sea: Journeys Through Ancient Literature](https://www.amazon.com/s?k=Crossing+the+Wine-Dark+Sea+Emily+Wilson) {#book-crossing-the-wine-dark-sea}
-
-A classicist and translator asks what ancient Greek and Roman writers can still teach us. Her essays range from the choices women make in Homer to the poet Catullus and the translators who shaped her work.
-
-**Author:** Emily Wilson\
-**Interviews:** [The Culture Show Podcast (audio)](https://podcasts.apple.com/us/podcast/october-15-2026-emily-wilson-on-crossing-the-wine/id1715303091?i=1000796536818)\
-**Points:** 69.9 (1 source)
-
-### [Dispatches from Rural America: Sixteen Essays](https://www.amazon.com/s?k=Dispatches+from+Rural+America+Wendell+Berry) {#book-dispatches-from-rural-america}
-
-In sixteen essays, Wendell Berry defends small farms and rural towns against the forces emptying them out. He writes about farming, politics, horses and the gap between city and country.
-
-**Author:** Wendell Berry\
-**Points:** 69.9 (1 source)
 
 ### [How to Look Away: On American Cruelty and the Refusal to Disappear](https://www.amazon.com/s?k=How+to+Look+Away+Daniel+Pe%C3%B1a) {#book-how-to-look-away}
 
@@ -1882,6 +1746,15 @@ Years after surviving captivity by Islamic State militants, Nadia Murad becomes 
 **Points:** 69.9 (1 source)\
 **Publisher:** Summit Books
 
+### [I Eat the Stars: How to Live Fully and Beautifully in a Collapsing World](https://www.amazon.com/s?k=I+Eat+the+Stars+Sarah+Wilson) {#book-i-eat-the-stars}
+
+Sarah Wilson asks what happens if modern society collapses. She looks for ways to live fully and beautifully even if it does.
+
+**Author:** Sarah Wilson\
+**Interviews:** [First Read (audio)](https://podcasts.apple.com/us/podcast/sarah-wilson-on-writing-her-most-dangerous-book-yet/id6792980673?i=1000778766907)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Penguin Life
+
 ### [In the Days of My Youth I Was Told What It Means to Be a Man: A Memoir](https://www.amazon.com/s?k=In+the+Days+of+My+Youth+I+Was+Told+What+It+Means+to+Be+a+Man+Tom+Junod) {#book-in-the-days-of-my-youth-i-was-told-what-it-means-to-be-a-man}
 
 Tom Junod remembers his father, Lou, a charming salesman whose drinking and affairs strain the family. The son loves the father and tries to understand the man he was.
@@ -1890,6 +1763,41 @@ Tom Junod remembers his father, Lou, a charming salesman whose drinking and affa
 **Interviews:** [Narrative Edge (audio)](https://podcasts.apple.com/us/podcast/in-the-days-of-my-youth-i-was-told-what-it-means-to/id1697344815?i=1000759994635)\
 **Points:** 69.9 (1 source)
 
+### [The Intangibles](https://www.amazon.com/s?k=The+Intangibles+Nick+Paumgarten) {#book-the-intangibles}
+
+Nick Paumgarten has played amateur hockey since he was a boy in New York City. Between injuries and beer-league games, he asks why he keeps playing a sport that keeps hurting him.
+
+**Author:** Nick Paumgarten\
+**Interviews:** [Hot Mics with Billy Bush (audio)](https://podcasts.apple.com/us/podcast/hot-mics-book-club-nick-paumgartens-the-intangibles/id1789827802?i=1000806247074)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Penguin
+
+### [Keeper of My Kin](https://www.amazon.com/s?k=Keeper+of+My+Kin+Ada+Ferrer) {#book-keeper-of-my-kin}
+
+When Ada Ferrer's mother leaves Cuba in 1963, she has to leave her nine-year-old son, Poly, behind. Ferrer follows her own life and her brother's after he arrives in New Jersey in 1980, and what that early parting costs them.
+
+**Author:** Ada Ferrer\
+**Interviews:** [NPR's Book of the Day (audio)](https://podcasts.apple.com/us/podcast/in-keeper-of-my-kin-ada-ferrer-struggles-with-being/id1587369865?i=1000771973797)\
+**Points:** 95.7 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15163447-M.jpg) Kings and Pawns: Jackie Robinson and Paul Robeson in America](https://www.amazon.com/s?k=Kings+and+Pawns+Howard+Bryant) {#book-kings-and-pawns}
+
+During the anti-communist years after World War II, officials hold up Jackie Robinson as the loyal patriot and Paul Robeson as the dangerous rebel. Bryant shows how both men are used, and what each risks by speaking out.
+
+**Author:** Howard Bryant\
+**Interviews:** [The Black Athlete (audio)](https://podcasts.apple.com/us/podcast/howard-bryant-kings-and-pawns-jackie-robinson-and/id1454162935?i=1000751756499)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Mariner
+
+### [Leaving Home: A Memoir in Full Colour](https://www.amazon.com/s?k=Leaving+Home+Mark+Haddon) {#book-leaving-home}
+
+Mark Haddon tells his life in drawings, photographs and short pieces, from boyhood to his writing career. Fears, memories and family duty keep tugging him back toward home.
+
+**Author:** Mark Haddon\
+**Interviews:** [Writers on Writing (audio)](https://podcasts.apple.com/us/podcast/mark-haddon-author-of-leaving-home-a-memoir-in-full-colour/id1637665605?i=1000749890727)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Doubleday
+
 ### [Let the Poets Govern: A Declaration of Freedom](https://www.amazon.com/s?k=Let+the+Poets+Govern+Camonghne+Felix) {#book-let-the-poets-govern}
 
 After the killings of Trayvon Martin and Michael Brown, Felix turns to poetry as a way to answer injustice. Her linked essays ask whether poets can lead where politics fails.
@@ -1897,6 +1805,40 @@ After the killings of Trayvon Martin and Michael Brown, Felix turns to poetry as
 **Author:** Camonghne Felix\
 **Interviews:** [Black & Published (audio)](https://podcasts.apple.com/us/podcast/the-power-in-poetics-with-camonghne-felix/id1548371558?i=1000753247963)\
 **Points:** 69.9 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15260863-M.jpg) Man in the Mirror: Hope, Struggle, and Belonging in an American City](https://www.amazon.com/s?k=Man+in+the+Mirror+Anand+Giridharadas) {#book-man-in-the-mirror}
+
+In 2023, Jordan Neely is killed on a New York subway, and Daniel Penny is later acquitted. Giridharadas traces the lives that met in that subway car and the city divided between rich and poor.
+
+**Author:** Anand Giridharadas\
+**Interviews:** [Why Are You Like This? with Megan Rapinoe (audio)](https://podcasts.apple.com/us/podcast/author-anand-giridharadas-on-going-against-the-grain/id1510142364?i=1000806741574)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Knopf
+
+### [The Mattering Instinct: How Our Deepest Longing Drives Us and Divides Us](https://www.amazon.com/s?k=The+Mattering+Instinct+Rebecca+Newberger+Goldstein) {#book-the-mattering-instinct}
+
+We all want to matter, Rebecca Newberger Goldstein argues. That longing can give a life meaning, and it can also drive people apart.
+
+**Author:** Rebecca Newberger Goldstein\
+**Interviews:** [The Podcast For Inquiry (audio)](https://podcasts.apple.com/us/podcast/rebecca-newberger-goldstein-claims-we-all-have-a/id1600815518?i=1000801186359)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Liveright
+
+### [![](https://covers.openlibrary.org/b/id/15258736-M.jpg) Metropolitans: New York Baseball, Class Struggle, and the People’s Team](https://www.amazon.com/s?k=Metropolitans+A.M.+Gittlitz) {#book-metropolitans}
+
+The New York Mets are born as the people's team in a city split by class. Gittlitz argues that baseball has always been a field where workers and owners fight.
+
+**Author:** A.M. Gittlitz\
+**Points:** 73.3 (1 source)\
+**Publisher:** Astra House
+
+### [Mother Tongue](https://www.amazon.com/s?k=Mother+Tongue+Sara+Novi%C4%87) {#book-mother-tongue}
+
+Sara Nović, who lost most of her hearing as a teen, raises two sons, one born to her and one adopted. She weighs what her children will inherit, and how sign language and Deaf history shape her family.
+
+**Author:** Sara Nović\
+**Interviews:** [NPR's Book of the Day (audio)](https://podcasts.apple.com/us/podcast/in-mother-tongue-author-sara-novi%C4%87-examines-deaf-history/id1587369865?i=1000770622856)\
+**Points:** 93.7 (1 source)
 
 ### [![](https://covers.openlibrary.org/b/id/15256812-M.jpg) The Nerd Reich: Silicon Valley Fascism and the War on Democracy](https://www.amazon.com/s?k=The+Nerd+Reich+Gil+Dur%C3%A1n) {#book-the-nerd-reich}
 
@@ -1914,6 +1856,15 @@ Ke Huy Quan escapes Vietnam as a boy, becomes a child star in Indiana Jones, the
 **Interviews:** [The Sunday Session with Francesca Rudkin (audio)](https://podcasts.apple.com/us/podcast/ke-huy-quan-oscar-winning-actor-on-his-new-memoir-never/id1348451540?i=1000797966764)\
 **Points:** 69.9 (1 source)
 
+### [Nothing Random: Bennett Cerf and the Publishing House He Built](https://www.amazon.com/s?k=Nothing+Random+Gayle+Feldman) {#book-nothing-random}
+
+Bennett Cerf founds Random House and helps build American publishing in the mid-20th century. Feldman shows how he gambles on books and writers that shape the culture.
+
+**Author:** Gayle Feldman\
+**Interviews:** [Open Book with David Steinberger (audio)](https://podcasts.apple.com/us/podcast/nothing-random-with-gayle-feldman/id1757702562?i=1000776120934)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Random House
+
 ### [On Witness and Respair: Essays](https://www.amazon.com/s?k=On+Witness+and+Respair+Jesmyn+Ward) {#book-on-witness-and-respair}
 
 Jesmyn Ward writes about race, class and gender in the American South, from family bonds to the government's failures after Hurricane Katrina. She treats despair and hope as forces pulling against each other in every story.
@@ -1928,6 +1879,33 @@ Sarah Hepola looks back on three romances in her thirties and forties, the men n
 **Author:** Sarah Hepola\
 **Interviews:** [Radio Free Mike (audio)](https://podcasts.apple.com/us/podcast/047-sarah-hepola-the-only-thing-there-is-to-want/id1788416382?i=1000808072104)\
 **Points:** 69.9 (1 source)
+
+### [Our Arab: On Longing, Belonging, and Hope](https://www.amazon.com/s?k=Our+Arab+Zaina+Arafat) {#book-our-arab}
+
+Zaina Arafat writes about growing up in the Palestinian diaspora in America. She asks how to belong in a country that looks away from Palestine.
+
+**Author:** Zaina Arafat\
+**Interviews:** [Politics and Prose Presents (audio)](https://podcasts.apple.com/us/podcast/zaina-arafat-our-arab-on-longing-belonging-and-hope/id1876049592?i=1000806775347)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Little, Brown
+
+### [![](https://covers.openlibrary.org/b/id/15254302-M.jpg) The Proof in the Code: How a Truth Machine Is Transforming Math and AI](https://www.amazon.com/s?k=The+Proof+in+the+Code+Kevin+Hartnett) {#book-the-proof-in-the-code}
+
+A software tool called Lean can check whether a mathematical proof is truly correct. Hartnett tells how it is built and why mathematicians and AI researchers are racing to use it.
+
+**Author:** Kevin Hartnett\
+**Interviews:** [Breaking Math Podcast (audio)](https://podcasts.apple.com/us/podcast/the-proof-in-the-code-how-lean-is-quietly-rewriting/id1201114838?i=1000774046471)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Quanta
+
+### [Q: The Hidden Power of Questions in a World That Wants Answers](https://www.amazon.com/s?k=Q+Lani+Watson) {#book-q}
+
+Lani Watson traces our urge to ask questions, from animals hunting for food to people asking why they exist. In a world that rewards quick answers, she argues that better questions matter more.
+
+**Author:** Lani Watson\
+**Interviews:** [Locked On NFL – Daily Podcast On The National Football League (audio)](https://podcasts.apple.com/us/podcast/shedeur-sanders-takes-over-as-cleveland-browns-qb-deshaun/id1139967050?i=1000805115296)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Viking
 
 ### [![](https://covers.openlibrary.org/b/id/15274507-M.jpg) Redwood](https://www.amazon.com/s?k=Redwood+Ben+Macintyre) {#book-redwood}
 
@@ -1945,12 +1923,46 @@ In 1881, Renoir paints the young daughters of the Cahen d'Anvers, a wealthy Jewi
 **Interviews:** [Anissa Book (audio)](https://podcasts.apple.com/us/podcast/the-renoir-girls-a-hidden-history-of-art/id6805408196?i=1000785985699)\
 **Points:** 69.9 (1 source)
 
+### [Said the Dead](https://www.amazon.com/s?k=Said+the+Dead+Doireann+N%C3%AD+Ghr%C3%ADofa) {#book-said-the-dead}
+
+Near Cork, Doireann Ní Ghríofa explores an abandoned asylum. Mixing memoir, history and imagined scenes, she recovers the women doctors and patients the records almost lost.
+
+**Author:** Doireann Ní Ghríofa\
+**Interviews:** [Across the Pond (audio)](https://podcasts.apple.com/us/podcast/147-doireann-n%C3%AD-ghr%C3%ADofa-said-the-dead/id1557842312?i=1000792141603)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Faber
+
+### [The Savage Mind: An American Legacy](https://www.amazon.com/s?k=The+Savage+Mind+David+Treuer) {#book-the-savage-mind}
+
+Writing to his three children, David Treuer traces American violence from the nation's founding to today. He begins with his own boyhood on the Leech Lake Reservation in Minnesota.
+
+**Author:** David Treuer\
+**Points:** 91.7 (1 source)
+
+### [![](https://covers.openlibrary.org/b/id/15771143-M.jpg) The Score: How to Stop Playing Somebody Else’s Game](https://www.amazon.com/s?k=The+Score+C.+Thi+Nguyen) {#book-the-score}
+
+Rankings and scores, from college lists to fitness apps, tell us what counts. C. Thi Nguyen argues we lose something when we play by their rules, and shows how to stop.
+
+**Author:** C. Thi Nguyen\
+**Interviews:** [Rule Breaker Investing (audio)](https://podcasts.apple.com/us/podcast/authors-in-august-thi-nguyens-the-score/id1017325738?i=1000780083446)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Penguin Press
+
 ### [![](https://covers.openlibrary.org/b/id/15256678-M.jpg) Seasons of Fury: Four Families and the Rise of Islamophobia in America](https://www.amazon.com/s?k=Seasons+of+Fury+Rozina+Ali) {#book-seasons-of-fury}
 
 Four Muslim American families live through eight decades of suspicion and surveillance. Ali argues that the crackdown after September 11 is not new, but part of a long pattern.
 
 **Author:** Rozina Ali\
 **Points:** 69.9 (1 source)
+
+### [Small Town Girls: A Writer’s Memoir](https://www.amazon.com/s?k=Small+Town+Girls+Jayne+Anne+Phillips) {#book-small-town-girls}
+
+Jayne Anne Phillips remembers growing up in a mid-century West Virginia mining town. The place both confines her and gives her everything she needs to become a writer.
+
+**Author:** Jayne Anne Phillips\
+**Interviews:** [Adriana Trigiani's You Are What You Read (audio)](https://podcasts.apple.com/us/podcast/jayne-anne-phillips-small-town-girls/id1707901821?i=1000779831132)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Knopf
 
 ### [Something We Said: Richard Pryor, a Notorious Word, and Me](https://www.amazon.com/s?k=Something+We+Said+Elizabeth+Stordeur+Pryor) {#book-something-we-said}
 
@@ -1960,12 +1972,63 @@ Richard Pryor's daughter, raised apart from him, revisits his comedy and his use
 **Interviews:** [Free Library Podcast (audio)](https://podcasts.apple.com/us/podcast/elizabeth-stordeur-pryor-something-we-said/id267898471?i=1000807678461)\
 **Points:** 69.9 (1 source)
 
+### [Spawning Season: An Experiment in Queer Parenthood](https://www.amazon.com/s?k=Spawning+Season+Joseph+Osmundson) {#book-spawning-season}
+
+Joseph Osmundson studies salmon fighting upstream to spawn as he tries to father a child with two lesbian friends. Climate change, money worries and hope all pull on the family they want to build.
+
+**Author:** Joseph Osmundson\
+**Interviews:** [In Collaboration With... (audio)](https://podcasts.apple.com/us/podcast/joseph-osmundson-on-spawning-season-an-experiment-in/id6791627116?i=1000783127706)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Bloomsbury
+
+### [Still in a Dream: Shoegaze, Slackers and the Reinvention of Rock](https://www.amazon.com/s?k=Still+in+a+Dream+Simon+Reynolds) {#book-still-in-a-dream}
+
+Alternative rock reinvents itself over one decade, from R.E.M. and the Smiths to Nirvana and the shoegaze bands. Simon Reynolds was there as a music writer, and he tells how the underground breaks through.
+
+**Author:** Simon Reynolds\
+**Interviews:** [C86 Show - Indie Pop (audio)](https://podcasts.apple.com/us/podcast/simon-reynolds-still-in-a-dream-shoegaze-slackers/id1441965399?i=1000774761717)\
+**Points:** 75.0 (1 source)\
+**Publisher:** White Rabbit
+
+### [![](https://covers.openlibrary.org/b/id/15284021-M.jpg) The Telephone](https://www.amazon.com/s?k=The+Telephone+James+Gleick) {#book-the-telephone}
+
+The telephone begins as a crude device of wire and membrane and becomes the phone in every pocket. Gleick tells how it is invented, fought over in court and turned into a monopoly that changes social life.
+
+**Author:** James Gleick\
+**Interviews:** [NPR's Book of the Day (audio)](https://podcasts.apple.com/us/podcast/historian-james-gleick-on-the-telephone-and/id1587369865?i=1000807576040)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Farrar, Straus and Giroux
+
 ### [Ten Lives: How What We Have Shapes Who We Are](https://www.amazon.com/s?k=Ten+Lives+Mona+Chalabi) {#book-ten-lives}
 
 Mona Chalabi profiles ten Americans, from a warehouse worker in New Jersey to a military inspector in Arizona. With drawings and data, she shows how rising costs drive people apart.
 
 **Author:** Mona Chalabi\
 **Points:** 69.9 (1 source)
+
+### [They Stole a City](https://www.amazon.com/s?k=They+Stole+a+City+Lauren+Collins) {#book-they-stole-a-city}
+
+In 1898, armed white supremacists in Wilmington, North Carolina, kill Black residents and overthrow the elected government. Collins follows four families over 125 years as they live with what was stolen.
+
+**Author:** Lauren Collins\
+**Points:** 75.0 (1 source)\
+**Publisher:** Penguin Press
+
+### [This Vast Enterprise: A New History of Lewis & Clark](https://www.amazon.com/s?k=This+Vast+Enterprise+Craig+Fehrman) {#book-this-vast-enterprise}
+
+Fehrman retells the Lewis and Clark expedition with the parts usually left out. He brings forward Sacagawea, the enslaved man Clark brings along, and Lewis's later troubles.
+
+**Author:** Craig Fehrman\
+**Interviews:** [Poured Over (audio)](https://podcasts.apple.com/us/podcast/craig-fehrman-on-this-vast-enterprise/id1567969228?i=1000801910676)\
+**Points:** 98.5 (1 source)\
+**Publisher:** Avid Reader
+
+### [The Traveler: One Man's Quest for Humanity from the South Seas to Revolutionary Paris](https://www.amazon.com/s?k=The+Traveler+Andrea+Wulf) {#book-the-traveler}
+
+A biography of George Forster, who sailed on Captain Cook's second voyage at seventeen and became a celebrated writer and thinker. Wulf follows him from the South Seas to revolutionary Paris and his belief in a shared humanity.
+
+**Author:** Andrea Wulf\
+**Points:** 75.0 (1 source)
 
 ### [Ugly: A Letter to My Daughter](https://www.amazon.com/s?k=Ugly+Stephanie+Fairyington) {#book-ugly}
 
@@ -1990,6 +2053,16 @@ Over thirty years, China's internet goes from open blogs to tight censorship. Yi
 **Interviews:** [Sinica Podcast (audio)](https://podcasts.apple.com/us/podcast/yi-ling-liu-on-the-wall-dancers-chinas-internet-its/id1121407665?i=1000751311990)\
 **Points:** 69.9 (1 source)
 
+### [When the World Sleeps: Stories, Words, and Wounds of Palestine](https://www.amazon.com/s?k=When+the+World+Sleeps+Francesca+Albanese) {#book-when-the-world-sleeps}
+
+Francesca Albanese, the UN's special rapporteur for the Palestinian territories, is sanctioned by the United States. She tells of the pressure to silence voices that speak for Palestinians.
+
+**Author:** Francesca Albanese\
+**Interviews:** [The New Arab Book Club (audio)](https://podcasts.apple.com/us/podcast/when-the-world-sleeps-by-francesca-albanese/id6838355341?i=1000803611187)\
+**Points:** 73.3 (1 source)\
+**Publisher:** Other Press\
+**Translation:** from the Italian by Gregory Conti
+
 ### [When Trees Testify: Science, Wisdom, History, and America’s Black Botanical Legacy](https://www.amazon.com/s?k=When+Trees+Testify+Beronda+L.+Montgomery) {#book-when-trees-testify}
 
 A botanist traces how trees mark African American history, from slavery to today. Pecans, sycamores, willows and poplars become witnesses to both suffering and survival.
@@ -1998,7 +2071,32 @@ A botanist traces how trees mark African American history, from slavery to today
 **Interviews:** [New Books in African American Studies (audio)](https://podcasts.apple.com/us/podcast/beronda-l-montgomery-when-trees-testify-science/id425190500?i=1000784008917)\
 **Points:** 69.9 (1 source)
 
-## Picture Books (19) {#kind-picture-books}
+### [Will and Attention: A Memoir](https://www.amazon.com/s?k=Will+and+Attention+Meghan+O%E2%80%99Gieblyn) {#book-will-and-attention}
+
+Meghan O'Gieblyn quits Christianity and drinking in her twenties, then finds herself drawn back to both. She asks whether willpower or attention can truly change a person.
+
+**Author:** Meghan O’Gieblyn\
+**Interviews:** [Jung in the World (audio)](https://podcasts.apple.com/us/podcast/jung-in-the-world-will-and-attention-meghan-ogieblyn/id1810729067?i=1000805480467)\
+**Points:** 75.0 (1 source)
+
+### [A Year with Gilbert White: The First Great Nature Writer](https://www.amazon.com/s?k=A+Year+with+Gilbert+White+Jenny+Uglow) {#book-a-year-with-gilbert-white}
+
+Using his daily journals, Uglow rebuilds one year in the life of the 18th-century naturalist Gilbert White. In an English village, he watches birds, weather and seasons with an attention that founds a new kind of writing.
+
+**Author:** Jenny Uglow\
+**Points:** 73.3 (1 source)\
+**Publisher:** Farrar, Straus and Giroux
+
+### [You Won’t Get Free of It](https://www.amazon.com/s?k=You+Won%E2%80%99t+Get+Free+of+It+Rachel+Aviv) {#book-you-won-t-get-free-of-it}
+
+Rachel Aviv reports on mothers and daughters facing medical and moral crises, from missing children to hidden abuse. The bond between them can rescue them or trap them.
+
+**Author:** Rachel Aviv\
+**Interviews:** [New Books in Psychology (audio)](https://podcasts.apple.com/us/podcast/rachel-aviv-you-wont-get-free-of-it-stories-of/id436024959?i=1000791424046)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Knopf
+
+## Picture Books: Also Chosen by One Publication (19) {#kind-picture-books-one}
 
 ### [And Then We Saw the Bag...: Trash to Them, Treasure to Us](https://www.amazon.com/s?k=And+Then+We+Saw+the+Bag...+Emma+AdB%C3%A5ge) {#book-and-then-we-saw-the-bag}
 
@@ -2165,32 +2263,14 @@ A pickle drops from the sky and starts offering wisdom to the animals nearby. No
 **Points:** 73.3 (1 source)\
 **Publisher:** Tundra
 
-## Poetry (12) {#kind-poetry}
+## Poetry: Also Chosen by One Publication (11) {#kind-poetry-one}
 
-### [We](https://www.amazon.com/s?k=We+Layli+Long+Soldier) {#book-we}
+### [America, A Love Story](https://www.amazon.com/s?k=America%2C+A+Love+Story+Camille+T.+Dungy) {#book-america-a-love-story}
 
-Layli Long Soldier's poems, essays and art show how colonial history lives on in schools, institutions and families. She takes apart the language of power and celebrates Native resistance.
+Camille T. Dungy writes about raising a Black daughter in America today. Her poems hold love for the country and its people against a history of racial injustice.
 
-**Author:** Layli Long Soldier\
-**Interviews:** [Modern Law Library (audio)](https://podcasts.apple.com/us/podcast/beyond-the-battlefield-the-soldiers-we-lose-without-a-war/id1104472527?i=1000803978543)\
-**Points:** 143.3 (2 sources)\
-**Publisher:** Graywolf
-
-### [The Channel](https://www.amazon.com/s?k=The+Channel+Jana+Prikryl) {#book-the-channel}
-
-Jana Prikryl's poems range from King Lear to Cold War exile and today's politics. Through voices from other times, they explore language, nationality and family history.
-
-**Author:** Jana Prikryl\
-**Points:** 75.0 (1 source)\
-**Publisher:** Norton
-
-### [Killing Spree](https://www.amazon.com/s?k=Killing+Spree+Jorie+Graham) {#book-killing-spree}
-
-Jorie Graham writes from ravaged places, from mass graves to bare forests. Her poems ask whether anyone will keep a record of what we have lived through.
-
-**Author:** Jorie Graham\
-**Interviews:** [Politics and Prose Presents (audio)](https://podcasts.apple.com/us/podcast/jorie-graham-killing-spree-poems-with-jamie-raskin/id1876049592?i=1000798927915)\
-**Points:** 75.0 (1 source)
+**Author:** Camille T. Dungy\
+**Points:** 69.9 (1 source)
 
 ### [Be Easy: New and Selected Poems](https://www.amazon.com/s?k=Be+Easy+Adrian+Matejka) {#book-be-easy}
 
@@ -2201,6 +2281,28 @@ Twenty-one new poems join work from two decades of earlier books. They move from
 **Points:** 73.3 (1 source)\
 **Publisher:** Liveright
 
+### [The Channel](https://www.amazon.com/s?k=The+Channel+Jana+Prikryl) {#book-the-channel}
+
+Jana Prikryl's poems range from King Lear to Cold War exile and today's politics. Through voices from other times, they explore language, nationality and family history.
+
+**Author:** Jana Prikryl\
+**Points:** 75.0 (1 source)\
+**Publisher:** Norton
+
+### [Freely Frayed](https://www.amazon.com/s?k=Freely+Frayed+Don+Mee+Choi) {#book-freely-frayed}
+
+Don Mee Choi collects early poems, essays and thoughts on translation. She looks at how American power has marked Korea, and at translation as a way to resist.
+
+**Author:** Don Mee Choi\
+**Points:** 69.9 (1 source)
+
+### [Horses](https://www.amazon.com/s?k=Horses+Jake+Skeets) {#book-horses}
+
+In 2018, about 191 horses die at a dried-up pond on the Navajo Nation. Jake Skeets's poems link that loss to drought, climate change and the long effort to erase the Navajo people.
+
+**Author:** Jake Skeets\
+**Points:** 69.9 (1 source)
+
 ### [Intifadas](https://www.amazon.com/s?k=Intifadas+Edward+Salem) {#book-intifadas}
 
 Edward Salem writes poems of grief, guilt and anger from the Palestinian diaspora. His lines swing between bitter jokes and deep sorrow.
@@ -2208,6 +2310,21 @@ Edward Salem writes poems of grief, guilt and anger from the Palestinian diaspor
 **Author:** Edward Salem\
 **Points:** 73.3 (1 source)\
 **Publisher:** Sarabande
+
+### [Killing Spree](https://www.amazon.com/s?k=Killing+Spree+Jorie+Graham) {#book-killing-spree}
+
+Jorie Graham writes from ravaged places, from mass graves to bare forests. Her poems ask whether anyone will keep a record of what we have lived through.
+
+**Author:** Jorie Graham\
+**Interviews:** [Politics and Prose Presents (audio)](https://podcasts.apple.com/us/podcast/jorie-graham-killing-spree-poems-with-jamie-raskin/id1876049592?i=1000798927915)\
+**Points:** 75.0 (1 source)
+
+### [Staying Still](https://www.amazon.com/s?k=Staying+Still+Hieu+Minh+Nguyen) {#book-staying-still}
+
+Hieu Minh Nguyen writes about the space between wanting and acting. His poems move from queer longing on a Brooklyn dance floor to what families pass down.
+
+**Author:** Hieu Minh Nguyen\
+**Points:** 69.9 (1 source)
 
 ### [![](https://covers.openlibrary.org/b/id/15339717-M.jpg) Still House in the Desert: An Eco-Contemplation](https://www.amazon.com/s?k=Still+House+in+the+Desert+Brenda+Hillman) {#book-still-house-in-the-desert}
 
@@ -2226,34 +2343,6 @@ This collection gathers poems by the late Larry Levis, some never published befo
 **Points:** 73.3 (1 source)\
 **Publisher:** Graywolf
 
-### [America, A Love Story](https://www.amazon.com/s?k=America%2C+A+Love+Story+Camille+T.+Dungy) {#book-america-a-love-story}
-
-Camille T. Dungy writes about raising a Black daughter in America today. Her poems hold love for the country and its people against a history of racial injustice.
-
-**Author:** Camille T. Dungy\
-**Points:** 69.9 (1 source)
-
-### [Freely Frayed](https://www.amazon.com/s?k=Freely+Frayed+Don+Mee+Choi) {#book-freely-frayed}
-
-Don Mee Choi collects early poems, essays and thoughts on translation. She looks at how American power has marked Korea, and at translation as a way to resist.
-
-**Author:** Don Mee Choi\
-**Points:** 69.9 (1 source)
-
-### [Horses](https://www.amazon.com/s?k=Horses+Jake+Skeets) {#book-horses}
-
-In 2018, about 191 horses die at a dried-up pond on the Navajo Nation. Jake Skeets's poems link that loss to drought, climate change and the long effort to erase the Navajo people.
-
-**Author:** Jake Skeets\
-**Points:** 69.9 (1 source)
-
-### [Staying Still](https://www.amazon.com/s?k=Staying+Still+Hieu+Minh+Nguyen) {#book-staying-still}
-
-Hieu Minh Nguyen writes about the space between wanting and acting. His poems move from queer longing on a Brooklyn dance floor to what families pass down.
-
-**Author:** Hieu Minh Nguyen\
-**Points:** 69.9 (1 source)
-
 ### [![](https://covers.openlibrary.org/b/id/15340965-M.jpg) Tree of Knowledge](https://www.amazon.com/s?k=Tree+of+Knowledge+Victoria+Chang) {#book-tree-of-knowledge}
 
 Victoria Chang's poems begin with grief over a eucalyptus tree cut down on her street. They turn to art, to old photographs of Chinese immigrants and to the 1885 expulsion of Chinese residents from Eureka, California.
@@ -2261,16 +2350,7 @@ Victoria Chang's poems begin with grief over a eucalyptus tree cut down on her s
 **Author:** Victoria Chang\
 **Points:** 69.9 (1 source)
 
-## Religion (4) {#kind-religion}
-
-### [The Final Solution to the Jewish Question: A Love Story for the Living](https://www.amazon.com/s?k=The+Final+Solution+to+the+Jewish+Question+Dara+Horn) {#book-the-final-solution-to-the-jewish-question}
-
-Horn traces how, through the centuries, people seeking power have spread the lie that Jews destroy whatever a society values most. She examines antisemitism since October 7, 2023, and proposes ways, especially through education, to defeat it.
-
-**Author:** Dara Horn\
-**Interviews:** [Being Jewish with Jonah Platt (audio)](https://podcasts.apple.com/us/podcast/shes-back-dara-horn-returns-to-talk-the-big-lie/id1767185986?i=1000793401359)\
-**Points:** 148.3 (2 sources)\
-**Publisher:** Avid Reader
+## Religion: Also Chosen by One Publication (3) {#kind-religion-one}
 
 ### [Braving the Truth: Essential Essays for Reckoning with and Reimagining Faith](https://www.amazon.com/s?k=Braving+the+Truth+Rachel+Held+Evans) {#book-braving-the-truth}
 
@@ -2299,31 +2379,7 @@ Kristin T. Lee grows up in a Chinese immigrant church in America and later quest
 **Points:** 73.3 (1 source)\
 **Publisher:** Broadleaf
 
-## Romance (8) {#kind-romance}
-
-### [![](https://covers.openlibrary.org/b/id/15266042-M.jpg) Bad Words](https://www.amazon.com/s?k=Bad+Words+R%C3%ADoghnach+Robinson) {#book-bad-words}
-
-Novelist Parker Navarro and critic Selina Chan, who panned his books, cannot stop sparring in New York's publishing world. The insults get sharper, and so does the attraction.
-
-**Author:** Ríoghnach Robinson\
-**Interviews:** [Plans Are Booked (audio)](https://podcasts.apple.com/us/podcast/chapter-138-bad-words-by-rioghnach-robinson/id1714745762?i=1000807967102)\
-**Points:** 139.1 (2 sources)\
-**Publisher:** St. Martin’s
-
-### [Found Time](https://www.amazon.com/s?k=Found+Time+Caroline+Goldstein) {#book-found-time}
-
-Lili and Reid fall for each other during one week in New York in 1993, then lose touch. Thirty years later, both single parents of teenage daughters, they meet again.
-
-**Author:** Caroline Goldstein\
-**Points:** 75.0 (1 source)\
-**Publisher:** 831 Stories
-
-### [One & Only](https://www.amazon.com/s?k=One+%26+Only+Maurene+Goo) {#book-one-only}
-
-Cassia Park's family runs a Los Angeles matchmaking business with a magical gift for finding each client's fated love. Approaching forty, she is still waiting for her own, until a family secret makes her question everything.
-
-**Author:** Maurene Goo\
-**Points:** 75.0 (1 source)
+## Romance: Also Chosen by One Publication (7) {#kind-romance-one}
 
 ### [Enemies to Lovers](https://www.amazon.com/s?k=Enemies+to+Lovers+Alisha+Rai) {#book-enemies-to-lovers}
 
@@ -2333,6 +2389,14 @@ Krish Anand poses as an FBI agent and teams up with con artist Sejal Chaudhary t
 **Interviews:** [Smart Podcast, Trashy Books: A Romance Novel Podcast (audio)](https://podcasts.apple.com/us/podcast/713-enemies-to-lovers-with-alisha-rai/id1618827965?i=1000760614217)\
 **Points:** 73.3 (1 source)\
 **Publisher:** Avon
+
+### [Found Time](https://www.amazon.com/s?k=Found+Time+Caroline+Goldstein) {#book-found-time}
+
+Lili and Reid fall for each other during one week in New York in 1993, then lose touch. Thirty years later, both single parents of teenage daughters, they meet again.
+
+**Author:** Caroline Goldstein\
+**Points:** 75.0 (1 source)\
+**Publisher:** 831 Stories
 
 ### [How to Kill a Guy in 10 Dates](https://www.amazon.com/s?k=How+to+Kill+a+Guy+in+10+Dates+Shailee+Thompson) {#book-how-to-kill-a-guy-in-10-dates}
 
@@ -2349,6 +2413,13 @@ Christina, a pastor's daughter raised in a strict home, works through a list of 
 **Author:** Alisa Dean\
 **Points:** 73.3 (1 source)\
 **Publisher:** Alcove
+
+### [One & Only](https://www.amazon.com/s?k=One+%26+Only+Maurene+Goo) {#book-one-only}
+
+Cassia Park's family runs a Los Angeles matchmaking business with a magical gift for finding each client's fated love. Approaching forty, she is still waiting for her own, until a family secret makes her question everything.
+
+**Author:** Maurene Goo\
+**Points:** 75.0 (1 source)
 
 ### [Score](https://www.amazon.com/s?k=Score+Kennedy+Ryan) {#book-score}
 
@@ -2368,25 +2439,7 @@ A long-married couple find that their old cassette tapes can send them back to t
 **Points:** 73.3 (1 source)\
 **Publisher:** Putnam
 
-## Science Fiction, Fantasy and Horror (9) {#kind-science-fiction-fantasy-and-horror}
-
-### [Mazywood](https://www.amazon.com/s?k=Mazywood+Tananarive+Due) {#book-mazywood}
-
-In the 1920s, Mazelle Washington makes a wish to become a Hollywood star. A century later, her grandson's family learns what that wish has cost.
-
-**Author:** Tananarive Due\
-**Interviews:** [The Reading Black Girls Podcast (audio)](https://podcasts.apple.com/us/podcast/mazywood-by-tananarive-due/id1628439178?i=1000801779681)\
-**Points:** 143.3 (2 sources)\
-**Publisher:** Saga
-
-### [![](https://covers.openlibrary.org/b/id/15769650-M.jpg) A Parade of Horribles](https://www.amazon.com/s?k=A+Parade+of+Horribles+Matt+Dinniman) {#book-a-parade-of-horribles}
-
-The eighth book in the Dungeon Crawler Carl series, in which Carl and the cat Princess Donut fight to survive a deadly game show set in a dungeon. As chaos spreads outside the dungeon, they push deeper into its next floors.
-
-**Author:** Matt Dinniman\
-**Interviews:** [The Nerdy Wordy Book Club (audio)](https://podcasts.apple.com/us/podcast/a-parade-of-horribles-chandra-chapter-21-matt/id1604537670?i=1000808302166)\
-**Points:** 75.0 (1 source)\
-**Publisher:** Ace
+## Science Fiction, Fantasy and Horror: Also Chosen by One Publication (8) {#kind-science-fiction-fantasy-and-horror-one}
 
 ### [![](https://covers.openlibrary.org/b/id/15286527-M.jpg) As You Wake, Break the Shell](https://www.amazon.com/s?k=As+You+Wake%2C+Break+the+Shell+Becky+Chambers) {#book-as-you-wake-break-the-shell}
 
@@ -2424,6 +2477,15 @@ During World War II, a group of refugees gets help from a flock of very smart cr
 **Points:** 73.3 (1 source)\
 **Publisher:** MCD
 
+### [![](https://covers.openlibrary.org/b/id/15769650-M.jpg) A Parade of Horribles](https://www.amazon.com/s?k=A+Parade+of+Horribles+Matt+Dinniman) {#book-a-parade-of-horribles}
+
+The eighth book in the Dungeon Crawler Carl series, in which Carl and the cat Princess Donut fight to survive a deadly game show set in a dungeon. As chaos spreads outside the dungeon, they push deeper into its next floors.
+
+**Author:** Matt Dinniman\
+**Interviews:** [The Nerdy Wordy Book Club (audio)](https://podcasts.apple.com/us/podcast/a-parade-of-horribles-chandra-chapter-21-matt/id1604537670?i=1000808302166)\
+**Points:** 75.0 (1 source)\
+**Publisher:** Ace
+
 ### [![](https://covers.openlibrary.org/b/id/15131130-M.jpg) Persona](https://www.amazon.com/s?k=Persona+Aoife+Josie+Clements) {#book-persona}
 
 A trans woman who rarely leaves home finds explicit videos of herself online that she does not remember making. The search for who made them leads into body horror and cosmic dread.
@@ -2450,7 +2512,7 @@ A woman learns she was stolen as a baby during Argentina's military dictatorship
 **Publisher:** HarperVia\
 **Translation:** from the Spanish by Frank Wynne
 
-## Young Adult (15) {#kind-young-adult}
+## Young Adult: Also Chosen by One Publication (15) {#kind-young-adult-one}
 
 ### [As I Dream of You](https://www.amazon.com/s?k=As+I+Dream+of+You+Jennifer+Lee) {#book-as-i-dream-of-you}
 
@@ -2665,6 +2727,12 @@ The magazine’s editors and critics selected 24 essential reads for its Decembe
 
 - [The New Yorker, The Essential Reads](https://www.newyorker.com/best-books-2026) (24 books)
 
+#### NPR {#source-npr}
+
+A national news organization with professional book criticism; Maureen Corrigan, book critic for NPR's Fresh Air, chose the ten best books of the year, published December 9. All ten titles of Fresh Air critic Maureen Corrigan's year-end list are included, unranked, and scored as a list of 10. NPR's Books We Love, more than 380 books chosen by its staff and critics, is not yet recorded, so these points reflect partial coverage of the publication's selection. Recorded here: 10 of its 10 books. Checked 21 December 2026.
+
+- [NPR, Maureen Corrigan Picks the 10 Best Books of 2026](https://www.stlpr.org/npr/2026-12-09/maureen-corrigan-picks-the-10-best-books-of-2026) (10 books)
+
 #### Publishers Weekly {#source-publishers-weekly}
 
 The book trade's weekly magazine since 1872; its reviews editors choose the list each year. All 150 announced titles on thirteen lists were reviewed, including 100 adult and 50 children’s or young-adult selections. Of these, 149 eligible works are ranked; one explicitly wordless picture book (Night Ride) is excluded. The Top 10 precede the other 140 published placements; the declared size remains 150. Recorded here: 149 of its 150 books, with 1 book left out as not eligible. Checked 16 December 2026.
@@ -2684,6 +2752,12 @@ The book trade's weekly magazine since 1872; its reviews editors choose the list
 - [Publishers Weekly, Science Fiction, Fantasy and Horror](https://best-books.publishersweekly.com/pw/best-books/2026/sf-fantasy-horror) (8 books)
 - [Publishers Weekly, Young Adult](https://best-books.publishersweekly.com/pw/best-books/2026/young-adult) (15 books)
 
+#### Slate {#source-slate}
+
+An online magazine with professional book criticism; its book critic, Laura Miller, chose the ten best books of the year, published December 6. All ten titles are included; the list is not ranked. Recorded here: 10 of its 10 books. Checked 21 December 2026.
+
+- [Slate, The 10 Best Books of 2026](https://slate.com/culture/2026/12/best-books-2026-nonfiction-novels.html) (10 books)
+
 #### TIME {#source-time}
 
 A national news magazine since 1923; its books editor and staff journalists choose the list through year-round reading and debate. The full annual selection contains 100 distinct titles: 56 fiction, 38 nonfiction and 6 poetry. The two ranked top-ten lists overlap the collection; they form the joint first tier, and the remaining 80 unranked titles form the second tier. TIME does not publish a combined ranking. Recorded here: 100 of its 100 books. Checked 16 December 2026.
@@ -2698,12 +2772,11 @@ A national news magazine since 1923; its books editor and staff journalists choo
 These publications were weighed by the same criteria. Their books do not count here, for the reason given.
 
 - **Audible:** Its editors choose the year's best listens, judged as audio productions and including podcasts and Audible Originals, so it is not a selection of books. The books its parent company's editors chose are counted under Amazon.
-- **Boston Globe:** No 2026 year-end selection of books from the Globe was found when this guide was checked.
-- **Los Angeles Times:** Its critics' 21 best fiction and 21 best nonfiction books of 2026 meet the criteria; its pages could not be read to record them.
-- **NPR:** Books We Love, more than 380 books of 2026 chosen by NPR staff and critics, meets the criteria; its picks are not yet recorded here.
+- **Boston Globe:** No 2026 year-end selection of books from the Globe was found when this guide was checked on December 21.
+- **Los Angeles Times:** No 2026 year-end selection of books from the Times was found when this guide was checked on December 21.
 - **Royal Society:** Its Trivedi Science Book Prize names a winner and a shortlist, and award shortlists do not count (criterion 3).
-- **The Times (London):** Its critics' books of the year, shown publicly at the Times Bookshop, have not yet been checked for 2026.
-- **The Washington Post:** The Post closed its books section, Book World, in February 2026. A December staff conversation about the year's books was reported, but it could not be read to check whether it is a critics' selection of the best books.
+- **The Times (London):** No 2026 books of the year from The Times were found when this guide was checked on December 21.
+- **The Washington Post:** The Post closed its books section, Book World, in February 2026, and no 2026 year-end selection of books from it was found when this guide was checked on December 21.
 
 [Back to the table of contents](#contents)
 
@@ -2735,6 +2808,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - [Big Little Truths](#book-big-little-truths), by Liane Moriarty
 - [A Bigger Life](#book-a-bigger-life), by Louise O’Neill
 - [Black Bag](#book-black-bag), by Luke Kennard
+- [The Boundless Deep](#book-the-boundless-deep), by Richard Holmes
 - [Braving the Truth](#book-braving-the-truth), by Rachel Held Evans
 - [Brawler](#book-brawler), by Lauren Groff
 - [Bury Me Already (It’s Nice Down Here)](#book-bury-me-already-it-s-nice-down-here), by Julia Wertz
@@ -2750,6 +2824,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - [Charity and Sylvia](#book-charity-and-sylvia), by Tillie Walden
 - [Chernobyl, Life, and Other Disasters](#book-chernobyl-life-and-other-disasters), by Yevgenia Nayberg
 - [Children of Owl](#book-children-of-owl), by Darcie Little Badger
+- [Contrapposto](#book-contrapposto), by Dave Eggers
 - [Cool Machine](#book-cool-machine), by Colson Whitehead
 - [The Copywriter](#book-the-copywriter), by Daniel Poppick
 - [Country of Lords](#book-country-of-lords), by Kim Phillips-Fein
@@ -2760,6 +2835,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - [The Daffodil Days](#book-the-daffodil-days), by Helen Bain
 - [The Danger to Be Sane](#book-the-danger-to-be-sane), by Rosa Montero
 - [Dangerous, Dirty, Violent, and Young](#book-dangerous-dirty-violent-and-young), by Zayd Ayers Dohrn
+- [Darkness Becomes Bright](#book-darkness-becomes-bright), by Emily Ogden
 - [Days of Love and Rage](#book-days-of-love-and-rage), by Anand Gopal
 - [Death of an Ordinary Man](#book-death-of-an-ordinary-man), by Sarah Perry
 - [Defy the Dusk](#book-defy-the-dusk), by Danielle L. Jensen
@@ -2881,6 +2957,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - [Nonesuch](#book-nonesuch), by Francis Spufford
 - [Nothing Random](#book-nothing-random), by Gayle Feldman
 - [Now I Surrender](#book-now-i-surrender), by Álvaro Enrigue
+- [O Now!](#book-o-now), by Niall Williams
 - [The Occidental Book of the Dead](#book-the-occidental-book-of-the-dead), by T. Geronimo Johnson
 - [On Morrison](#book-on-morrison), by Namwali Serpell
 - [On the Calculation of Volume (Book V)](#book-on-the-calculation-of-volume-book-v), by Solvej Balle
@@ -3081,6 +3158,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - Durán, Gil: [The Nerd Reich](#book-the-nerd-reich)
 - Eakin, Emily: [The Frenchmen](#book-the-frenchmen)
 - Ecott, Tim: [Eva and the Island](#book-eva-and-the-island)
+- Eggers, Dave: [Contrapposto](#book-contrapposto)
 - Else, Jon: [Frenchman Flat](#book-frenchman-flat)
 - Enrigue, Álvaro: [Now I Surrender](#book-now-i-surrender)
 - Evans, Rachel Held: [Braving the Truth](#book-braving-the-truth)
@@ -3123,6 +3201,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - Hartnett, Kevin: [The Proof in the Code](#book-the-proof-in-the-code)
 - Hepola, Sarah: [The Only Thing There Is to Want](#book-the-only-thing-there-is-to-want)
 - Hillman, Brenda: [Still House in the Desert](#book-still-house-in-the-desert)
+- Holmes, Richard: [The Boundless Deep](#book-the-boundless-deep)
 - Horn, Dara: [The Final Solution to the Jewish Question](#book-the-final-solution-to-the-jewish-question)
 - Howden, Sarah: [The Wise Pickle](#book-the-wise-pickle)
 - Ixta, Carolina: [Few Blue Skies](#book-few-blue-skies)
@@ -3209,6 +3288,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - O'Farrell, Maggie: [Land](#book-land)
 - Oates, Joyce Carol: [The Frenzy](#book-the-frenzy)
 - Obreht, Téa: [Sunrise](#book-sunrise)
+- Ogden, Emily: [Darkness Becomes Bright](#book-darkness-becomes-bright)
 - Orhan, Kenan: [The Renovation](#book-the-renovation)
 - Orringer, Julie: [Luna, Phoenix, Queen](#book-luna-phoenix-queen)
 - Osmundson, Joseph: [Spawning Season](#book-spawning-season)
@@ -3291,6 +3371,7 @@ These publications were weighed by the same criteria. Their books do not count h
 - Weinberg, Steven: [I Am the Mountain](#book-i-am-the-mountain)
 - Wertz, Julia: [Bury Me Already (It’s Nice Down Here)](#book-bury-me-already-it-s-nice-down-here)
 - Whitehead, Colson: [Cool Machine](#book-cool-machine)
+- Williams, Niall: [O Now!](#book-o-now)
 - Wilson, Emil: [The Nightingales](#book-the-nightingales)
 - Wilson, Emily: [Crossing the Wine-Dark Sea](#book-crossing-the-wine-dark-sea)
 - Wilson, Sarah: [I Eat the Stars](#book-i-eat-the-stars)
